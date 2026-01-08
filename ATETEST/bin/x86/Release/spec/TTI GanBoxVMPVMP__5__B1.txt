@@ -1,0 +1,171 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:TTI GanBoxVMP__5__B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:8207
+Relay Count2:2100
+HP Relay:28
+POW Relay:385
+Pass Relay:0000
+Fail Relay:0000
+PassactionRelay1:1000;4000
+PassactionRelay1 Time:0
+FailactionRelay1:2000;8000
+FailactionRelay1 Time:0
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:1
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):8
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:6
+G2_DC1_gAddr:11
+LifeTime:
+LED TEST_LP:8
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:1
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:25
+Green Hue Min:10
+Yellow Hue Max:1
+Yellow Hue Min:1
+Red Saturation Max:100
+Red Saturation Min:70
+Green Saturation Max:100
+Green Saturation Min:70
+Yellow Saturation Max:100
+Yellow Saturation Min:50
+Red Bright Min:5
+Yellow Bright Min:100
+Green Bright Min:0
+OSC USE:N
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	PF	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	I3(Load)	V3(Load)	I4(Load)	V4(Load)	I5(Load)	V5(Load)	I6(Load)	V6(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	V9(Test)	V10(Test)	V11(Test)	V12(Test)	V13(Test)	V14(Test)	V15(Test)	V16(Test)	V17(Test)	V18(Test)	V19(Test)	V20(Test)	V21(Test)	V22(Test)	V23(Test)	V24(Test)	V25(Test)	V26(Test)	V27(Test)	V28(Test)	V29(Test)	V30(Test)	I1(Test)	Other Item9	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	Other Item7	Other Item8																																																																																	
+DUT No.	Step	Power(W)	PF	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	I3(Load)	V3(Load)	I4(Load)	V4(Load)	I5(Load)	V5(Load)	I6(Load)	V6(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	V9(Test)	V10(Test)	V11(Test)	V12(Test)	V13(Test)	V14(Test)	V15(Test)	V16(Test)	V17(Test)	V18(Test)	V19(Test)	V20(Test)	V21(Test)	V22(Test)	V23(Test)	V24(Test)	V25(Test)	V26(Test)	V27(Test)	V28(Test)	V29(Test)	V30(Test)	I1(Test)	Other Item9	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	Other Item7	Other Item8																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Set Load(G3)_Mode/Value	Set Load(G4)_Mode/Value	Set Load(G5)_Mode/Value	Set Load(G6)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	PFL/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Load(I)2_L/H	R-Load(V)2_L/H	R-Load(I)3_L/H	R-Load(V)3_L/H	R-Load(I)4_L/H	R-Load(V)4_L/H	R-Load(I)5_L/H	R-Load(V)5_L/H	R-Load(I)6_L/H	R-Load(V)6_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(V)7_L/H	R-Other(V)8_L/H	R-Other(V)9_L/H	R-Other(V)10_L/H	R-Other(V)11_L/H	R-Other(V)12_L/H	R-Other(V)13_L/H	R-Other(V)14_L/H	R-Other(V)15_L/H	R-Other(V)16_L/H	R-Other(V)17_L/H	R-Other(V)18_L/H	R-Other(V)19_L/H	R-Other(V)20_L/H	R-Other(V)21_L/H	R-Other(V)22_L/H	R-Other(V)23_L/H	R-Other(V)24_L/H	R-Other(V)25_L/H	R-Other(V)26_L/H	R-Other(V)27_L/H	R-Other(V)28_L/H	R-Other(V)29_L/H	R-Other(V)30_L/H	R-Other(I)1_L/H	Other Item9 L/H	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	Other Item5 L/H	Other Item6 L/H	Other Item7 L/H	Other Item8 L/H
+SetHead End
+Test Start
+1	120V AC 60HZ Stanbdy Tests	120/60	PT1-21.75/0.2_21.75/0.2	PT1-13.35/0.6	*	*	*	*	*	*	Mes:TEST	0	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	120V AC 60HZ Stanbdy Tests(COMM:ck color)A0	*	PT2-21.75/0.2_21.75/0.2	PT2-13.35/0.6	LD1_CV/21	LD1_CC/0	LD1_CC/0	LD1_CV/21	LD1_CC/0	LD1_CC/0	0001H#0S	0	0	Loop 6620-1(1-1/2.3)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	120V AC 60HZ Stanbdy Tests(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	1	0	Loop 6620-1(1-1/2.3)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop AD(2~0/5)_x3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	OFF	OFF	OFF	OFF	OFF	OFF	*	*	*	*	*	*	*	*	
+4	120V AC 60HZ Master and Slave Side M18 Port_0 olip Full Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	0013H#0S	0	0-30	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop AD(2~0/5)_x3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LOOP GREEN	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	120V AC 60HZ Master and Slave Side M18 Port_0 olip Full Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0.3	0-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*		*	GREEN	GREEN	OFF	OFF	GREEN	GREEN	OFF	OFF	*	*	*	*	*	*	*	*	
+6	120V AC 60HZ Master and Slave Side M18 Port_1 olip Full Charge(COMM:ck color)A0	*	*	*	LD1_CC/0	LD1_CV/21	*	LD1_CC/0	LD1_CV/21	*	0001H000DH#0.2S	0	0.026-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop AD(2~0/5)_x3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LOOP GREEN	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	120V AC 60HZ Master and Slave Side M18 Port_1 olip Full Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0	0-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LOOP OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+8	120V AC 60HZ Master and Slave Side M18 Port_1 olip Full Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0.5	0-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	GREEN	GREEN	OFF	OFF	GREEN	GREEN	*	*	*	*	*	*	*	*	
+9	120V AC 60HZ Master and Slave Side M12 Port Full Charge(COMM:ck color)A0	*	*	*	*	LD1_CC/0	LD1_CV/12.6	*	*	LD1_CV/12.6	0001H01E1H#0.2S	0.1	0-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop AD(2~0/5)_x3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LOOP GREEN	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	120V AC 60HZ Master and Slave Side M12 Port Full Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0.1	0-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop AD(2~0/5)_x3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	GREEN	GREEN	OFF	OFF	GREEN	GREEN	*	*	*	*	*	*	*	*	
+11	90V AC 60HZ Master and Slave Side M18 Port_0 olip Bulk Charge(COMM:ck color)A0	90/60	PT1-19.5/0.2_19.5/0.2	*	*	*	*	*	*	*	*	0	0.026-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+12	90V AC 60HZ Master and Slave Side M18 Port_0 olip Bulk Charge(COMM:ck color)A0	*	PT2-0/0.2_0/0.2	*	LD1_CV/20	LD1_CC/0	LD1_CC/0	LD1_CV/20	LD1_CC/0	LD1_CC/0	0001H0013H#0.2S	0	0.026-0.080	Loop 6620-1(1-260/295)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH1~5.9/6.0)	Loop Relay IX LDXI(CH4~5.9/6.0)	Loop Relay IX LDXV(CH1~19.8/20.3)	Loop Relay IX LDXV(CH4~19.8/20.3)	*	*	*	*	
+13	90V AC 60HZ Master and Slave Side M18 Port_0 olip Simultaneous Bulk Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0.1	0.035-0.080	6620-1(1-260/295)	6620-1(1-0.95/1)	6620-1(1-81/96)	LD1-(5.9/6.0)	LD1-(19.8/20.3)	*	*	*	*	LD1-(5.9/6.0)	LD1-(19.9/20.3)	*	*	*	*	Loop AD(2~22.5/25.3)_x4	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	RED	RED	OFF	OFF	RED	RED	OFF	OFF	*	*	*	*	*	*	*	*	
+14	M18 OverVoltage  Master  Port_1(COMM:ck color)A0	*	PT2-25/0.2_25/0.2	*	*	*	*	*	LD1_CV/20	*	0001H000FH#0.2S	0	0.035-200	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ProcessTimeStart	LOOP GREEN	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH1~-0.2/0.2)	Loop Relay IX LDXI(CH4~-0.2/0.2)	*	*	*	*	*	*	
+15	M18 OverVoltage  Master  Port_1(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0	0.035-200	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LOOP RED	*	*	*	*	*	*	*	ProcessTimeEnd(0/10500)	*	*	*	*	*	*	*	
+16	M18 OverVoltage  Master  Port_1(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0	0.035-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	*	*	*	*	*	*	*	*	
+17	M18 OverVoltage  Master  Port_1(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0	0.035-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LOOP GREEN	*	*	*	*	*	*	*	*	*	
+18	Discharge	*	*	*	*	*	*	*	*	*	6000H#0S	3	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+19	90V AC 60HZ Master and Slave Side M18 Port_1 olip Simultaneous Bulk Charge(COMM:ck color)A0	*	PT1-0/0.2_0/0.2	*	*	*	*	*	*	*	*	0	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	90V AC 60HZ Master and Slave Side M18 Port_1 olip Simultaneous Bulk Charge(COMM:ck color)A0	*	PT2-19.5/0.2_19.5/0.2	*	*	LD1_CV/20	*	LD1_CC/0	LD1_CV/20	*	0001H000DH#0.2S	0	0.035-0.080	Loop 6620-1(1-260/295)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH2~5.9/6.0)	Loop Relay IX LDXI(CH6~5.9/6.0)	Loop Relay IX LDXV(CH2~19.8/20.3)	Loop Relay IX LDXV(CH6~19.8/20.3)	*	*	*	*	
+21	90V AC 60HZ Master and Slave Side M18 Port_1 olip Simultaneous Bulk Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0.1	0.035-0.080	6620-1(1-260/295)	6620-1(1-0.92/1)	6620-1(1-81/96)	*	*	LD1-(5.9/6.0)	LD1-(19.8/20.3)	*	*	*	*	LD1-(5.9/6.0)	LD1-(19.9/20.3)	*	*	Loop AD(2~22.5/25.3)_x4	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	RED	RED	OFF	OFF	RED	RED	*	*	*	*	*	*	*	*	
+22	M18 OverVoltage  Master  Port_1(COMM:ck color)A0 	*	PT1-25/0.2_25/0.2	*	LD1_CC/0	*	*	LD1_CV/20	*	*	0001H0017H#0.2S	0	0.035-200	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ProcessTimeStart	LOOP GREEN	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH2~-0.2/0.2)	Loop Relay IX LDXI(CH6~-0.2/0.2)	*	*	*	*	*	*	
+23	M18 OverVoltage  Master  Port_1(COMM:ck color)A0 	*	*	*	*	*	*	*	*	*	*	0	0.035-200	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LOOP RED	*	*	*	*	*	*	*	ProcessTimeEnd(0/10000)	*	*	*	*	*	*	*	
+24	M18 OverVoltage  Master  Port_1(COMM:ck color)A0 	*	*	*	*	*	*	*	*	*	*	0	0.035-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	*	*	*	*	*	*	*	*	
+38	Discharge	*	PT1-0/0.2_0/0.2	*	*	*	*	*	*	*	*	0	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+39	Discharge	*	PT2-0/0.2_0/0.2	*	*	*	*	*	*	*	6000H#0S	3	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+40	90V AC 60HZ Master and Slave Side M12 Port_0 olip Simultaneous Bulk Charge(COMM:ck color)A0	*	*	PT1-10.8/0.6	*	*	*	*	*	*	*	0	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+41	90V AC 60HZ Master and Slave Side M12 Port_0 olip Simultaneous Bulk Charge(COMM:ck color)A0	*	*	PT2-10.8/0.6	*	LD1_CC/0	LD1_CV/11.35	*	LD1_CC/0	LD1_CV/11.35	0001H01E1H#0.2S	0	0.035-0.080	Loop 6620-1(1-120/140)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH3~4.4/4.6)	Loop Relay IX LDXI(CH7~4.4/4.6)	Loop Relay IX LDXV(CH3~11.3/11.6)	Loop Relay IX LDXV(CH7~11.3/11.6)	*	*	*	*	
+42	90V AC 60HZ Master and Slave Side M12 Port_0 olip Simultaneous Bulk Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	1	0.035-0.080	6620-1(1-120/140)	6620-1(1-0.92/1)	6620-1(1-78/90)	*	*	*	*	LD1-(4.4/4.6)	LD1-(11.3/11.6)	*	*	*	*	LD1-(4.4/4.6)	LD1-(11.3/11.6)	Loop AD(2~22.5/25.3)_x4	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	RED	RED	OFF	OFF	RED	RED	*	*	*	*	*	*	*	*	
+43	264V AC 50HZ Master and Slave Side M18 Port_0 olip Bulk Charge(COMM:ck color)A0	264/50	PT1-19.5/0.2_19.5/0.2	*	*	*	*	*	*	*	*	0	0.026-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+44	264V AC 50HZ Master and Slave Side M18 Port_0 olip Bulk Charge(COMM:ck color)A0	*	PT2-0/0.2_0/0.2	*	LD1_CV/20	*	LD1_CC/0	LD1_CV/20	*	LD1_CC/0	0001H0013H#0.2S	0	0.026-0.080	Loop 6620-1(1-260/290)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH1~5.9/6.0)	Loop Relay IX LDXI(CH4~5.9/6.0)	Loop Relay IX LDXV(CH1~19.8/20.3)	Loop Relay IX LDXV(CH4~19.8/20.3)	*	*	*	*	
+45	264V AC 50HZ Master and Slave Side M18 Port_0 olip Bulk Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	1	0.035-0.080	6620-1(1-260/290)	6620-1(1-0.92/1)	6620-1(1-84/96)	LD1-(5.9/6.0)	LD1-(19.8/20.3)	*	*	*	*	LD1-(5.9/6.0)	LD1-(19.9/20.3)	*	*	*	*	Loop AD(2~22.5/25.3)_x4	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	RED	RED	OFF	OFF	RED	RED	OFF	OFF	*	*	*	*	*	*	*	*	
+46	M18 OverVoltage  Master  Port_1(COMM:ck color)A0 	*	PT2-25/0.2_25/0.2	*	*	*	*	*	*	*	0001H001DH#0.2S	0	0.035-200	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ProcessTimeStart	LOOP GREEN	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH1~-0.2/0.2)	Loop Relay IX LDXI(CH4~-0.2/0.2)	*	*	*	*	*	*	
+47	M18 OverVoltage  Master  Port_1(COMM:ck color)A0 	*	*	*	*	*	*	*	*	*	*	0	0.035-200	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LOOP RED	*	*	*	*	*	*	*	ProcessTimeEnd(0/10000)	*	*	*	*	*	*	*	
+48	M18 OverVoltage  Master  Port_1(COMM:ck color)A0 	*	*	*	*	*	*	*	*	*	*	0	0.035-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	*	*	*	*	*	*	*	*	
+62	Discharge	*	*	*	*	*	*	*	*	*	6000H#0S	3	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+63	264V AC 50HZ Master and Slave Side M18 Port_1 olip Bulk Charge(COMM:ck color)A0	*	PT1-0/0.2_0/0.2	*	*	*	*	*	*	*	*	0	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+64	264V AC 50HZ Master and Slave Side M18 Port_1 olip Bulk Charge(COMM:ck color)A0	*	PT2-19.5/0.2_19.5/0.2	*	LD1_CC/0	LD1_CV/20	*	LD1_CC/0	LD1_CV/20	*	0001H000DH#0.2S	0	0.035-0.080	Loop 6620-1(1-250/300)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH2~5.9/6.0)	Loop Relay IX LDXI(CH6~5.9/6.0)	Loop Relay IX LDXV(CH2~19.8/20.3)	Loop Relay IX LDXV(CH6~19.8/20.3)	*	*	*	*	
+65	264V AC 50HZ Master and Slave Side M18 Port_1 olip Bulk Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0.6	0.035-0.080	6620-1(1-250/300)	6620-1(1-0.92/1)	6620-1(1-84/96)	*	*	LD1-(5.9/6.0)	LD1-(19.8/20.3)	*	*	*	*	LD1-(5.9/6.0)	LD1-(19.9/20.3)	*	*	Loop AD(2~22.5/25.3)_x4	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	RED	RED	OFF	OFF	RED	RED	*	*	*	*	*	*	*	*	
+66	M18 OverVoltage  Master  Port_1(COMM:ck color)A0 	*	PT1-25/0.2_25/0.2	*	LD1_CC/0	*	LD1_CV/20	*	*	*	0001H001BH#0.2S	0	0.035-200	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ProcessTimeStart	LOOP GREEN	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH2~-0.2/0.2)	Loop Relay IX LDXI(CH6~-0.2/0.2)	*	*	*	*	*	*	
+67	M18 OverVoltage  Master  Port_1(COMM:ck color)A0 	*	*	*	*	*	*	*	*	*	*	0	0.035-200	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LOOP RED	*	*	*	*	*	*	*	ProcessTimeEnd(0/10000)	*	*	*	*	*	*	*	
+68	M18 OverVoltage  Master  Port_1(COMM:ck color)A0 	*	*	*	*	*	*	*	*	*	*	0	0.035-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	RG&FLASH	*	*	*	*	*	*	*	*	
+82	Discharge	*	*	*	*	*	*	*	*	*	6000H#0S	3	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+83	264V AC 50HZ Master and Slave Side M12 Port Bulk Charge(COMM:ck color)A0	*	PT1-0/0.2_0/0.2	*	*	*	*	*	*	*	*	0	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+84	264V AC 50HZ Master and Slave Side M12 Port Bulk Charge(COMM:ck color)A0	*	PT2-0/0.2_0/0.2	*	*	LD1_CC/0	LD1_CV/11.35	*	LD1_CC/0	LD1_CV/11.35	0001H01E1H#0.2S	0	0.035-0.080	Loop 6620-1(1-110/140)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH3~4.4/4.6)	Loop Relay IX LDXI(CH7~4.4/4.6)	Loop Relay IX LDXV(CH3~11.3/11.6)	Loop Relay IX LDXV(CH7~11.3/11.6)	*	*	*	*	
+85	264V AC 50HZ Master and Slave Side M12 Port Bulk Charge(COMM:ck color)A0	*	*	*	*	*	*	*	*	*	*	0.3	0.035-0.080	6620-1(1-110/140)	6620-1(1-0.7/1)	6620-1(1-78/90)	*	*	*	*	LD1-(4.4/4.6)	LD1-(11.3/11.6)	*	*	*	*	LD1-(4.4/4.6)	LD1-(11.3/11.6)	Loop AD(2~22.5/25.3)_x4	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	RED	RED	OFF	OFF	RED	RED	*	*	*	*	*	*	*	*	
+86	75V AC Brownout	75/50	*	*	*	*	*	*	*	*	*	0	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH3~-0.2/0.2)	Loop Relay IX LDXI(CH6~-0.2/0.2)	*	*	*	*	*	*	
+87	Power off	*	*	PT1-0/0.2	*	*	*	*	*	*	*	0	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+88	Power off	*	*	PT2-0/0.2	*	*	LD1_CC/0	*	*	LD1_CC/0	6000H#0S	0.6	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(0.6/5)	01(0.6/5)	02(0.8/5)	03(0.8/5)	04(0.3/5)	05(0.8/5)	06(0.8/5)	07(0.8/5)	07(1.0/6)
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1
+2
+3
+4
+6
+7
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

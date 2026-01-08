@@ -1,0 +1,198 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA125D265MP1__2__B2
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+M88_Addr:com1
+M88_BaudRate:9600
+PDM18_Addr:com8
+PDM18_BaudRate:115200
+CurrSence_Addr:01
+RS485_CurrSence_Addr:com7
+BarCode Length:20
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:90000
+Relay Count2:1700
+HP Relay:35
+Pass Relay:0000
+Fail Relay:0000
+HP34401(1)_gAddr:6
+HP34401(2)_gAddr:6
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:1
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):5
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:3
+G2_DC1_gAddr:8;9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:13
+Yellow Hue Max:20
+Yellow Hue Min:40
+Blue Hue Max:65
+Blue Hue Min:30
+Red Saturation Max:100
+Red Saturation Min:88
+Green Saturation Max:100
+Green Saturation Min:88
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Blue Saturation Max:100
+Blue Saturation Min:15
+Red Bright Min:50
+Yellow Bright Min:50
+Green Bright Min:50
+Blue Bright Min:20
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Other Item3	Other Item4	Other Item5	Other Item6	Other Item7	Power(W)	Eff(%)	I1(Test)	I1(Load)	I2(Load)	I3(Load)	V1(Load)	V2(Load)	V3(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	V9(Test)	V10(Test)	V11(Test)	V12(Test)	V13(Test)	V14(Test)	V15(Test)	V16(Test)	V17(Test)	V18(Test)	V19(Test)	V20(Test)	V21(Test)	V22(Test)	V23(Test)	V24(Test)	V25(Test)	LED1	LED2	LED3	LED4	LED5	Other Item1	Other Item2																																																																											
+DUT No.	Step	Other Item3	Other Item4	Other Item5	Other Item6	Other Item7	Power(W)	Eff(%)	I1(Test)	I1(Load)	I2(Load)	I3(Load)	V1(Load)	V2(Load)	V3(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	V9(Test)	V10(Test)	V11(Test)	V12(Test)	V13(Test)	V14(Test)	V15(Test)	V16(Test)	V17(Test)	V18(Test)	V19(Test)	V20(Test)	V21(Test)	V22(Test)	V23(Test)	V24(Test)	V25(Test)	LED1	LED2	LED3	LED4	LED5	Other Item1	Other Item2																																																																										
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Set Load(G3)_Mode/Value	Command String	Delay	TimeOut	Other Item3 L/H	Other Item4 L/H	Other Item5 L/H	Other Item6 L/H	Other Item7 L/H	Power(W)L/H	Eff(%)L/H	R-Other(I)1_L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(I)3_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Load(V)3_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(V)7_L/H	R-Other(V)8_L/H	R-Other(V)9_L/H	R-Other(V)10_L/H	R-Other(V)11_L/H	R-Other(V)12_L/H	R-Other(V)13_L/H	R-Other(V)14_L/H	R-Other(V)15_L/H	R-Other(V)16_L/H	R-Other(V)17_L/H	R-Other(V)18_L/H	R-Other(V)19_L/H	R-Other(V)20_L/H	R-Other(V)21_L/H	R-Other(V)22_L/H	R-Other(V)23_L/H	R-Other(V)24_L/H	R-Other(V)25_L/H	LED1	LED2	LED3	LED4	LED5	Other Item1 L/H	Other Item2 L/H
+SetHead End
+Test Start
+1	插上充电器线,次USBC线	*	*	*	*	*	*	Mes:Charge and USB	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	Preliminary Function Test V20 ILIM_HiZ COMM_LOG	*	M88-0/0	*	LD1_CC/0	LD1_CC/0	LD1_CC/0	2000H#0S	0	0.03-0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(2.92/3.05)_0800	*	*	*	*	*	*	*	*	*	*	*	*	
+3	Preliminary Function Test V22 ORT1 VBUS_C	*	*	*	*	*	*	*	0	0.03-0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(18.5/21)_0200	*	*	*	*	*	*	*	*	*	*	
+4	Preliminary Function Test Voltage	*	*	*	*	*	*	*	0	0.03-0.1	Loop Relay IX LDXV(CH4~-0.1/0.1)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(3.22/3.36)_00020000	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(4.89/5.1)_20000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	Preliminary Function Test Voltage	*	*	*	*	*	*	*	0	0.03-0.1	*	*	*	*	*	*	*	*	*	*	*	LD1-(-0.1/0.1)	*	*	*	Loop3 HP(-0.1/0.1)_00010000	*	Loop3 HP(19.5/19.9)_00040000	*	*	*	*	*	*	*	*	*	Loop3 HP(18.8/19.3)_10000000	*	Loop3 HP(18.5/21)_40000000	Loop3 HP(14/16)_80000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+6	Initiate Communications with DUT	*	M88-16.01/0.3	*	*	*	*	2105H#0S	1	10	Judge ComPort(COM8)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	11.1 Set Adapter Target	*	*	*	*	*	*	*	0	0.2-18	PDM18Write&Read1(70 01 01 03_80 01)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+8	11.2 Read MPBID 	*	*	*	*	*	*	*	0	7	PDM18Write&Read2(01 00 03 00 04 05_81 00 05 01 EE 00 00 00)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+9	12.1 Send Manufacturing Password	*	*	*	*	*	*	*	0	7	PDM18Write&Read2(01 41 0A 00 3B 33 33 33 33 33 33 33 33_80 41)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	13.2 Class-B Firmware Version Control Test	*	*	*	*	*	*	*	0	6	PDM18Write&Read2(01 C1 03 A0 30 02_81 C1 01 15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+11	Fan Control Test	*	*	*	*	*	*	*	0	9	PDM18Write&Read2(01 01 0A A0 28 00 05 00 00 00 00 00 00_81 01 02 15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+12	LED1&LED2 Red On Check	*	M88-22.505/0.3	*	*	*	*	*	0	9	PDM18WriteOnly(01 03 0A A0 28 01 1E 00 00 00 00 00 00)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+13	LED1&LED2 Red On Check	*	*	*	*	*	*	*	0	4	Loop Relay XLED1 ON	Loop Relay XLED2 ON	Loop Relay XLED3 OFF	Loop Relay XLED4 OFF	Loop Relay XLED5 OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	LED1&LED2 Green On Check	*	*	*	*	*	*	2103H#0S	0	4	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED3 ON	Loop Relay XLED4 ON	Loop Relay XLED5 OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+15	LED1&LED2 Green On Check	*	*	*	*	*	*	*	0	4	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	Loop Relay XLED4 OFF	Loop Relay XLED5 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+16	LED response check of command	*	*	*	*	*	*	*	0	6	PDM18ReadOnly(81 03 01 15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	Temperature Sensor Test	*	*	*	*	*	*	*	0	0.5-20	PDM18Write&Read1(01 07 0A A0 28 02 00 00 00 00 00 00 00_81 07 01 15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+18	13.6 M18 Overvoltage Test	*	*	*	*	*	*	*	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+19	13.6.2 Set 22.5VDC on the B+ terminal	*	*	*	*	*	*	*	0	8	PDM18Write&Read2(01 09 0A A0 28 03 00 00 00 00 00 00 00_81 09 01 15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	Recover Voltage	*	M88-18/0.3	*	*	*	*	*	0.1	8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+21	Battery Terminal Voltage Calibration (B+) Close SW4 connecting the PSU to B+(TP229) and Close SW2	*	*	*	*	*	*	2113H#0.1S	0	8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+22	B+ Set DC=21V	*	M88-21.0/0.3	*	*	*	*	*	0	8	PDM18WriteOnly(01 0D 0A A0 28 04 01 15 00 00 00 00 00)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+23	B+ HighPoint Voltage Calibration	*	*	*	*	*	*	*	0	6	Loop Relay IX LDXV(CH4~20.99/21.01)	PDM18ReadOnly(81 0D 01 10)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+24	B+ Set DC=12V	*	M88-12.0/0.3	*	*	*	*	*	1	8	PDM18WriteOnly(01 0F 0A A0 28 04 02 0C 00 00 00 00 00)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+25	B+ TestPoint Voltage Calibration	*	*	*	*	*	*	*	0	6	Loop Relay IX LDXV(CH4~11.99/12.01)	PDM18ReadOnly(81 0F 01 15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+26	Charger Terminal Voltage Calibration (CH+)	*	*	*	*	*	*	*	0.1	6	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+27	Close SW5 connecting the PSU to CH+(TP110) and Close SW2	*	*	*	*	*	*	*	0.1	6	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	CH+ Set DC=21V	*	M88-21.0/0.3	*	*	*	*	2115H#0.1S	0	8	PDM18WriteOnly(01 21 0A A0 28 05 01 15 00 00 00 00 00)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+29	CH+ HighPoint Voltage Calibration	*	*	*	*	*	*	*	0	6	Loop Relay IX LDXV(CH4~20.99/21.01)	PDM18ReadOnly(81 21 01 10)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+30	CH+ Set DC=12V	*	M88-12.0/0.3	*	*	*	*	*	1	8	PDM18WriteOnly(01 31 0A A0 28 05 02 0C 00 00 00 00 00)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+31	CH+ TestPoint Voltage Calibration	*	*	*	*	*	*	*	0	6	Loop Relay IX LDXV(CH4~11.99/12.01)	PDM18ReadOnly(81 31 01 15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+32	Power Supply Voltage Calibration(VSYS)	*	*	*	*	*	*	*	0.1	6	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+33	Close SW3 connecting the PSU to VSYS(TP76) and Close SW2	*	*	*	*	*	*	*	0	6	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+34	VSYS Set DC=21V	*	M88-21.0/0.3	*	*	*	*	2119H#0.1S	0	8	PDM18WriteOnly(01 51 0A A0 28 06 01 15 00 00 00 00 00)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+35	VSYS HighPoint Voltage Calibration	*	*	*	*	*	*	*	0	6	Loop Relay IX LDXV(CH4~20.99/21.01)	PDM18ReadOnly(81 51 01 10)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+36	VSYS Set DC=12V	*	M88-12.0/0.3	*	*	*	*	*	1	8	PDM18WriteOnly(01 61 0A A0 28 06 02 0C 00 00 00 00 00)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+37	VSYS TestPoint Voltage Calibration	*	*	*	*	*	*	*	0	6	Loop Relay IX LDXV(CH4~11.99/12.01)	PDM18ReadOnly(81 61 01 15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+38	**Discharge B+ and GND	*	*	*	*	*	*	*	0.1	6	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+39	Power Supply Current Sense Calibration(IBATT) and Close SW1&SW5	*	M88-0/0	*	*	*	*	2114H#0S	1	6	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+40	IBATT Calibration Low Point(CC:0.6A)	*	*	*	LD1_CC/0.603	*	*	*	1	6	VOnPoint(CH4~14)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+41	IBATT Calibration Low Point(CC:0.6A)	*	*	*	*	*	*	*	0	6	PDM18WriteOnly(01 71 0A A0 28 07 00 06 00 00 00 00 00)	Loop Relay IX LDXI(CH4~0.595/0.605)	Loop Relay IX LDXV(CH4~14.8/18)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+42	Check Response	*	*	*	*	*	*	*	0	6	PDM18ReadOnly(81 71 01 10)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+43	IBATT Calibration, High Point(CC:5.0A)	*	*	*	LD1_CC/5	*	*	*	0	6	PDM18WriteOnly(01 81 0A A0 28 07 01 32 00 00 00 00 00)	Loop Relay IX LDXI(CH4~4.97/5.03)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+44	Check Response	*	*	*	*	*	*	*	0	6	PDM18ReadOnly(81 81 01 10)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+45	IBATT Calibration Test Point(CC:3.0A)	*	*	*	LD1_CC/3	*	*	*	0	6	PDM18WriteOnly(01 91 0A A0 28 07 02 1E 00 00 00 00 00)	Loop Relay IX LDXI(CH4~2.97/3.03)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+46	Check Response	*	*	*	*	*	*	*	0	6	PDM18ReadOnly(81 91 01 15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+47	FCT Complete Number	*	*	*	*	*	*	*	0	6	PDM18Write&Read2(01 A1 0A A0 28 08 5D 7C 9D E8 8F 82 3D_81 A1 01 15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+48	Non-Volatile Memory Save	*	*	*	*	*	*	*	0	6	PDM18Write&Read2(01 B1 03 A0 26 01_80 B1)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+49	Charge Power Output Test 	*	*	*	*	LD1_CC/0	*	0000H#0S	5	6	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+50	Charge Power Output Test 	*	*	*	*	*	*	0095H#0.1S	1	6	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+51	Check Charge the Current5A&Final Function Test	*	M88-17/10	*	LD1_CV/18	*	*	2095H#0S	0.5	0.010-0.01	*	*	Loop Relay IX LDXV(CH4~17.8/18.2)	Loop Relay IX LDXV(CH2~4.89/5.5)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+52	Check Charge the Current5A&Final Function Test	*	*	*	*	LD1_CC/3	*	*	0	0.010-0.1	Loop Relay IX LDXI(CH4~3.75/4.75)	Loop Relay IX LDXI(CH2~2.5/3.5)	Loop Relay IX LDXV(CH4~17.8/18.2)	Loop Relay IX LDXV(CH2~4.89/5.1)	*	Loop CurrSenceWHPV(95/102)_4000	PDWHPV(90/95.8)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	CurrSenceI(4.5/5.5)	*	
+53	Charge Power Output Test	*	*	*	*	*	*	2095H#0.5S	0	0.020-1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(4.52/5.26)_0040	*	Loop3 HP(2.92/3.05)_0800	Loop3 HP(-0.1/0.1)_0400	*	*	*	*	*	*	*	*	*	*	*	
+54	Charge Power Output Test V22 ORT1 VBUS_C	*	*	*	*	*	*	*	0	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(18.2/20.0)_0200	*	*	*	*	*	*	*	*	*	*	
+55	Charge Power Output Test Voltage	*	*	*	*	*	*	*	0	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(3.22/3.36)_00020000	*	*	*	Loop3 HP(3.2/3.36)_00200000	*	Loop3 HP(3.22/3.36)_00800000	*	*	Loop3 HP(0.27/2.475)_04000000	Loop3 HP(0.27/2.475)_08000000	*	Loop3 HP(4.89/5.1)_20000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+56	Charge Power Output Test Voltage V6 V10	*	*	*	*	*	*	*	0	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(-0.099/0.1)_00100000	*	*	*	Loop3 HP(-0.099/0.1)_01000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+57	Charge Power Output Test Voltage	*	*	*	*	*	*	*	0	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(17.9/18.6)_00010000	*	Loop3 HP(17.0/19.0)_00040000	Loop3 HP(-0.099/0.4)_00080000	*	*	Loop3 HP(5/21.75)_00400000	*	*	*	*	*	Loop3 HP(17.5/18.1)_10000000	*	Loop3 HP(18.5/21)_40000000	Loop3 HP(5/21.75)_80000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+58	拔掉充电器线,插上协议线	*	M88-0/0	*	LD1_CC/0	LD1_CC/0	*	Mes:NO Charge Inset Common	0	0.020-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+59	DC Power Output 	*	M88-17/20	*	*	*	*	0035H0037H#0.5S	0.5	0.020-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+60	Discharge Power Output Test	*	*	*	*	*	*	*	1	0.020-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+61	Final Function Test:Discharge Power Output Test(Close SW1/open SW2)	*	*	*	*	LD1_CC/3	LD1_CC/5	*	0.1	0.020-0.10	Loop Relay IX LDXI(CH2~2.5/3.5)	Loop Relay IX LDXI(CH3~4.5/5.5)	Loop Relay IX LDXV(CH4~16.0/17.2)	Loop Relay IX LDXV(CH2~4.89/5.1)	Loop Relay IX LDXV(CH3~19.6/20.56)	Loop M8852(124/134)	*	*	*	*	*	*	*	*	*	*	Loop3 HP(3.22/3.36)_00020000	*	*	Loop3 HP(3.15/3.36)_00100000	Loop3 HP(-0.099/0.1)_00200000	*	Loop3 HP(-0.099/0.1)_00800000	Loop3 HP(3.15/3.36)_01000000	*	Loop3 HP(0.27/2.475)_04000000	Loop3 HP(0.27/2.475)_08000000	*	Loop3 HP(4.89/5.1)_20000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	M88 Input I(6.7/7.8)	
+62	Test EFF	*	*	*	*	*	*	*	0.1	0.020-0.10	*	*	*	*	*	*	M8852(88/95)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+63	Discharge Power Output Test Voltage1	*	*	*	*	*	*	*	0	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(16/17.2)_00010000	*	Loop3 HP(14.6/16)_00040000	Loop3 HP(15/21.75)_00080000	*	*	Loop3 HP(5/21.75)_00400000	*	*	*	*	*	Loop3 HP(18.6/19.6)_10000000	*	Loop3 HP(19.6/20.56)_40000000	Loop3 HP(5/21.75)_80000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+64	Discharge Power Output Test Voltage2	*	*	*	*	*	*	*	0	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(4.52/5.26)_0040	*	Loop3 HP(-0.1/0.1)_0800	Loop3 HP(3.15/3.36)_0400	*	*	*	*	*	*	*	*	*	*	*	
+65	Discharge Power Output Test Voltage3	*	*	*	*	*	*	*	0	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(19.2/20.56)_0200	*	*	*	*	*	*	*	*	*	*	
+66	Check(primary USB rotated 180	*	M88-0/0	*	*	LD1_CC/0	LD1_CC/0	0000H1035H#0.2S	1	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+67	DC Power Output 	*	M88-17/20	*	*	LD1_CC/0	LD1_CC/0	1035H1037H#0.2S	1	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+68	VCONN and CC Line Check(primary USB rotated 180)	*	*	*	*	LD1_CC/3	LD1_CC/5	*	0.1	0.020-0.10	Loop Relay IX LDXI(CH2~2.5/3.5)	Loop Relay IX LDXI(CH3~4.5/5.5)	Loop Relay IX LDXV(CH4~16.0/17.2)	Loop Relay IX LDXV(CH2~4.89/5.1)	Loop Relay IX LDXV(CH3~19.6/20.56)	Loop M8852(124/134)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	M88 Input I(6.7/7.8)	
+69	Test EFF	*	*	*	*	*	*	*	0.1	0.020-0.10	*	*	*	*	*	*	M8852(88/95)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+70	Test Complete	*	*	*	LD1_CC/0	LD1_CC/0	LD1_CC/0	0000H#0.2S	0	0.020-0.10	VOnPoint(CH4~1)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+71	拔掉协议线 USBC线  按下开关	*	*	*	*	*	*	Mes:NO Commuaction NO USBC	0	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+72	Primary port protection  verification	*	*	*	*	*	*	00038000H#0S	0	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop AD(8~0.5/0.7)_x2	Loop AD(9~0.4/0.7)_x2	Loop AD(10~4.4/4.8)_x2	*	*	*	*	*	*	*	
+73	Primary port protection  verification	*	*	*	*	*	*	*	0.3	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	AD(CH8-0.5/0.7)_x2	AD(CH9-0.4/0.7)_x2	AD(CH10-4.4/4.8)_x2	*	*	*	*	*	*	*	
+74	test complete  COM OPEN	*	M88-0/0	*	*	*	*	00000000H#0S	0.3	0.020-0.10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+01(0.65/2.2)	02(0.65/2.2)	03(0.75/2.0)	06(0.75/2.0)	05(0.65/2.2)																																																																																																					
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)	01(F1-1/7000)																																																																																												
+cLED SET End
+
+
+Loader Set
+4
+2
+3																																																																																															
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

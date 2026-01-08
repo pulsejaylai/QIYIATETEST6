@@ -1,0 +1,148 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILLED1120E182QB FCT N 20241030
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+Power Meter1_gAddr:0
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+RS485 Addr:com1;com2
+Lux Addr:0A;0A
+Pass Relay:8000
+Fail Relay:0000
+Relay Count:8
+PSM Relay:15
+Start Signal:12
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):1
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:11;11
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Lux Flash Min:5
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:30
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:20
+Red Bright Min:30
+Yellow Bright Min:30
+Green Bright Min:30
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	
+SetHead End
+Test Start
+1	INIT	*	PSM1-4.2/5_4.2/5	PT1-5/1.5	LD1_CV/OFF	*	0800H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	INIT	*	*	PT2-5/1.5	*	*	*	1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	高档	*	*	*	*	*	2100H0000H#0.5S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I PSMI1(1.4/1.7)_0000H0100H0000H#0.8S_0000H2000H0000H#0.8S	
+4	高档电流	*	*	*	*	*	*	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	PSM1(1.5/1.64)_0000_0000	*	*	*	*	Lux(2550/9000)_0000_0000	
+5	高档模式低电压指示(COMM:ck color )A0	*	PSM1-3.24/5_3.24/5	*	*	*	*	0	0.1-15	*	*	*	*	*	*	*	*	*	*	*	*	*	RFLASH||RYFLASH	*	*	*	*	
+6	低档电流	*	PSM1-4.25/5_4.25/5	*	*	*	2100H#0.8S	0	0.1-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	低档电流	*	*	*	*	*	0000H#0.1S	2	0.1-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I PSMI1(0.21/0.32)_0000H0000H0000H#0S_0000H0000H0000H#0S	
+8	低档模式低电压指示(COMM:ck color )A0	*	PSM1-3.08/5_3.08/5	*	*	*	*	0	0.1-15	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+9	超低档电流	*	PSM1-4.3/5_4.3/5	*	*	*	2100H#0.9S	0	0.1-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	超低档电流	*	*	*	*	*	0000H#0.1S	2	0.1-5	*	*	*	*	*	*	*	*	*	*	*	*	PSM1(0.023/0.060)_0000_0000	*	*	*	*	*	
+11	待机电流1	*	PSM2-2.95/5_2.95/2	*	*	*	0080H#0.01S	3	0.5	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 HP2-1(0.000001/0.00003)_0000_0000	*	*	*	*	*	
+12	待机电流1	*	PSM2-4.2/5_4.2/2	*	*	*	*	3	0.5	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 HP2-1(0.000001/0.00003)_0000_0000	*	*	*	*	*	
+13	待机电流2	*	PSM2-2.95/5_2.95/2	*	*	*	0200H#0.01S	3	0.5	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 HP2-2(0.000001/0.00003)_0000_0000	*	*	*	*	*	
+14	待机电流2	*	PSM2-4.2/5_4.2/2	*	*	*	*	3	0.5	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 HP2-2(0.000001/0.00003)_0000_0000	*	*	*	*	*	
+15	OFF	*	PSM1-0/5_0/5	*	LD1_CV/3.6	*	0000H#3S	3.5	0.5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+16	USB 3.6V充电电流	*	PSM1-3.598/5_3.6/5	*	*	*	0800H#0.1S	0.8	0.3	*	*	LD1-(0.96/1.24)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	USB 1.05V充电电流	*	PSM1-1.058/5_1.055/5	*	LD1_CV/1.05	*	*	1	0.3	*	*	LD1-(0.09/0.165)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+18	USB 4.2充电电流	*	PSM1-4.12/5_4.2/5	*	LD1_CV/4.2	*	*	0.5	0.3	*	*	LD1-(-0.1/0.003)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+19	OFF	*	PSM1-3.897/5_3.9/5	PT1-4.4/1.5	LD1_CV/3.9	*	0000H#0.1S	0	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	OFF	*	*	PT2-4.4/1.5	*	*	*	1	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+21	USB 4.4V充电电流	*	*	*	*	*	0800H#0.1S	3.6	0.3	*	*	LD1-(-0.1/0.008)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+22	USB 4.6V充电电流(COMM:ck color )A0	*	*	PT1-4.65/1.5	*	*	0000H#0S	0	0.3-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+23	USB 4.6V充电电流(COMM:ck color )A0	*	*	PT2-4.6/1.5	*	*	0000H0800H#0.3S	0.5	0.3-45	*	*	LD1-(0.09/2)	*	*	*	*	*	*	*	*	*	*	RGYFLASH	*	*	*	*	
+24	USB 5.7V充电电流(COMM:ck color )A0	*	*	PT1-5.7/1.5	*	*	0000H#0.7S	0	0.3-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+25	USB 5.7V充电电流(COMM:ck color )A0	*	*	PT2-5.7/1.5	*	*	0000H#2S	0.5	0.3-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+26	USB 5.7V充电电流(COMM:ck color )A0	*	*	PT2-5.7/1.5	*	*	0800H#0.3S	0.5	0.3-25	*	*	LD1-(-0.1/0.006)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+27	USB 5.4V充电电流(COMM:ck color )A0	*	*	PT1-5.4/1.5	*	*	0000H#0S	0	0.3-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	USB 5.4V充电电流(COMM:ck color )A0	*	*	PT2-5.4/1.5	*	*	0000H0800H#0.3S	0.5	0.3-35	*	*	LD1-(0.96/1.24)	*	*	*	*	*	*	*	*	*	*	RGYFLASH	*	*	*	*	
+29	OFF	*	PSM1-0/5_0/5	PT1-5/1.5	LD1_CV/OFF	*	0000H#0S	0	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+30	OFF	*	*	PT2-5/1.5	*	*	*	0.1	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+31	开机	*	PSM1-3.722/5_3.722/5	*	*	*	0800H#1S	0.1	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+32	开机	*	*	*	*	*	2100H0000H#0.3S	0.1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Lux(10/9999)_0000_0000	
+33	电量指示(COMM:ck color )A0	*	*	*	*	*	*	0	0.1-15	*	*	*	*	*	*	*	*	*	*	*	*	*	YELLOW	*	*	*	*	
+34	OFF	*	PSM1-0/4_0/4	*	*	*	*	0.01	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+03(2.5/8)	00(3.7/8)	02(3/8)	01(3/8)	*
+03(2.5/8)	00(3.7/8)	02(3/8)	01(3/8)	*
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	04(F1-1/7000)	00(F1-1/7000)	01(F1-1/7000)
+01(F1-1/7000)	04(F1-1/7000)	00(F1-1/7000)	01(F1-1/7000)																																																																																																
+cLED SET End
+
+
+Loader Set
+2	3																																																																																																
+Loader SET End
+
+OSC Set
+3	4																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																															
+OSC POS SET End

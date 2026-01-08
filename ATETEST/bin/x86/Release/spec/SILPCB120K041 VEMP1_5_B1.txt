@@ -1,0 +1,149 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCB120K041 VEMP1_5_B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:8207
+Relay Count2:2100
+HP Relay:28
+POW Relay:385
+Pass Relay:0000
+Fail Relay:0000
+PassactionRelay1:1000;4000
+PassactionRelay1 Time:0
+FailactionRelay1:2000;8000
+FailactionRelay1 Time:0
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):12
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:11
+LifeTime:
+LED TEST_LP:8
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:1
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:25
+Green Hue Min:10
+Yellow Hue Max:1
+Yellow Hue Min:1
+Red Saturation Max:100
+Red Saturation Min:70
+Green Saturation Max:100
+Green Saturation Min:70
+Yellow Saturation Max:100
+Yellow Saturation Min:50
+Red Bright Min:5
+Yellow Bright Min:100
+Green Bright Min:0
+OSC USE:N
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	PF	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	V1(Test)	V2(Test)	I1(Test)	Other Item9	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	LED9	LED10	LED11	LED12	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	Other Item7	Other Item8																																																																																	
+DUT No.	Step	Power(W)	PF	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	V1(Test)	V2(Test)	I1(Test)	Other Item9	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	LED9	LED10	LED11	LED12	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	Other Item7	Other Item8																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	PFL/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Load(I)2_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(I)1_L/H	Other Item9 L/H	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	LED9	LED10	LED11	LED12	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	Other Item5 L/H	Other Item6 L/H	Other Item7 L/H	Other Item8 L/H
+SetHead End
+Test Start
+1	ATE Testing	*	*	*	*	*	00000000H#0S	0	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	 待机功率 Stqndby Power	*	*	*	*	*	00010001H#0S	0	0	Loop 6620-1(1/2-1/1.99)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	 待机功率 Stqndby Power	*	*	*	*	*	*	0.6	0.06-1	6620-1(1/2-1/1.99)	*	*	*	*	*	*	*	*	*	*	OFF	OFF	OFF	OFF	OFF	OFF	OFF	OFF	OFF	OFF	OFF	OFF	*	*	*	*	*	*	*	*	
+4	电池满充测试(A&D组)功率	*	*	*	*	*	00C300C3H#0S	0	5-5	Loop 6620-1(1/2-1/1.99)	*	*	*	*	*	*	Loop AD(12/28~0/3)_x2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED2 ON	Loop Relay XLED8 ON	*	*	*	*	*	*	
+5	电池满充测试(A&D组)功率	*	*	*	*	*	*	0.2	0.06-5	6620-1(1/2-1/1.99)	*	*	*	*	*	*	AD(CH12/CH28~0/3)_x2	*	*	*	OFF	ON	OFF	OFF	OFF	OFF	OFF	ON	OFF	OFF	OFF	OFF	*	*	*	*	*	*	*	*	
+6	电池满充测试(B&E组)功率	*	*	*	*	*	00010001H#0S	0.1	0-30	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	电池满充测试(B&E组)功率	*	*	*	*	*	00050005H#0S	0	5-30	Loop 6620-1(1/2-1/1.99)	*	*	*	*	*	*	Loop AD(12/28~0/3)_x2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED4 ON	Loop Relay XLED10 ON	Loop Relay XLED2 OFF	Loop Relay XLED8 OFF	*	*	*	*	
+8	电池满充测试(B&E组)功率	*	*	*	*	*	*	0.3	0.05-30	6620-1(1/2-1/1.99)	*	*	*	*	*	*	AD(CH12/CH28~0/3)_x2	*	*	*	OFF	OFF	OFF	ON	OFF	OFF	OFF	OFF	OFF	ON	OFF	OFF	*	*	*	*	*	*	*	*	
+9	电池满充测试(C&F组)功率	*	*	*	*	*	00010001H#0S	0.1	0-30	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	电池满充测试(C&F组)功率	*	*	*	*	*	00090009H#0S	0	5-30	Loop 6620-1(1/2-1/1.99)	*	*	*	*	*	*	Loop AD(12/28~0/3)_x2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED6 ON	Loop Relay XLED12 ON	Loop Relay XLED4 OFF	Loop Relay XLED10 OFF	*	*	*	*	
+11	电池满充测试(C&F组)功率	*	*	*	*	*	*	0.3	0.05-30	6620-1(1/2-1/1.99)	*	*	*	*	*	*	AD(CH12/CH28~0/3)_x2	*	*	*	OFF	OFF	OFF	OFF	OFF	ON	OFF	OFF	OFF	OFF	OFF	ON	*	*	*	*	*	*	*	*	
+12	USB(2.4A)带载功率测量	*	*	*	*	*	00010001H#0S	0.1	0-0.080	*	*	*	*	*	*	*	*	*		*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+13	USB(2.4A)带载功率测量	*	*	*	*	*	00210021H#0S	0	0-0.080	Loop 6620-1(1/2-12/18)	*	*	*	*	*	*	*	*		*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	USB(2.4A)带载功率测量	*	*	*	*	*	*	0.2	0-0.080	6620-1(1/2-12/18)	*	*	*	*	*	*	*	*		*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+15	TEST Ofthe A SideOfthefan	*	*	*	*	*	00520052H#0.1S	0	0.026-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+16	TEST Ofthe A SideOfthefan	*	*	*	*	*	00530053H#0S	0	0.026-50	*	*	*	*	*	*	*	Loop AD(12/28~19/22)_x4.8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	TEST Ofthe A SideOfthefan	*	*	*	*	*	*	0.1	0.026-50	*	*	*	*	*	*	*	AD(CH12/CH28~19/22)_x4.8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+18	TEST Ofthe B SideOfthefan	*	*	*	*	*	00920092H#0.1S	0	0.026-50	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+19	TEST Ofthe B SideOfthefan	*	*	*	*	*	00930093H#0S	0	0.026-50	*	*	*	*	*	*	*	Loop AD(12/28~19/22)_x4.8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	TEST Ofthe B SideOfthefan	*	*	*	*	*	*	0.3	0.026-50	*	*	*	*	*	*	*	AD(CH12/CH28~19/22)_x4.8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+21	电池未充满测试(A&D组)功率	*	*	*	*	*	00D200D2H#0S	0.1	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+22	电池未充满测试(A&D组)功率	*	*	*	*	*	00D300D3H#0S	0	9-5	Loop 6620-1(1/2-200/310)	*	*	*	*	*	*	Loop AD(12/28~19/22)_x4.5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED7 ON	*	*	*	*	*	*	
+23	电池未充满测试(A&D组)功率	*	*	*	*	*	*	0.2	0.06-5	6620-1(1/2-200/310)	*	*	*	*	*	*	AD(CH12/CH28~19/22)_x4.5	*	*	*	ON	OFF	OFF	OFF	OFF	OFF	ON	OFF	OFF	OFF	OFF	OFF	*	*	*	*	*	*	*	*	
+24	电池满充测试(B&E组)功率	*	*	*	*	*	00110011H#0S	0.1	0-30	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+25	电池满充测试(B&E组)功率	*	*	*	*	*	00150015H#0S	0	9-30	Loop 6620-1(1/2-200/310)	*	*	*	*	*	*	Loop AD(12/28~19/22)_x4.5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED3 ON	Loop Relay XLED9 ON	Loop Relay XLED1 OFF	Loop Relay XLED7 OFF	*	*	*	*	
+26	电池满充测试(B&E组)功率	*	*	*	*	*	*	0.3	0.05-30	6620-1(1/2-200/310)	*	*	*	*	*	*	AD(CH12/CH28~19/22)_x4.5	*	*	*	OFF	OFF	ON	OFF	OFF	OFF	OFF	OFF	ON	OFF	OFF	OFF	*	*	*	*	*	*	*	*	
+27	电池满充测试(C&F组)功率	*	*	*	*	*	00110011H#0S	0.1	0-30	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	电池满充测试(C&F组)功率	*	*	*	*	*	00190019H#0S	0	5-30	Loop 6620-1(1/2-200/310)	*	*	*	*	*	*	Loop AD(12/28~19/22)_x2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED5 ON	Loop Relay XLED11 ON	Loop Relay XLED3 OFF	Loop Relay XLED9 OFF	*	*	*	*	
+29	电池满充测试(C&F组)功率	*	*	*	*	*	*	0.3	0.05-30	6620-1(1/2-200/310)	*	*	*	*	*	*	AD(CH12/CH28~19/22)_x2	*	*	*	OFF	OFF	OFF	ON	OFF	OFF	OFF	OFF	OFF	OFF	ON	OFF	*	*	*	*	*	*	*	*	
+30	Power off	*	*	*	*	*	00180018H#0S	0.8	0.035-0.080	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(1.5/1.725)	01(1.73/8)	02(1/1.725)	03(1.73/8)	04(1/1.725)	05(1.73/8)	06(1.5/1.725)	07(1.73/8)	08(1/1.725)	09(1.73/8)	10(1/1.725)	11(1.73/8)
+16(1.5/1.725)	17(1.73/8)	18(1/1.725)	19(1.73/8)	20(1/1.725)	21(1.73/8)	22(1.5/1.725)	23(1.73/8)	24(1/1.725)	25(1.73/8)	26(1/1.725)	27(1.73/8)
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1	2
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

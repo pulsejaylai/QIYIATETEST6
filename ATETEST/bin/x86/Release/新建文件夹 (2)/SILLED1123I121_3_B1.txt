@@ -1,0 +1,162 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILVA SILLED1123I121__3__B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:60
+PSM Relay:50
+Relay Count2:600
+Pass Relay:0400
+Fail Relay:0000
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):4
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:0
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:20
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:58
+Green Saturation Max:100
+Green Saturation Min:88
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Red Bright Min:50
+Yellow Bright Min:50
+Green Bright Min:50
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	V1(Load)	V1(Test)	I1(Test)	I2(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3	Other Item4																																																																															
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	V1(Load)	V1(Test)	I1(Test)	I2(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3	Other Item4																																																																												
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Other(V)1_L/H	R-Other(I)1_L/H	R-Other(I)2_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H
+SetHead End
+Test Start
+1	电池断电	*	*	*	*	0004H#0S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	开机预充电流,电池2V	*	*	*	*	000CH#0S	0	0-10	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 FLASH	*	*	
+3	开机预充电流,电池2V	*	*	*	*	*	0.1	0.003	*	*	LD1-(0.020/0.110)	*	*	*	*	*	OFF	OFF	OFF	*	*	*	*	
+4	小于3.5V充电电流，第一个红灯闪亮	*	PSM1-4.5/0.01_4.5/0.01	*	LD1_CV/3.3	0004H#0S	0	0-10	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0.4/0.55)_0004H0004H0004H#0S_0004H0004H0004H#0S	Loop Relay XLED1 FLASH	*	*	
+5	小于3.5V充电电流，第一个红灯闪亮	*	*	*	*	*	0.1	0.003	*	*	LD1-(0.4/0.55)	*	*	*	*	*	OFF	OFF	OFF	*	*	*	*	
+6	3.6V充电电流，第二个红灯闪亮	*	*	*	LD1_CV/3.9	*	0.7	0.1	*	*	LD1-(0.4/0.55)	*	*	*	*	*	*	*	*	*	*	*	*	
+7	4.0V充电电流，第三个红灯闪亮	*	*	*	LD1_CV/3.94	*	0.7	0.1	*	*	LD1-(0.4/0.55)	*	*	*	*	*	*	*	*	*	*	*	*	
+8	大于4.05V充电电流，第四个红灯闪亮	*	*	*	LD1_CV/4.15	*	0	0-10	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED4 FLASH	*	*	*	
+9	大于4.05V充电电流，第四个红灯闪亮	*	*	*	*	*	0	0	*	*	LD1-(0.4/0.55)	*	*	*	*	*	*	*	*	*	*	*	*	
+10	4.2V满充测试	*	*	*	LD1_CV/4.4	*	0	10	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED2 ON	Loop Relay XLED3 ON	Loop Relay XLED4 ON	
+11	4.2V满充测试	*	*	*	*	*	0.1	0.003	*	*	LD1-(0.00/0.015)	*	*	*	*	*	ON	ON	ON	*	*	*	*	
+12	电池断电	*	PSM1-0/0.01_0/0.01	*	LD1_CV/3.6	0004H#0S	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+13	3.6V充电电流	*	PSM1-4.2/0.01_4.2/0.01	*	*	000CH#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0.4/0.55)_000CH000CH000CH#0S_000CH000CH000CH#0S	*	*	*	
+14	3.6V充电电流	*	*	*	*	*	0.1	0	*	*	LD1-(0.4/0.55)	*	*	*	*	*	*	*	*	*	*	*	*	
+15	USB电压大于6V不充电 	*	*	M88-6.2/1.5_6.2/1.5	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0/0.015)_000CH000CH000CH#0S_000CH000CH000CH#0S	*	*	*	
+16	电池断电	*	PSM1-0/0.01_0/0.01	*	*	0004H#0S	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	3.6V充电电流	*	PSM1-4.2/0.01_4.2/0.01	M88-5/1.5_5/1.5	*	000CH#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0.4/0.55)_000CH000CH000CH#0S_000CH000CH000CH#0S	*	*	*	
+18	USB电压小于3.8V不充电 	*	*	M88-3.6/1.5_3.6/1.5	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0/0.015)_000CH000CH000CH#0S_000CH000CH000CH#0S	*	*	*	
+19	电池输入4.2V供电	*	PSM1-4.2/2_4.2/2	M88-0/1.5_0/1.5	LD1_CC/0	0000H#0S	0.1	0	*	*	*	*	*	*	*	*	*	*	*	 	*	*	*	
+20	按按键开机低档,四个绿灯亮	*	*	*	*	0010H#0S	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+21	按按键开机低档,四个绿灯亮	*	*	*	*	0000H#0S	0	6	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED2 ON	Loop Relay XLED3 ON	Loop Relay XLED4 ON	
+22	按按键开机低档,四个绿灯亮	*	*	*	*	*	0.060	0.003	*	*	*	*	*	*	*	ON	ON	ON	ON	*	*	*	*	
+23	低档,输入电流10-50mA,LED灯电流：10-40mA	*	*	*	*	*	0	0.030-0.050	*	*	*	*	*	Loop3 HP1(0.0010/0.0050)_0040_0100	*	*	*	*	*	Loop Relay I PMI1(0.010/0.050)_0000H0000H0000H#0S_0000H0000H0000H#0S	*	*	*	
+24	低档,输入电流10-50mA,LED灯电流：10-40mA	*	*	*	*	*	0.1	0-0.05	*	*	*	*	*	HP1(0.0010/0.0050)_0040_0100	PSM1(0.010/0.050)_0000_0000	*	*	*	*	*	*	*	*	
+25	按按键 转为中档,输入电流200-300mA,LED灯电流：200-300mA	*	*	*	*	0010H0000H#0.2S	0	0.030-0.050	*	*	*	*	*	Loop3 HP1(0.0200/0.0300)_0040_0100	*	*	*	*	*	Loop Relay I PMI1(0.200/0.300)_0000H0000H0000H#0S_0000H0000H0000H#0S	*	*	*	
+26	按按键 转为中档,输入电流200-300mA,LED灯电流：200-300mA	*	*	*	*	*	0.1	0-0.05	*	*	*	*	*	HP1(0.0200/0.0300)_0040_0100	PSM1(0.2/0.3)_0000_0000	*	*	*	*	*	*	*	*	
+27	按按键 转为高档,输入电流650-750mA,LED灯电流：560-640mA	*	*	*	*	0010H0000H#0.2S	0	0.030-0.050	*	*	*	*	*	Loop3 HP1(0.06/0.08)_0040_0100	*	*	*	*	*	Loop Relay I PMI1(0.6/0.8)_0000H0000H0000H#0S_0000H0000H0000H#0S	*	*	*	
+28	按按键 转为高档,输入电流650-750mA,LED灯电流：560-640mA	*	*	*	*	*	0.1	0-0.05	*	*	*	*	*	HP1(0.06/0.08)_0040_0100	PSM1(0.6/0.8)_0000_0000	*	*	*	*	*	*	*	*	
+29	按按键关机	*	*	*	*	0010H#1S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+30	按按键关机	*	*	*	*	0000H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I PMI1(0/0.009)_0000H0000H0000H#0S_0000H0000H0000H#0S	*	*	*	
+31	按按键红灯电流测试	*	*	*	*	0010H#1S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+32	按按键红灯电流测试	*	*	*	*	0000H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I PMI1(0.01/0.03)_0000H0000H0000H#0S_0000H0000H0000H#0S	*	*	*	
+33	按按键红灯电流测试	*	*	*	*	*	0.050	0	*	*	*	*	*	*	PSM1(0.01/0.03)_0000_0000	*	*	*	*	*	*	*	*	
+34	按按键关机	*	*	*	*	0010H#1S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+35	按按键关机	*	*	*	*	0000H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I PMI1(0/0.009)_0000H0000H0000H#0S_0000H0000H0000H#0S	*	*	*	
+36	预充电流,电池小于2.7V	*	PSM1-4.5/0.01_4.5/0.01	M88-5/1.5_5/1.5	LD1_CV/3.6	000CH#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0.4/0.55)_000CH000CH000CH#0S_000CH000CH000CH#0S	*	*	*	
+37	电池输入3.15V供电	*	PSM1-3.2/2_3.2/2	M88-0/0_0/0	LD1_CC/0	0000H#0S	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+38	按按键开机低档,四个绿灯亮	*	*	*	*	0010H#0S	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+39	按按键开机低档,四个绿灯亮	*	*	*	*	0000H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I PMI1(0.01/0.05)_0000H0000H0000H#0S_0000H0000H0000H#0S	*	*	*	
+40	低电压保护测试	*	PSM1-2.8/2_2.8/2	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I PMI1(0/0.009)_0000H0000H0000H#0S_0000H0000H0000H#0S	*	*	*	
+41	待机电流	*	*	*	*	*	0	0.03-0.05	*	*	*	*	*	Loop3 HP1(0.0000010/0.0000300)_0001_0002	*	*	*	*	*	*	*	*	*	
+42	电池断电	*	PSM1-0/2_0/2	*	*	*	1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+43	预充电流,电池小于2.7V	*	PSM1-4.5/0.01_4.5/0.01	M88-5/1.5_5/1.5	LD1_CV/3.6	000CH#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0.4/0.55)_000CH000CH000CH#0S_000CH000CH000CH#0S	*	*	*	
+44	电池输入4.2V供电	*	PSM1-4.2/2_4.2/2	M88-0/0_0/0	LD1_CC/0	0000H#0S	0.1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+45	按按键开机低档,四个绿灯亮	*	*	*	*	0010H#0S	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+46	按按键开机低档,四个绿灯亮	*	*	*	*	0000H#0S	0	0.03-0.05	*	*	*	*	*	Loop3 HP1(0.001/0.005)_0040_0100	*	*	*	*	*	Loop Relay I PMI1(0.01/0.05)_0000H0000H0000H#0S_0000H0000H0000H#0S	*	*	*	
+47	放电NTC短路保护测试	*	*	*	*	0020H#0S	0	0.03-0.05	*	*	*	*	*	Loop3 HP1(-0.0001/0.0001)_0040_0100	*	*	*	*	*	Loop Relay I PMI1(0/0.009)_0020H0020H0020H#0S_0020H0020H0020H#0S	*	*	*	
+48	断电测试完成	*	PSM1-0/2_0/2	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(2.3/8)	01(1/8)	02(1.3/8)	03(2/8)
+04(2.3/8)	05(1/8)	06(1.3/8)	07(2/8)																																																																																																				
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)																																																																																																
+01(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	01(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1	2																																																																																															
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

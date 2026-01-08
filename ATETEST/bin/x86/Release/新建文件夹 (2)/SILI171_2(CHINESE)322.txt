@@ -1,0 +1,121 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:3678
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+Tek3000A_gAddr:169.254.247.201
+AC Power_gAddr:15
+G1_DC1_gAddr:9;9
+G1_DC2_gAddr:0
+NI-USB:N
+M88_Addr:com1
+M88_BaudRate:9600
+CurrSence_Addr:01
+ICATSCAN:Y
+BarCode Length:36
+MesChannl:5
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:0
+Relay Count:60
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:7
+HP34970_gAddr:9
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:8000
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):3
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:2
+G2_DC1_gAddr:8;8
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:10
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:20
+Yellow Hue Min:44
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Red Bright Min:70
+Yellow Bright Min:70
+Green Bright Min:70
+OSC USE:Y
+OSC Channl:1
+PM3_Add=D:\WORK\m18_130v00e3\m18_130v00e3.pm3
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item227(VPP)	Other Item2																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item227(VPP)	Other Item2																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	Other Item227 L/H(VPP)	Other Item2 L/H	
+SetHead End
+Test Start
+1	TEST	*	*	*	*	*	0001H#0.02S	0	0.01-0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ProcessTimeStart	
+2	TEST(34970A )	*	*	*	*	*	*	0	0.002	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ProcessTimeEnd(0/10000)	
+Test End
+
+LED Set
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*
+LED SET End
+
+
+cLED Set
+02(F1-50/7000)	04(F1-50/7000)	02(F1-1/7000)	01(F1-1/7000)
+02(F1-50/7000)	04(F1-50/7000)	02(F1-1/7000)	01(F1-1/7000)																																																																																																
+cLED SET End
+
+
+Loader Set
+2	3	
+2	2	
+Loader SET End
+
+OSC Set
+1	4																																																																																																																																																																																															
+OSC SET End
+
+OSC POS Set
+30																																																																																																																																																																																																
+OSC POS SET End

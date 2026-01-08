@@ -1,0 +1,285 @@
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.014		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.2		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0516		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0508		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0462		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.048		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	-999		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	-999		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0497		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0508		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0494		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0542		
+2	1	TEST	FAIL																	0.033125		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.05		
+2	1	TEST	FAIL																	0.034531		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0445		
+2	1	TEST	FAIL																	5.0419		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.047		
+2	1	TEST	FAIL																	5.0384		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0427		
+2	1	TEST	FAIL																	5.0373		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0547		
+2	1	TEST	FAIL																	5.0528		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0598		
+2	1	TEST	FAIL																	5.0478		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.1024		
+2	1	TEST	FAIL																	0.1024		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.1024		
+2	1	TEST	FAIL																	0.1024		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.1024		
+2	1	TEST	FAIL																	0.1024		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0531		
+2	1	TEST	FAIL																	5.0527		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0573		
+2	1	TEST	FAIL																	5.0502		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0545		
+2	1	TEST	FAIL																	5.0503		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	5.0589		
+2	1	TEST	FAIL																	0.045781		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.029375		
+2	1	TEST	FAIL																	0.031562		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	9.9E+37		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.031094		
+2	1	TEST	FAIL																	0.032344		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.033125		
+2	1	TEST	FAIL																	0.034375		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.03125		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.029219		
+2	1	TEST	FAIL																	0.029219		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.032344		
+2	1	TEST	FAIL																	0.029687		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.003		
+2	1	TEST	FAIL																	0.0030625		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	0.2		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	0.28		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	9.9E+37		
+2	1	TEST	FAIL																	0.2		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.28		
+2	1	TEST	FAIL																	0.24		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	-999		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	-999		
+2	1	TEST	FAIL																	-999		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.28		
+2	1	TEST	FAIL																	0.24		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+1	1	TEST	FAIL																	0.018		
+2	1	TEST	FAIL																	0.016		
+1	2	TEST(34970A )																				
+2	2	TEST(34970A )																				

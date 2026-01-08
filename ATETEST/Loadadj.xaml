@@ -1,0 +1,37 @@
+﻿<Window x:Class="ATETEST.Loadadj"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ATETEST"
+        mc:Ignorable="d"
+        Title="Loadadj" Height="450" Width="800" Loaded="Window_Loaded" KeyDown="Window_KeyDown">
+    <Window.Background>
+        <LinearGradientBrush EndPoint="0.497,1.167" StartPoint="0.503,-0.167">
+            <GradientStop Color="WhiteSmoke" Offset="0"/>
+            <GradientStop Color="#561199" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+
+    <Grid x:Name="rootGrid" Margin="0,0,3.6,0">
+        <local:BattaryProgress 
+            
+            x:Name="BP1" Margin="30,35,154,339" IsOnCharge="True" Visibility="Hidden"/>
+
+        <local:BattaryProgress 
+            
+            x:Name="BP2" Margin="30,121,154,253" IsOnCharge="True" Visibility="Hidden"/>
+        <local:BattaryProgress 
+            
+            x:Name="BP3" Margin="30,219,154,155" IsOnCharge="True" Visibility="Hidden"/>
+
+        <local:BattaryProgress 
+            
+            x:Name="BP4" Margin="30,311,154,63" IsOnCharge="True" Visibility="Hidden"/>
+        <Label x:Name="Result1" Content="正常" Visibility="Hidden" HorizontalAlignment="Left" Height="50" Margin="652,37,0,0" VerticalAlignment="Top" Width="101" Foreground="Green" FontSize="25" FontStyle="Normal" FontWeight="DemiBold" FontFamily="./#仿宋_GB2312"/>
+        <Label x:Name="Result2" Content="正常" Visibility="Hidden" HorizontalAlignment="Left" Height="50" Margin="652,121,0,0" VerticalAlignment="Top" Width="101" Foreground="Green" FontSize="25" FontStyle="Normal" FontWeight="DemiBold" FontFamily="./#仿宋_GB2312"/>
+        <Label x:Name="Result3" Content="正常" Visibility="Hidden" HorizontalAlignment="Left" Height="50" Margin="652,221,0,0" VerticalAlignment="Top" Width="101" Foreground="GreenYellow" FontSize="25" FontStyle="Normal" FontWeight="DemiBold" FontFamily="./#仿宋_GB2312"/>
+        <Label x:Name="Result4" Content="正常" Visibility="Hidden" HorizontalAlignment="Left" Height="50" Margin="652,313,0,0" VerticalAlignment="Top" Width="101" Foreground="Orange" FontSize="25" FontStyle="Normal" FontWeight="DemiBold" FontFamily="./#仿宋_GB2312"/>
+        <Button x:Name="button1" Content="Button" HorizontalAlignment="Left" Height="38" Margin="317,371,0,0" Visibility="Collapsed"  VerticalAlignment="Top" Width="108" Click="button1_Click"/>
+    </Grid>
+</Window>

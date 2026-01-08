@@ -1,0 +1,27 @@
+DUT No	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item227(VPP)	Other Item2	
+1	1	TEST	PASS																	*		
+2	1	TEST	PASS																	*		
+3	1	TEST	PASS																	*		
+4	1	TEST	PASS																	*		
+1	2	TEST(34970A )	FAIL																	*	5	
+2	2	TEST(34970A )	FAIL																	*	5	
+3	2	TEST(34970A )	FAIL																	*	5	
+4	2	TEST(34970A )	FAIL																	*	5	
+DUT No	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item227(VPP)	Other Item2	
+1	1	TEST	PASS																	*		
+2	1	TEST	PASS																	*		
+3	1	TEST	PASS																	*		
+4	1	TEST	PASS																	*		
+1	2	TEST(34970A )	FAIL																	*	22	
+2	2	TEST(34970A )	FAIL																	*	22	
+3	2	TEST(34970A )	FAIL																	*	22	
+4	2	TEST(34970A )	FAIL																	*	22	
+DUT No	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item227(VPP)	Other Item2	
+1	1	TEST	PASS																	*		
+2	1	TEST	PASS																	*		
+3	1	TEST	PASS																	*		
+4	1	TEST	PASS																	*		
+1	2	TEST(34970A )	FAIL																	*	23	
+2	2	TEST(34970A )	FAIL																	*	23	
+3	2	TEST(34970A )	FAIL																	*	23	
+4	2	TEST(34970A )	FAIL																	*	23	

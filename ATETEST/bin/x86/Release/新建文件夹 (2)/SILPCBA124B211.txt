@@ -1,0 +1,152 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA124B211__GKS187
+LoaderA_gAddr:0
+LoaderB_gAddr:0
+AC Power_gAddr:0
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+PDM18_Addr:com14
+PDM18_BaudRate:4800
+MotorSpeed_Addr:com5
+MotorSpeed_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:90000
+Relay Count2:690
+HP Relay:35
+Pass Relay:0000
+Fail Relay:0000
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:1
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):2
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:8;9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:13
+Yellow Hue Max:20
+Yellow Hue Min:49
+Blue Hue Max:50
+Blue Hue Min:30
+Red Saturation Max:100
+Red Saturation Min:88
+Green Saturation Max:100
+Green Saturation Min:88
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Blue Saturation Max:100
+Blue Saturation Min:30
+Red Bright Min:50
+Yellow Bright Min:50
+Green Bright Min:50
+Blue Bright Min:20
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Other Item3	Other Item4	Other Item5	I1(Test)	I2(Test)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	LED1	LED2	Other Item1	Other Item2																																																																											
+DUT No.	Step	Other Item3	Other Item4	Other Item5	I1(Test)	I2(Test)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	LED1	LED2	Other Item1	Other Item2																																																																										
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Command String	Delay	TimeOut	Other Item3 L/H	Other Item4 L/H	Other Item5 L/H	R-Other(I)1_L/H	R-Other(I)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(V)7_L/H	R-Other(V)8_L/H	LED1	LED2	Other Item1 L/H	Other Item2 L/H
+SetHead End
+Test Start
+1	StepA:Test of EOL internal test of PCBA  and  PressPotiSW D*MM 3LOOP_Line	*	*	*	Mes:开始测试	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	StepA:Test of EOL internal test of PCBA  and  PressPotiSW D*MM 3LOOP_Line	*	M88-21/20_21/20	*	0700H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	Connect the dummy battery (CODE:500R, NTC:6.8K)	*	*	*	07B0H#0S	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+4	DC Power On 21V	*	*	*	03B0H#0S	0.8	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	NTC to USB-TTL	*	*	*	0330H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+6	Power up message I*F FALSE GO BACK TO 1	*	*	*	*	0	6	BoschReadOnly2(FF 80 50 1C 03 00 53 57 30 30 37)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	Test Phase1 for PCBA Potted(SKI*P:6/7)	*	*	*	*	0	6	BoschWrite&Read2(FF 80 20 0C 20 00 03 21 00 01_FF 80 21 12 21 00 01 22 00 00 23 00 00 00 00 00)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+8	Switch BatteryCode to 12.9K and Release PotiSW	*	M88-14/20_14/20	*	*	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+9	Switch BatteryCode to 12.9K and Release PotiSW-1	*	*	*	0230H0250H#0.1S	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	Test Phase2 for PCBA Potted	*	*	*	*	0	6	BoschWrite&Read2(FF 80 20 0C 20 00 03 21 00 02_FF 80 21 12 21 00 02 22 00 00 23 00 00 00 00 00)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+11	Check IQuiescent of Phase 2	*	*	*	*	0	0-0	Loop Relay I M88(0.001/0.080)_0250H0250H0250H#0S	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+12	Check IQuiescent of Phase 2	*	*	*	*	0.1	0-0	M88 Input I(0.001/0.080)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+13	EOL Of Frame	*	*	*	*	0.1	6	BoschWrite&Read2(FF 80 55 06 B4 17_FF 80 55 06 B4 17)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	StepB:Test of variable speed Function 	*	*	*	*	0.1	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+15	Insert the dummy battery pack(CODE:12.9K,NTC:6.8K)	*	M88-0/20_0/20	*	00C4H#0S	3	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+16	Connect the electronic module with the DC 21V	*	M88-21/20_20.5/20	*	*	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	Connect the electronic module with the DC 21V	*	*	*	00D4H11D4H#0.2S	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+18	Trigger the switch max to measure speed of motor	*	*	*	*	0	0-8	Loop MotorSpeed(26600/29400)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+19	Trigger the switch max to measure speed of motor	*	*	*	*	0	0-0	Loop Relay I M88(8/15)_11D4H11D4H11D4H#0S	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	Trigger the switch max to measure speed of motor	*	*	*	*	0	6	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+21	Trigger the switch max to measure speed of motor-1	*	*	*	00D4H10D4H00D0H#0.2S	0	0-0	Loop Relay I M88(0.13/0.15)_00D0H00D0H00D0H#0S	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+22	Trigger the switch max to measure speed of motor-1	*	*	*	*	0	0.003	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	
+23	Trigger the switch max to measure speed of motor-1	*	*	*	*	0	0-0	Loop Relay I M88(0.05/0.07)_00D0H00D0H00D0H#0S	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+24	Trigger the switch max to measure speed of motor-1	*	*	*	*	0	0.003	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	
+25	StepC:Test of leakage current and residual current	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+26	Connect the potted electronic with the battery dummy(CODE:12.9K, NTC:6.8K) and motor	*	*	*	00C0H#0S	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+27	Connect the electronic module with the DC 21V/Don't trigger the switch, keep on release to check Ileakage	*	M88-13.8/20_13.8/20	*	00D0H#0S	0	0.030-0	*	*	*	Loop3 34465(0.0000000001/0.000000500)_0001	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	Connect the electronic module with the DC 21V/Don't trigger the switch, keep on release to check Ileakage	*	*	*	*	0.1	0-0	*	*	*	34465(0.0000000001/0.000000500)_0001	*	*	*	*	*	*	*	*	*	*	*	*	*	
+29	Trigger the switch,check Iresidual current	*	*	*	01D0H#0S	0	0.030-0	*	*	*	Loop3 34465(0.0000000001/0.0010)_0001	*	*	*	*	*	*	*	*	*	*	*	*	*	
+30	Trigger the switch,check Iresidual current	*	*	*	*	0.1	0-0	*	*	*	34465(0.0000000001/0.0010)_0001	*	*	*	*	*	*	*	*	*	*	*	*	*	
+31	Test Complete COM OPEN	*	M88-0/20_0/20	*	0000H#0S	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(3/10)	01(1/3.5)	04(0.015/2)	03(5.2/8)																																																																																																					
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)																																																																																												
+cLED SET End
+
+
+Loader Set
+1
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

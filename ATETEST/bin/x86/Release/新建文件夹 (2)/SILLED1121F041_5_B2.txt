@@ -1,0 +1,161 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILLED1121F041__5__B1
+LoaderA_gAddr:0
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+Power Meter1_gAddr:11
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+RS485 Addr:com1;com2
+Lux Addr:0B;0A
+Pass Relay:0800
+Fail Relay:0000
+Relay Count:8
+Start Signal:12
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):1
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:0
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Lux Flash Min:80
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:30
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:20
+Red Bright Min:30
+Yellow Bright Min:80
+Green Bright Min:180
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	V1(Test)	LED1	Other Item1	I1(Test)																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	V1(Test)	LED1	Other Item1	I1(Test)																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Other(V)1_L/H	LED1	Other Item1 L/H	R-Other(I)1_L/H
+SetHead End
+Test Start
+1	耐压测试	0/0	*	*	*	*	4030HC030H4030H#0.3S	11	0.3	*	*	AD2(CH15/CH15-5/10)x1	*	*	*	
+2	OFF	*	PSM2-16.25/4_16.25/4	*	*	*	0032H#0.1S	0.3	0.3	*	*	*	*	*	*	
+3	16.3不开机	*	PSM2-16.25/4_16.25/4	*	*	*	00F2H0032H#0.7S	0.1	0.3	*	*	*	*	Lux(-1/1)_0000_0000		
+4	16.9V开机	*	PSM2-16.95/4_16.95/4	*	*	*	00F2H0032H#0.7S	0.1	0.3	*	*	*	*	Lux(290/1200)_0000_0000		
+5	Bat调至21V	*	PSM2-21/4_21/4	*	*	*	*	0.5	0.3	*	*	*	*	Loop Relay I Lux(900/1200)_0032H0040H#0.7-1.5S_0032H0080H#0.7-1.5S		
+6	Bat=16.2V灯不闪	*	PSM2-16.2/4_16.3/4	*	*	*	0032H#0.2S	0.2	0	*	*	*	*	Lux(900/1200)_0000_0000		
+7	Bat=15.7+/-0.15V灯慢闪 	*	PSM2-15.85/4_15.85/4	*	*	*	*	0	0.3-6.3	*	*	*	Lux FLASH		*	
+8	恢复正常_Bat电压	*	PSM2-17.54/4_17.54/4	*	*	*	*	0	0.1-3	*	*	*	*	Lux(900/1200)_0000_0000		
+9	Bat=15.2V不保护	*	PSM2-15.2/4_15.2/4	*	*	*	*	0.3	0	*	*	*	*	Lux(900/1200)_0000_0000		
+10	低压保护15.0V+/-0.15	*	PSM2-15.1/4_15.1/4	*	*	*	*	2	0.1-3	*	*	*		Lux(-1/1)_0000_0000	PSM1(-0.1/0.1)_0000_0000	
+11	17V不开机	*	PSM2-17/4_17/4	*	*	*	00F2H0032H#0.7S	0.1	0.3	*	*	*	*	Lux(-1/1)_0000_0000	HP2-(0.000010/0.00005)_0004_0008	
+12	等待2S	*	PSM2-0/0_0/0	*	*	*	0030H#0.2S	2	0.3	*	*	*	*	*	*	
+13	开机	*	PSM2-18/4_18/4	*	*	*	0032H00F2H0032H#0.7S	1	0	*	*	*	*	Loop Relay I Lux(900/1200)_0032H0040H#0.7-1.5S_0032H0080H#0.7-1.5S		
+14	Bat=18V供电时接入adaptor供电	120/60	PSM2-18/4_18/4	*	*	*	0033H#0.3S	4.5	0	6620-1(1/2-25/35)	*	*		Lux(900/1200)_0000_0000	HP2-(0.000010/0.00005)_0004_0008	
+15	高档光照度	*	*	*	*	*	0031H#0.3S	0.1	0.3	*	*	*	*	Loop Relay I Lux(900/1200)_0031H0040H#0.7-1.5S_0031H0080H#0.7-1.5S		
+16	中档光照度	*	*	*	*	*	00F1H0031H#0.7S	0.1	0.3	*	*	*	*	Loop Relay I Lux(430/900)_0031H0040H#0.7-1.5S_0031H0080H#0.7-1.5S		
+17	低档光照度	*	*	*	*	*	00F1H0031H#0.7S	0.1	0.3	*	*	*	*	Loop Relay I Lux(290/430)_0031H0040H#0.7-1.5S_0031H0080H#0.7-1.5S		
+18	REST高档	*	*	*	*	*	00F3H0033H00F3H0033H#0.7S	0.5	0.3	*	*	*	*	Loop Relay I Lux(900/1200)_0033H0040H#0.7-1.5S_0033H0080H#0.7-1.5S		
+19	断开adaptor仅Bat供电	0/60	*	*	*	*	0032H#0.3S	0.8	0	*	*	*		Lux(900/1200)_0000_0000	PSM1(1.368/1.7)_0000_0000	
+20	OFF	*	*	*	*	*	*	0.1	0.3	*	*	*	*	*	*	
+21	接入21V	*	PSM2-21/4_21/4	*	*	*	00F2H0032H#0.7S	0.1	0.3	*	*	*	*	Lux(290/1200)_0000_0000	*	
+22	14.8V灯灭	*	PSM2-14.8/4_14.8/4	*	*	*	*	2.8	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+23	21V不开机	*	PSM2-21/4_21/4	*	*	*	00F2H0032H#0.7S	0.3	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+24	16.95V	*	PSM2-16.95/4_16.95/4	*	*	*	*	0.1	0.3	*	*	*	*	*	*	
+25	插入AC	120/60	*	*	*	*	00F3H0033H00F3H0033H#0.7S	0.1	0.3	*	*	*	*	Loop Relay I Lux2(100/1200)_0033H0040H#0.7-1.5S_0033H0080H#0.7-1.5S	*	
+26	断开AC亮灯	0/60	*	*	*	*	0032H#0.1S	0.2	0.3	*	*	*	*	Lux(290/1200)_0000_0000	*	
+27	21V开机	*	PSM2-21/4_21/4	*	*	*	*	0.1	0.3	*	*	*	*	Lux(290/1200)_0000_0000	*	
+28	14.8V灯灭	*	PSM2-14.8/4_14.8/4	*	*	*	*	2.5	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+29	21V不开机	*	PSM2-21/4_21/4	*	*	*	00F2H0032H#0.7S	0.3	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+30	16.95V	*	PSM2-16.95/4_16.95/4	*	*	*	*	0.1	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+31	插入AC按开关亮灯	120/60	*	*	*	*	00F3H0033H00F3H0033H#0.7S	0.1	0.3	*	*	*	*	Loop Relay I Lux2(100/1200)_0033H0040H#0.7-1.5S_0033H0080H#0.7-1.5S	*	
+32	插入AC按开关灯灭	*	*	*	*	*	00F3H0033H#0.7S	0.1	0.3	*	*	*	*	Loop Relay I Lux(-1/1)_0033H0040H#0.7-1.5S_0033H0080H#0.7-1.5S	*	
+33	断开AC亮灯	0/60	*	*	*	*	00F2H0032H#0.7S	0.3	0.3	*	*	*	*	Lux(290/1200)_0000_0000	*	
+34	21V	*	PSM2-21/4_21/4	*	*	*	*	0.1	0.3	*	*	*	*	Lux(290/1200)_0000_0000	*	
+35	14.8V灯灭	*	PSM2-14.8/4_14.8/4	*	*	*	*	2.5	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+36	21V不开机	*	PSM2-21/4_21/4	*	*	*	00F2H0032H#0.7S	0.2	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+37	16.25V	*	PSM2-16.25/4_16.25/4	*	*	*	*	0.1	0.3	*	*	*	*	*	*	
+38	插入AC按开关亮灯	120/60	*	*	*	*	00F3H0033H00F3H0033H#0.7S	0.2	0.3	*	*	*	*	Loop Relay I Lux2(100/1200)_0033H0040H#0.7-1.5S_0033H0080H#0.7-1.5S	*	
+39	断开AC灯灭	0/60	*	*	*	*	0032H#0.1S	2	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+40	关机	*	PSM2-0/4_0/4	*	*	*	0030H#0.1S	2	0.3	*	*	*	*	*	*	
+41	21V	*	PSM2-21/4_21/4	*	*	*	0032H00F2H0032H#0.7S	1	0.3	*	*	*	*	Lux(100/1200)_0000_0000	*	
+42	14.8V灯灭	*	PSM2-14.8/4_14.8/4	*	*	*	*	2.5	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+43	21V不开机	*	PSM2-21/4_21/4	*	*	*	00F2H0032H#0.7S	0.2	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+44	16.25V	*	PSM2-16.25/4_16.25/4	*	*	*	*	0.1	0.3	*	*	*	*	*	*	
+45	插入AC按开关亮灯	120/60	*	*	*	*	00F3H0033H00F3H0033H#0.7S	0.2	0.3	*	*	*	*	Loop Relay I Lux2(100/1200)_0033H0040H#0.7-1.5S_0033H0080H#0.7-1.5S	*	
+46	插入AC按开关灯灭	*	*	*	*	*	00F3H0033H#0.7S	0.2	0.3	*	*	*	*	Loop Relay I Lux(-1/1)_0033H0040H#0.7-1.5S_0033H0080H#0.7-1.5S	*	
+47	断开AC灯灭	0/60	*	*	*	*	00F2H0032H#0.7S	0.3	0.3	*	*	*	*	Lux(-1/1)_0000_0000	*	
+48	关机	*	PSM2-0/4_0/4	*	*	*	*	0.1	0.3	*	*	*	*	*	*	
+Test End
+
+LED Set
+03(2.5/8)	00(3.7/8)	02(3/8)	01(3/8)	*
+01(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*																																																																																																				
+LED SET End
+
+
+cLED Set
+02(F1-1/7000)	04(F1-1/7000)	00(F1-1/7000)	01(F1-1/7000)																																																																																																
+00(F1-1/7000)	01(F1-1/7000)	05(F1-1/7000)	01(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1	3																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

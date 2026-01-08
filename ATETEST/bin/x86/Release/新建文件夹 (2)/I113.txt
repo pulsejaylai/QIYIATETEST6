@@ -1,0 +1,157 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILI113
+LoaderA_gAddr:0
+LoaderB_gAddr:0
+AC Power_gAddr:0
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+NI-USB:N
+M88_Addr:com2;com3
+M88_BaudRate:9600
+Uart_Addr:com5;com6;com7;com8
+Uart_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:60
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:4
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):1
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:8;9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:1
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:10
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:20
+Yellow Hue Min:44
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Red Bright Min:70
+Yellow Bright Min:70
+Green Bright Min:70
+OSC USE:Y
+OSC Channl:2
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H	
+SetHead End
+Test Start
+1	Uart Set up	*	*	*	*	*	0000H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	Uart Set up stop on fail	*	*	PT2-14.5/0.45_14.5/0.45	*	*	0007H#0.1S	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart SETUP	*	
+3	Uart Enter ISO	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart Enter ISO	*	
+4	Uart Enter VERa	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart VERa	*	
+5	Uart ADP VOL	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart Adaptor Voltage(13.750/15.250)	*	
+6	Uart NTC	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart NTC(20/33)	*	
+7	Uart PACK	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart PACK(10.65/10.95)	*	
+8	Uart CELL	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart Cell Vol(3.525/3.675)	*	
+9	Uart HAND UNIT	*	*	*	*	*	*	0	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart Hand Unit Write2(000FH0007H#0.3S)	*	
+10	Uart LED	*	*	*	*	*	0007H#0.1S	0.2	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart LED1 ON	*	
+11	Uart LED	*	*	*	*	*	*	0.1	0.2-0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	
+12	Uart LED	*	*	*	*	*	*	0.1	0.2-0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart LED1 OFF	*	
+13	Uart LED	*	*	*	*	*	*	0.1	0.2-0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	*	
+14	Uart FAN MON	*	*	*	*	*	*	1	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart FAN Control0	*	
+15	Uart FAN MON 60Duty	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart FAN Control60	*	
+16	Uart FAN MON 0Duty	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart FAN Control0	*	
+17	Uart BRUSH MON 0Duty	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart BR Control0(0/1)	*	
+18	Uart BRUSH MON 60Duty	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart BR Control60	*	
+19	Uart BRUSH MON 0Duty	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart BR Control0(0/1)	*	
+20	Uart EXIT ISO	*	*	*	*	*	*	0.1	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart Exit ISO	*	
+21	Uart OFF	*	*	*	*	*	0000H#0.1S	0.5	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+22	Uart PS2 ON	*	*	*	*	*	0002H#0.1S	0.5	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+23	Uart TP2	*	*	*	*	*	*	1.5	0.1-0.1	*	*	*	*	*	*	HP1(0.5/3.3)_0080_0200_0800_4000	*	*	*	*	*	*	*	*	*	*	*	*	
+24	Uart SW3 ON	*	*	*	*	*	0012H#0.1S	0.5	0.3-0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+25	Uart TP27	*	*	*	*	*	*	0.2	0.1-0.1	*	*	*	*	*	*	*	HP1(1.35/1.65)_0100_0400_2000_8000	*	*	*	*	*	*	*	*	*	*	*	
+26	Uart OFF	*	*	*	*	*	0000H#0.1S	0.1	0.3-0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+27	Uart CHARGING	*	*	*	*	*	0004H0006H0007H#0.1S	2	0.3-0.3	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 PTT11(0.008/0.02)_0000_0000_0000_0000	*	*	*	*	*	*	
+28	Uart CHARGING	*	*	*	*	*	*	0	0.3-0.3	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 PTT12(0.008/0.02)_0000_0000_0000_0000	*	*	*	*	*	*	
+29	Uart CHARGING	*	*	*	*	*	*	0	0.3-0.3	*	*	*	*	*	*	*	*	*	*	*	*	TEST3 PTT21(0.008/0.02)_0000_0000_0000_0000	*	*	*	*	*	*	
+30	Uart CHARGING	*	*	*	*	*	*	0	0.3-0.3	*	*	*	*	*	*	*	*	*	*	*	*	TEST4 PTT22(0.008/0.02)_0000_0000_0000_0000	*	*	*	*	*	*	
+31	Uart CHARGING	*	*	*	*	*	*	4	0	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 PTT11(0.4/0.453)_0000_0000_0000_0000	*	*	*	*	*	*	
+32	Uart CHARGING	*	*	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 PTT12(0.4/0.453)_0000_0000_0000_0000	*	*	*	*	*	*	
+33	Uart CHARGING	*	*	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	TEST3 PTT21(0.4/0.453)_0000_0000_0000_0000	*	*	*	*	*	*	
+34	Uart CHARGING	*	*	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	TEST4 PTT22(0.4/0.453)_0000_0000_0000_0000	*	*	*	*	*	*	
+35	Uart OFF	*	*	*	*	*	0000H#0.1S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+36	Uart CELL OV	*	M88-13.2/15	*	*	*	0003H#0.1S	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart AL0x8	*	
+37	Uart ISO	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart Enter ISO	*	
+38	Uart RLAa	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart RLAa	*	
+39	Uart CUVa	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart CUVa	*	
+40	Uart BRRa	*	*	*	*	*	*	0.3	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	NOVA 3cell Uart BRRa	*	
+Test End
+
+LED Set
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)																																																																																										
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)												
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)												
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)	01(3/8)												
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+2	2	2	2																																																																																																
+Loader SET End
+
+OSC Set
+2	4																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+0	0																																																																																																																																																																																																
+OSC POS SET End

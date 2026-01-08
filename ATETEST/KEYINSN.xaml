@@ -1,0 +1,30 @@
+﻿<Window x:Class="ATETEST.KEYINSN"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ATETEST"
+        mc:Ignorable="d"
+        Title="KEYINSN" Height="180" Width="800" Loaded="Window_Loaded" Closing="Window_Closing">
+    <Window.Background>
+        <LinearGradientBrush EndPoint="0.497,1.167" StartPoint="0.503,-0.167">
+            <GradientStop Color="WhiteSmoke" Offset="0"/>
+            <GradientStop Color="#561199" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+    <Grid>
+
+
+        <TextBox x:Name="snbox" HorizontalAlignment="Left" Height="42"  TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="592" Margin="92,38,0,0" KeyDown="snbox_KeyDown">
+            <TextBox.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="4"/>
+                    <Setter Property="BorderBrush" Value="#c1d0dc"/>
+                </Style>
+            </TextBox.Resources>
+
+        </TextBox>
+        <Button x:Name="keyinok" IsEnabled="True" Visibility="Collapsed"   FontSize="15"  Content="OK" Style="{DynamicResource GlassButtonStyle}" Foreground="Gray" Background="Red" HorizontalAlignment="Left" VerticalAlignment="Top" Height="28" Width="102"  Margin="265,100,0,0" Click="keyinok_Click"/>
+
+    </Grid>
+</Window>

@@ -1,0 +1,155 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILLED1120E182MP_3_B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:64
+Relay Count2:190
+HP Relay:45
+Pass Relay:8000
+Fail Relay:0000
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:7
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):1
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:2
+G2_DC1_gAddr:8;9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:13
+Yellow Hue Max:20
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:58
+Green Saturation Max:100
+Green Saturation Min:88
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Red Bright Min:50
+Yellow Bright Min:50
+Green Bright Min:50
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	I1(Load)	I2(Load)	I1(Test)	I2(Test)	LED1	LED2	Other Item1	Other Item2																																																																											
+DUT No.	Step	I1(Load)	I2(Load)	I1(Test)	I2(Test)	LED1	LED2	Other Item1	Other Item2																																																																										
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Other(I)1_L/H	R-Other(I)2_L/H	LED1	LED2	Other Item1 L/H	Other Item2 L/H
+SetHead End
+Test Start
+1	开机	*	M88-0/0_0/0	PSM2-4.2/7_4.2/7	LD1_CC/0	LD1_CC/0	0041H#0S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0/0.1)_0041H0041H0041H#0S_0041H0041H0041H#0S	*	
+2	静态电流 stop on fail	*	*	*	*	*	0051H0041H#0.2S	0	0	*	*	*	*	*	*	Loop Relay I HP2(0.000001/0.00003)_0041H0041H0041H#0S _0041H0041H0041H#0S	*	
+3	开机 stop on fail	*	*	*	*	LD1_CV/3	0027H0021#0.2S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0.02/3)_0021H0021H0021H#0S_0021H0021H0021H#0S	*	
+4	关机	*	*	PSM2-0/0_0/0	*	*	0029H#0.1S	0.3	0.1	*	*	*	*	*	*	*	*	
+5	产品高档模式校验 stop on fail	*	*	PSM2-3.65/7_3.65/7	*	*	0039H0029H#0.3S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-1.98/3)_0029H0029H0029H#0S_0029H0029H0029H#0S	*	
+6	产品高档模式校验	*	*	*	*	*	*	0	0.02	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-1.89/1.91)_0029H002BH0029H#0.06S_0029H002DH0029H#0.06S	*	
+7	产品低儅模式校验	*	*	PSM2-3.6/7_3.6/7	*	*	002FH#0.01S	2.3	0.01	*	*	*	*	*	*	*	*	
+8	产品低儅模式校验	*	*	*	*	*	0029H#0.1S	0	0.02	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0.345/0.360)_0029H002BH0029H#0.06S_0029H002DH0029H#0.06S	*	
+9	产品超低儅模式校验	*	*	*	*	*	002FH#0.01S	2.3	0.01	*	*	*	*	*	*	*	*	
+10	产品超低儅模式校验	*	*	*	*	*	0029H#0.1S	0	0.01	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0.035/0.050)_0029H002BH0029H#0.06S_0029H002DH0029H#0.06S	*	
+11	保存	*	*	*	*	*	002FH#0.01S	2.3	0.01	*	*	*	*	*	*	*	*	
+12	保存(COMM:ck color )A0	*	*	*	*	*	0029H#0.1S	0	0.1-25	*	*	*	*	LOOP GREEN	*	*	*	
+13	关机	*	*	PSM2-0/0_0/0	*	*	0021H#0.1S	1.2	0.1	*	*	*	*	*	*	*	*	
+14	高档(COMM:ck color )A0	*	*	PSM2-4.2/7_4.2/7	*	*	0031H0027H0021#0.2S	0	0.1-25	*	*	*	*	LOOP GREEN	*	Loop Relay I LDXI(CH1/CH3-1.86/1.96)_0021H0021H0021H#0S_0021H0021H0021H#0S	Loop Relay I PSMI2(1.5/1.64)_0021H0021H0021H#0S_0021H0021H0021H#0S	
+15	中档	*	*	*	*	*	0027H#0.9S	0	0	*	*	*	*	*	*	*	*	
+16	中档	*	*	*	*	*	0021H#0S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0.3/0.38)_0021H0021H0021H#0S_0021H0021H0021H#0S	Loop Relay I PSMI2(0.22/0.32)_0021H0021H0021H#0S_0021H0021H0021H#0S	
+17	低档 	*	*	*	*	*	0027H#0.9S	0	0	*	*	*	*	*	*	*	*	
+18	低档 	*	*	*	*	*	0021H#0S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0.027/0.072)_0021H0021H0021H#0S_0021H0021H0021H#0S	Loop Relay I PSMI2(0.023/0.06)_0021H0021H0021H#0S_0021H0021H0021H#0S	
+19	关机	*	*	PSM2-0/0_0/0	*	*	*	0.8	0.1	*	*	*	*	*	*	*	*	
+20	3.6V黄色(COMM:ck color )A0	*	*	PSM2-3.6/7_3.6/7	*	*	0031H0027H0021H#0.2S	0	0.1-25	*	*	*	*	LOOP YELLOW	*	*	*	
+21	关机	*	*	PSM2-0/0_0/0	*	*	*	0.8	0.1	*	*	*	*	*	*	*	*	
+22	3.13V红色(COMM:ck color )A0 	*	*	PSM2-3.13/7_3.13/7	*	*	0031H0027H0021H#0.2S	0	0-25	*	*	*	*	LOOP RFLASH2||RYFLASH	*	Loop Relay I LDXI(CH1/CH3-0.033/1.96)_0021H0021H0021H#0S_0021H0021H0021H#0S	*	
+23	3V红色(COMM:ck color )A0	*	*	PSM2-3/7_3/7	*	*	*	0	1-25	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0/0.01)_0021H0021H0021H#0S_0021H0021H0021H#0S	*	
+24	关机	*	*	PSM2-4.2/7_4.2/7	LD1_CC/0	*	0001H#0.01S	0.1	1-25	*	*	*	*	*	*	*	*	
+25	开机	*	*	*	*	*	0031H0027H0021H#0.2S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0.03/3)_0021H0021H0021H#0S_0021H0021H0021H#0S	*	
+26	LED>120(COMM:ck color )A0	*	*	*	*	*	0121H#0S	0	0-25	*	*	*	*	LOOP RED	*	Loop Relay I LDXI(CH1/CH3-0/0.01)_0121H0121H0121H#0S_0121H0121H0121H#0S	*	
+27	LED<100(COMM:ck color )A0	*	*	PSM2-4.2/7_4.2/7	*	*	0221H#0.2S	0.7	0.1	*	*	*	*	*	*	*	*	
+28	开机	*	*	PSM2-4.2/7_4.2/7	*	*	0001H0031H0027H0021H#0.2S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0.03/3)_0021H0021H0021H#0S_0021H0021H0021H#0S	*	
+29	关机	*	*	PSM2-0/0_0/0	*	*	0021H#0.2S	1	1-25	*	*	*	*	*	*	*	*	
+30	4.4V不充电	*	M88-4.4/7_4.4/7	PSM2-4.05/0.02_4.05/0.02	LD1_CV/4.05	*	1021H#0S	2.5	0	*	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0/0.1)_1021H1021H1021H#0S_1021H1021H1021H#0S	*	
+31	5.7不充电	*	M88-5.7/7_5.7/7	*	*	*	*	0.5	0	*	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0/0.1)_1021H1021H1021H#0S_1021H1021H1021H#0S	*	
+32	4.6充电	*	M88-4.65/7_4.65/7	PSM2-3.61/0.02_3.61/0.02	LD1_CV/3.6	*	0021H1021H#0.2S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0.3/1.28)_1021H1021H1021H#0S_1021H1021H1021H#0S	*	
+33	5.4充电	*	M88-5.4/7_5.4/7	PSM2-3.61/0.02_3.61/0.02	LD1_CV/3.6	*	0021H1021H#0.2S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0.96/1.24)_1021H1021H1021H#0S_1021H1021H1021H#0S	*	
+34	NTC>65不充电	*	M88-5/7_5/7	*	*	*	1821H#0S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0/0.1)_1821H1821H1821H#0S_1821H1821H1821H#0S	*	
+35	NTC<59充电	*	*	*	*	*	1021H#0.2S	1.5	0	LD1-(0.96/1.24)	*	*	*	*	*	*	*	
+36	电池1.5V充电	*	*	PSM2-1.52/0.02_1.52/0.02	LD1_CV/1.5	*	*	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0.09/0.165)_1021H1021H1021H#0S_1021H1021H1021H#0S	*	
+37	电池3.6V充电	*	*	PSM2-3.61/0.02_3.61/0.02	LD1_CV/3.6	*	*	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0.96/1.24)_1021H1021H1021H#0S_1021H1021H1021H#0S	*	
+38	电池4.2V停止充电	*	*	PSM2-4.21/0.02_4.21/0.02	LD1_CV/4.2	*	1041H#0S	0	0	*	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0/0.1)_1041H1041H1041H#0S_1041H1041H1041H#0S	*	
+39	电池4.2V停止充电	*	*	*	*	*	*	0	0	*	*	*	HP2-(-0.00001/0.00001)_0000_00000	*	*	*	*	
+40	关机	*	*	*	*	*	0000H#0.3S	0	0	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*																																																																																																				
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)																																																																																																
+07(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	01(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+2	4
+1	3																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

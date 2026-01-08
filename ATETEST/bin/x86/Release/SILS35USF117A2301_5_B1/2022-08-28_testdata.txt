@@ -1,0 +1,350 @@
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TEST(COMM:ck color)	PASS																		
+2	1	S4 TEST(COMM:ck color)	PASS																		
+1	2	Osc test	PASS																		
+2	2	Osc test	PASS																		
+1	3	Osc test	PASS																		
+2	3	Osc test	PASS																		
+1	4	Osc test	PASS																		
+2	4	Osc test	PASS																		
+1	5	Osc test	PASS																		
+2	5	Osc test	PASS																		
+1	6	Osc test	PASS																		
+2	6	Osc test	PASS																		
+1	7	Osc test	PASS																		
+2	7	Osc test	PASS																		
+1	8	Osc test	PASS																		
+2	8	Osc test	PASS																		
+1	9	Osc test	PASS																		
+2	9	Osc test	PASS																		
+1	10	Osc test	PASS																		
+2	10	Osc test	PASS																		
+1	11	Osc test	PASS																		
+2	11	Osc test	PASS																		
+1	12	Osc test	PASS																		
+2	12	Osc test	PASS																		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TEST(COMM:ck color)	PASS																		
+2	1	S4 TEST(COMM:ck color)	PASS																		
+1	2	Osc test	PASS																		
+2	2	Osc test	PASS																		
+1	3	Osc test	PASS																		
+2	3	Osc test	PASS																		
+1	4	Osc test	PASS																		
+2	4	Osc test	PASS																		
+1	5	Osc test	PASS																		
+2	5	Osc test	PASS																		
+1	6	Osc test	PASS																		
+2	6	Osc test	PASS																		
+1	7	Osc test	PASS																		
+2	7	Osc test	PASS																		
+1	8	Osc test	PASS																		
+2	8	Osc test	PASS																		
+1	9	Osc test	PASS																		
+2	9	Osc test	PASS																		
+1	10	Osc test	PASS																		
+2	10	Osc test	PASS																		
+1	11	Osc test	PASS																		
+2	11	Osc test	PASS																		
+1	12	Osc test	PASS																		
+2	12	Osc test	PASS																		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+2	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+1	2	Osc test																			
+2	2	Osc test																			
+1	3	Osc test																			
+2	3	Osc test																			
+1	4	Osc test																			
+2	4	Osc test																			
+1	5	Osc test																			
+2	5	Osc test																			
+1	6	Osc test																			
+2	6	Osc test																			
+1	7	Osc test																			
+2	7	Osc test																			
+1	8	Osc test																			
+2	8	Osc test																			
+1	9	Osc test																			
+2	9	Osc test																			
+1	10	Osc test																			
+2	10	Osc test																			
+1	11	Osc test																			
+2	11	Osc test																			
+1	12	Osc test																			
+2	12	Osc test																			
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+2	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+1	2	Osc test																			
+2	2	Osc test																			
+1	3	Osc test																			
+2	3	Osc test																			
+1	4	Osc test																			
+2	4	Osc test																			
+1	5	Osc test																			
+2	5	Osc test																			
+1	6	Osc test																			
+2	6	Osc test																			
+1	7	Osc test																			
+2	7	Osc test																			
+1	8	Osc test																			
+2	8	Osc test																			
+1	9	Osc test																			
+2	9	Osc test																			
+1	10	Osc test																			
+2	10	Osc test																			
+1	11	Osc test																			
+2	11	Osc test																			
+1	12	Osc test																			
+2	12	Osc test																			
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+2	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+1	2	Osc test																			
+2	2	Osc test																			
+1	3	Osc test																			
+2	3	Osc test																			
+1	4	Osc test																			
+2	4	Osc test																			
+1	5	Osc test																			
+2	5	Osc test																			
+1	6	Osc test																			
+2	6	Osc test																			
+1	7	Osc test																			
+2	7	Osc test																			
+1	8	Osc test																			
+2	8	Osc test																			
+1	9	Osc test																			
+2	9	Osc test																			
+1	10	Osc test																			
+2	10	Osc test																			
+1	11	Osc test																			
+2	11	Osc test																			
+1	12	Osc test																			
+2	12	Osc test																			
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+2	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+1	2	Osc test																			
+2	2	Osc test																			
+1	3	Osc test																			
+2	3	Osc test																			
+1	4	Osc test																			
+2	4	Osc test																			
+1	5	Osc test																			
+2	5	Osc test																			
+1	6	Osc test																			
+2	6	Osc test																			
+1	7	Osc test																			
+2	7	Osc test																			
+1	8	Osc test																			
+2	8	Osc test																			
+1	9	Osc test																			
+2	9	Osc test																			
+1	10	Osc test																			
+2	10	Osc test																			
+1	11	Osc test																			
+2	11	Osc test																			
+1	12	Osc test																			
+2	12	Osc test																			
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+2	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+1	2	Osc test																			
+2	2	Osc test																			
+1	3	Osc test																			
+2	3	Osc test																			
+1	4	Osc test																			
+2	4	Osc test																			
+1	5	Osc test																			
+2	5	Osc test																			
+1	6	Osc test																			
+2	6	Osc test																			
+1	7	Osc test																			
+2	7	Osc test																			
+1	8	Osc test																			
+2	8	Osc test																			
+1	9	Osc test																			
+2	9	Osc test																			
+1	10	Osc test																			
+2	10	Osc test																			
+1	11	Osc test																			
+2	11	Osc test																			
+1	12	Osc test																			
+2	12	Osc test																			
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+2	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+1	2	Osc test																			
+2	2	Osc test																			
+1	3	Osc test																			
+2	3	Osc test																			
+1	4	Osc test																			
+2	4	Osc test																			
+1	5	Osc test																			
+2	5	Osc test																			
+1	6	Osc test																			
+2	6	Osc test																			
+1	7	Osc test																			
+2	7	Osc test																			
+1	8	Osc test																			
+2	8	Osc test																			
+1	9	Osc test																			
+2	9	Osc test																			
+1	10	Osc test																			
+2	10	Osc test																			
+1	11	Osc test																			
+2	11	Osc test																			
+1	12	Osc test																			
+2	12	Osc test																			
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+2	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+1	2	Osc test																			
+2	2	Osc test																			
+1	3	Osc test																			
+2	3	Osc test																			
+1	4	Osc test																			
+2	4	Osc test																			
+1	5	Osc test																			
+2	5	Osc test																			
+1	6	Osc test																			
+2	6	Osc test																			
+1	7	Osc test																			
+2	7	Osc test																			
+1	8	Osc test																			
+2	8	Osc test																			
+1	9	Osc test																			
+2	9	Osc test																			
+1	10	Osc test																			
+2	10	Osc test																			
+1	11	Osc test																			
+2	11	Osc test																			
+1	12	Osc test																			
+2	12	Osc test																			
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt	PASS																		
+2	1	S4 TESt	PASS																		
+1	2	Osc test	PASS																		
+2	2	Osc test	PASS																		
+1	3	Osc test	PASS																		
+2	3	Osc test	PASS																		
+1	4	Osc test	PASS																		
+2	4	Osc test	PASS																		
+1	5	Osc test	PASS																		
+2	5	Osc test	PASS																		
+1	6	Osc test	PASS																		
+2	6	Osc test	PASS																		
+1	7	Osc test	PASS																		
+2	7	Osc test	PASS																		
+1	8	Osc test	PASS																		
+2	8	Osc test	PASS																		
+1	9	Osc test	PASS																		
+2	9	Osc test	PASS																		
+1	10	Osc test	PASS																		
+2	10	Osc test	PASS																		
+1	11	Osc test	PASS																		
+2	11	Osc test	PASS																		
+1	12	Osc test	PASS																		
+2	12	Osc test	PASS																		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	PASS																		
+2	1	S4 TESt(COMM:ck color)	PASS																		
+1	2	Osc test	PASS																		
+2	2	Osc test	PASS																		
+1	3	Osc test	PASS																		
+2	3	Osc test	PASS																		
+1	4	Osc test	PASS																		
+2	4	Osc test	PASS																		
+1	5	Osc test	PASS																		
+2	5	Osc test	PASS																		
+1	6	Osc test	PASS																		
+2	6	Osc test	PASS																		
+1	7	Osc test	PASS																		
+2	7	Osc test	PASS																		
+1	8	Osc test	PASS																		
+2	8	Osc test	PASS																		
+1	9	Osc test	PASS																		
+2	9	Osc test	PASS																		
+1	10	Osc test	PASS																		
+2	10	Osc test	PASS																		
+1	11	Osc test	PASS																		
+2	11	Osc test	PASS																		
+1	12	Osc test	PASS																		
+2	12	Osc test	PASS																		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	PASS																		
+2	1	S4 TESt(COMM:ck color)	PASS																		
+1	2	Osc test	PASS																		
+2	2	Osc test	PASS																		
+1	3	Osc test	PASS																		
+2	3	Osc test	PASS																		
+1	4	Osc test	PASS																		
+2	4	Osc test	PASS																		
+1	5	Osc test	PASS																		
+2	5	Osc test	PASS																		
+1	6	Osc test	PASS																		
+2	6	Osc test	PASS																		
+1	7	Osc test	PASS																		
+2	7	Osc test	PASS																		
+1	8	Osc test	PASS																		
+2	8	Osc test	PASS																		
+1	9	Osc test	PASS																		
+2	9	Osc test	PASS																		
+1	10	Osc test	PASS																		
+2	10	Osc test	PASS																		
+1	11	Osc test	PASS																		
+2	11	Osc test	PASS																		
+1	12	Osc test	PASS																		
+2	12	Osc test	PASS																		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+2	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+1	2	Osc test																			
+2	2	Osc test																			
+1	3	Osc test																			
+2	3	Osc test																			
+1	4	Osc test																			
+2	4	Osc test																			
+1	5	Osc test																			
+2	5	Osc test																			
+1	6	Osc test																			
+2	6	Osc test																			
+1	7	Osc test																			
+2	7	Osc test																			
+1	8	Osc test																			
+2	8	Osc test																			
+1	9	Osc test																			
+2	9	Osc test																			
+1	10	Osc test																			
+2	10	Osc test																			
+1	11	Osc test																			
+2	11	Osc test																			
+1	12	Osc test																			
+2	12	Osc test																			
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	LED1	LED2	LED3	LED4	Other Item1	
+1	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+2	1	S4 TESt(COMM:ck color)	FAIL													OFF(0,0,0)					
+1	2	Osc test																			
+2	2	Osc test																			
+1	3	Osc test																			
+2	3	Osc test																			
+1	4	Osc test																			
+2	4	Osc test																			
+1	5	Osc test																			
+2	5	Osc test																			
+1	6	Osc test																			
+2	6	Osc test																			
+1	7	Osc test																			
+2	7	Osc test																			
+1	8	Osc test																			
+2	8	Osc test																			
+1	9	Osc test																			
+2	9	Osc test																			
+1	10	Osc test																			
+2	10	Osc test																			
+1	11	Osc test																			
+2	11	Osc test																			
+1	12	Osc test																			
+2	12	Osc test																			

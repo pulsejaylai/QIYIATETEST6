@@ -1,0 +1,133 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA123H112
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:0
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+NI-USB:N
+M88_Addr:com1;com2
+M88_BaudRate:9600
+Uart_Addr:com11;com10
+Uart_BaudRate:57600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:60
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):1
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:10
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:10
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:20
+Yellow Hue Min:44
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Red Bright Min:70
+Yellow Bright Min:70
+Green Bright Min:70
+OSC USE:Y
+OSC Channl:2
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item7	Other Item8																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item7	Other Item8																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	Other Item5 L/H	Other Item6 L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item7 L/H	Other Item8 L/H	
+SetHead End
+Test Start
+1	1-1 Put PCB into Test Mode and Check the Voltage Regulatorsand Floorhead	*	M88-18/1.5_18/1.5	*	LD1_CC/0	*	103CH#0S	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(1/17~4.95/5.05)_x2	Loop Relay I 2AD(6/22~4.75/5.25)_x2	Loop Relay I 2AD(7/23~4.9/5.1)_x2	Loop Relay I 2AD(0/16~17.1/18.9)_x2	Loop Relay I 2AD(4/20~17.1/18.9)_x2	Loop Relay I 2AD(8/24~-0.1/0.1)_x2	Loop3 HP(2.85/3.15)_10000000_20000000	*	*	*	*	*	Loop3 HP(0.00000100/0.01000)_0001_0002	*	*	*	*	*	*	
+2	1-1 Put PCB into Test Mode and Check the Voltage Regulatorsand Floorhead	*	*	*	*	*	*	0	5	*	*	*	*	*	*	Uart_Read1(4_0247/0285)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	Mode Switch Input to check NTC Measure and pank Measure	*	*	*	*	*	107CH#0S	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(2/18~4.75/5.25)_x2	Loop Relay I 2AD(5/21~4.75/5.25)_x2	*	*	*	*	Loop3 HP(2.375/2.625)_00010000_00020000	Loop3 HP(3.135/3.465)_00040000_00080000	*	*	*	*	*	*	*	*	*	*	*	
+4	Mode Switch Input to check NTC Measure and pank Measure	*	*	*	*	*	*	0	5	*	*	*	*	*	*	Uart_Read1(3_01E6/021A)	Uart_Read1(1_0281/02C5)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	Remove short Measure Results	*	*	*	*	*	103CH#0S	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(2/18~-0.1/0.1)_x2	Loop Relay I 2AD(5/21~-0.1/0.1)_x2	*	*	*	*	Loop3 HP(-0.1/0.1)_00010000_00020000	Loop3 HP(-0.1/0.1)_00040000_00080000	*	*	*	*	*	*	*	*	*	*	*	
+6	Remove short Measure Results	*	*	*	*	*	*	0	5	*	*	*	*	*	*	Uart_Read1(3_0000/0009)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	Brush Switch Input to check Brush Motor control	*	*	*	LD1_CC/1	*	113CH#0S	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(12/28~4.75/5.25)_x1.9	Loop Relay I 2AD(11/27~4.085/4.515)_x2	*	*	*	*	Loop3 HP(0.475/0.525)_00100000_00200000	*	*	*	*	*	*	*	*	*	*	*	*	
+8	Brush Switch Input to check Brush Motor control	*	*	*	*	*	*	0	5	*	*	*	*	*	*	Uart_Read1(2_0061/006B)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+9	Remove short Measure Results	*	*	*	LD1_CC/0	*	*	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(12/28~-0.1/0.1)_x2	Loop Relay I 2AD(11/27~-0.1/0.1)_x2	*	*	*	*	Loop3 HP(-0.1/0.1)_00100000_00200000	*	*	*	*	*	*	*	*	*	*	*	*	
+10	Remove short Measure Results	*	*	*	*	*	*	0	5	*	*	*	*	*	*	Uart_Read1(2_0000/0009)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+11	On/Off Switch Input to check Vac motor control and LED Control	*	*	*	*	*	523CH#0S	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(0/16~4.75/5.25)_x2	Loop Relay I 2AD(7/23~4.75/5.25)_x2	Loop Relay I 2AD(6/22~4.75/5.25)_x2	Loop Relay I 2AD(8/24~4.75/5.25)_x2	*	*	Loop3 HP(-0.1/0.1)_00400000_00800000	Loop3 HP(4.75/5.25)_01000000_02000000	Loop3 HP(4.75/5.25)_40000000_80000000	*	*	*	*	*	*	*	*	*	*	
+12	Remove short Measure Results	*	*	*	*	*	503CH#0S	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(0/16~-0.1/0.1)_x2	Loop Relay I 2AD(7/23~-0.1/0.1)_x2	Loop Relay I 2AD(6/22~-0.1/0.1)_x2	Loop Relay I 2AD(8/24~-0.1/0.1)_x2	*	*	Loop3 HP(4.75/5.25)_00400000_00800000	Loop3 HP(-0.1/0.1)_01000000_02000000	Loop3 HP(-0.1/0.1)_40000000_80000000	*	*	*	*	*	*	*	*	*	*	
+13	FG lnput to check BL PWM	*	*	*	*	*	543CH#0S	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(5/21~4.75/5.25)_x2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	Remove short Measure Results	*	*	*	*	*	503CH#0S	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(5/21~-0.1/0.1)_x2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+15	Power down to sleep mode	*	*	*	*	*	5038H#0S	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(6/22~-0.1/0.1)_x2	Loop Relay I 2AD(7/23~-0.1/0.1)_x2	*	*	*	*	*	*	*	*	*	*	Loop3 HP(0.00000100/0.00002000)_00010000_00020000	*	*	*	*	*	*	
+16	1-1check On/Off Function innormal mode	*	*	*	*	*	0238H#0S	0	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(9/25~4.085/4.515)_x1.95	Loop Relay I 2AD(2/18~4.75/5.25)_x2	Loop Relay I 2AD(5/21~4.75/5.25)_x2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	1-1check On/Off Function innormal mode	*	*	*	*	*	0038H0238H0038H0238H0038H0238H#0.1S	0	0.003-0.08	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(2.375/2.625)_00010000_00020000	*	*	*	*	*	*	*	*	*	*	*	*	
+18	1-1check On/Off Function innormal mode	*	*	*	*	*	0038H0238H0038H0238H0038H0238H#0.1S	0	0.003-0.08	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(3.135/3.465)_00040000_00080000	*	*	*	*	*	*	*	*	*	*	*	*	
+19	1-2check On/Off Function innormal mode	*	*	*	*	*	0038H#0S	2	0.023-0.08	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	1-3check On/Off Function innormal mode	*	*	*	*	*	0238H#0S	0.8	0.023-0.08	*	*	*	*	*	*	Loop Relay I 2AD(9/25~-0.1/0.1)_x2	Loop Relay I 2AD(2/18~-0.1/0.1)_x2	Loop Relay I 2AD(5/21~-0.1/0.1)_x2	*	*	*	Loop3 HP(-0.1/0.1)_00010000_00020000	Loop3 HP(-0.1/0.1)_00040000_00080000	Loop3 HP(-0.1/0.1)_40000000_80000000	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+02(1/8)	01(3.7/8)	02(3/8)	01(3/8)	*
+01(1/8)	01(3.7/8)	02(3/8)	01(3/8)	*
+LED SET End
+
+
+cLED Set
+02(F1-50/7000)	04(F1-50/7000)	02(F1-1/7000)	01(F1-1/7000)
+02(F1-50/7000)	04(F1-50/7000)	02(F1-1/7000)	01(F1-1/7000)																																																																																																
+cLED SET End
+
+
+Loader Set
+2																																																																																																
+Loader SET End
+
+OSC Set
+2	4																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+0	0																																																																																																																																																																																																
+OSC POS SET End

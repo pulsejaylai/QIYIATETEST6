@@ -1,0 +1,139 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA121J281_3_B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:64
+Relay Count2:190
+HP Relay:45
+Pass Relay:8000
+Fail Relay:0000
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:7
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):4
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:2
+G2_DC1_gAddr:8;9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:13
+Yellow Hue Max:20
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:58
+Green Saturation Max:100
+Green Saturation Min:88
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Red Bright Min:50
+Yellow Bright Min:50
+Green Bright Min:50
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2																																																																											
+DUT No.	Step	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2																																																																										
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(V)7_L/H	R-Other(V)8_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H
+SetHead End
+Test Start
+1	Ready	*	M88-0/0_0/0	PSM2-0/7_0/7	LD1_CC/0	LD1_CC/0	Mes:准备测试	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	Fire	*	*	*	*	*	0400H#0.5S	5.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	Fire Off	*	*	*	*	*	0000H#0S	0.1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+4	Voltage	*	M88-3.2/1_3.2/1	*	*	*	00000021H#0S	0.3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	Voltage	*	M88-3.08/1_3.08/1	*	*	*	00000029H#0S	0	0.025-0.010	*	*	*	*	Loop3 HP(4.82/5.13)_00010000_00020000	Loop3 HP(3.2/3.35)_00040000_00080000	Loop3 HP(1.45/1.55)_00100000_00200000	Loop3 HP(2.0/2.7)_00400000_00800000	Loop3 HP(2.8/3.1)_01000000_02000000	Loop3 HP(0.9/1.1)_04000000_08000000	Loop3 HP(1.45/1.55)_10000000_20000000	*	*	*	*	*	Loop Relay I AD(0/7-2.95/3.05)_0029H0029H0029H#0S_0029H0029H0029H#0S_x1.95	*	
+6	Voltage	*	M88-4.28/1_4.28/1	*	*	*	*	0	0.025-0.010	*	*	*	*	Loop3 HP(4.82/5.13)_00010000_00020000	Loop3 HP(3.2/3.35)_00040000_00080000	Loop3 HP(2.0/2.15)_00100000_00200000	Loop3 HP(2.0/2.7)_00400000_00800000	Loop3 HP(2.8/3.1)_01000000_02000000	Loop3 HP(0.9/1.1)_04000000_08000000	Loop3 HP(2.0/2.15)_10000000_20000000	*	*	*	*	*	Loop Relay I AD(0/7-4.15/4.25)_0029H0029H0029H#0S_0029H0029H0029H#0S_x1.95	*	
+7	Resistance of test point	*	*	*	*	*	00000021H#0S	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+8	Resistance of test point	*	*	*	*	*	00000029H#0S	0.1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	O2HP1(-1.5/50)_40000000_80000000	*	
+9	OFF	*	M88-0/0_0/0	PSM2-5.3/1.5_5.3/1.5	*	*	0000H#0S	0	0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	Consumption UBAT-4.2V	*	M88-4.2/20_4.2/20	*	*	*	0011H0019H#0.2S	0	0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	M88 Input I(0.015/0.04)	*	
+11	Motor正  UBAT-4.2V	*	*	*	*	*	0011H0051H#0.15S	0	0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+12	Motor正  UBAT-4.2V	*	*	*	*	*	0059H#0S	0	0.025-0.010	*	*	*	*	Loop3 HP(3.5/3.995)_0100_0200	*	*	*	*	*	*	*	*	*	*	*	*	*	
+13	OFF	*	M88-0/0_0/0	*	*	*	0000H#0S	0	0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	Motor反 UBAT-4.2V	*	M88-4.2/20_4.2/20	*	*	*	0061H0069H#0.15S	0	0.025-0.010	*	*	*	*	Loop3 HP(-3.995/-3.5)_0100_0200	*	*	*	*	*	*	*	*	*	*	*	*	*	
+15	Q2 Mosfet	*	*	*	*	*	0051H#0S	0.2	0.025-0.010	*	*	*	*	Loop3 HP(-0.2/0.2)_0100_0200	*	*	*	*	*	*	*	*	*	*	*	*	*	
+16	Charging UBAT-4.1V	*	M88-4.3/0.1_4.3/0.1	*	LD1_CV/4.1	*	0000H0025H#0.15S	0	0.1-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	Charging UBAT-4.1V	*	*	*	*	*	0027H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0.5/1.05)_0027H0027H0027H#0S_0027H0027H0027H#0S	*	
+18	Charging UBAT-3.8V	*	M88-3.8/0.1_3.8/0.1	PSM2-5.4/1.5_5.4/1.5	LD1_CV/3.8	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0.82/1.05)_0027H0027H0027H#0S_0027H0027H0027H#0S	*	
+19	Charging UBAT-4.2V	*	*	*	LD1_CV/4.25	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0/0.02)_0027H0027H0027H#0S_0027H0027H0027H#0S	*	
+20	Charging UBAT-2V	*	M88-2/0.1_2/0.1	*	LD1_CV/1.9	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH3-0/0.02)_0027H0027H0027H#0S_0027H0027H0027H#0S	*	
+21	OFF	*	M88-0/0_0/0	*	*	*	0000H#0.1S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+22	Uuder Voltaga UBAT-4.2V	*	M88-4.3/20_4.3/20	*	LD1_CC/0	LD1_CC/1.1	0001H0011H#0.2S	0.1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXV(CH2/CH4-0/0.2)_0011H0011H0011H#0S_0011H0011H0011H#0S	*	
+23	Uuder Voltaga UBAT-2.8V	*	M88-2.7/20_2.7/20	*	*	*	*	0.1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXV(CH2/CH4-0/0.2)_0011H0011H0011H#0S_0011H0011H0011H#0S	*	
+24	关机	*	M88-0/0_0/0	PSM2-0/7_0/7	*	*	0000H#0.1S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(6/8)	01(5.2/8)	02(5.2/8)	03(5.2/8)	
+16(6/8)	17(5.2/8)	18(5.2/8)	19(5.2/8)																																																																																																					
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)																																																																																																
+07(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	01(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1	3
+2	4																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

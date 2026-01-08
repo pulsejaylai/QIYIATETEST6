@@ -1,0 +1,185 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA117D211_2_B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+M88_Addr:com1
+M88_BaudRate:9600
+G1_DC1_gAddr:8;8
+G1_DC2_gAddr:0
+
+Power Meter1_gAddr:0
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:5860
+Relay Count2:400
+HP Relay:28
+Pass Relay:8000
+Fail Relay:0000
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):5
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:2
+G2_DC1_gAddr:9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:1
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:25
+Green Hue Min:10
+Yellow Hue Max:5
+Yellow Hue Min:5
+Red Saturation Max:100
+Red Saturation Min:70
+Green Saturation Max:100
+Green Saturation Min:70
+Yellow Saturation Max:100
+Yellow Saturation Min:50
+Red Bright Min:5
+Yellow Bright Min:100
+Green Bright Min:0
+OSC USE:N
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Load(I)2_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	LED5	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	Other Item5 L/H	Other Item6 L/H
+SetHead End
+Test Start
+1	5V/2.5V&LED1 Current Measurement	*	M88-21/4	*	LD1_CC/0	LD1_CR/21	0881H0801H#0.1S	0	5-0	*	*	*	*	*	*	Loop AD(0/2~4.5/5.5)_x2	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED2 ON	*	*	*	*	
+2	5V/2.5V&LED1 Current Measurement	*	*	*	*	*	*	0.2	0.005-0	*	*	*	*	*	*	AD2(CH0/CH2-4.5/5.5)x2	*	*	*	*	*	ON ALL	ON ALL	*	*	*	*	*	*	*	*	*	
+3	3V/0.6V Measurement	*	*	*	*	*	0A01H#0S	1	5-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+4	Power OFF_1	*	*	*	*	*	0800H#0S	0.3	5-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	B+B-=13.5V Start up	*	M88-13.5/4	*	*	*	0881H0801H#0.1S	0.3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+6	LCD Display "E02"_B+B-=13.55V	*	*	*	*	*	Mes:E01	0	3-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	*	*	*	*	
+7	LCD Display "E02"_B+B-=13.55V	*	*	*	*	*	*	0.2	0.005-0	*	*	*	*	*	*	*	*	*	*	*	*	OFF ALL	OFF ALL	*	*	*	*	*	*	*	*	*	
+8	B+B-=23.35V Start up  3S OFF	*	M88-23.35/4	*	*	*	0881H0801H#0.1S	0.3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+9	LCD Display "E02"_B+B-=23.2V	*	*	*	*	*	Mes:E02	0	3-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	*	*	*	*	
+10	LCD Display "E02"_B+B-=23.2V	*	*	*	*	*	*	0.2	0.005-0	*	*	*	*	*	*	*	*	*	*	*	*	OFF ALL	OFF ALL	*	*	*	*	*	*	*	*	*	
+11	Static Current_B+B-=23.2V OFF	*	*	*	*	*	0805H#0S	0	0.06-0.06	*	*	*	*	*	*	*	*	Loop3 HP(0.00001/0.01)_0008_0010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+12	B+B-=14V Start up	*	M88-14/6	*	*	*	0881H0801H#0.1S	0	5-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED2 ON	*	*	*	*	
+13	OFF	*	*	*	*	*	0881H0801H#0.3S	0	5-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	*	*	*	*	*	
+14	B+B-=22.65V Start up	*	M88-22.62/4	*	*	*	0881H0801H#0.3S	0.8	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+15	B+B-=21V >>M2 Out	*	M88-21/4	*	*	*	0901H#0.3S	0	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+16	B+B-=21V >>M2 Out	*	*	*	*	*	0801H#0.1S	0	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	B+B-=21V >>M2 Out	*	*	*	*	*	0A01H#0.3S	0	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+18	B+B-=21V >>M2 Out	*	*	*	*	*	0801H#0.1S	0	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+19	B+B-=21V >>M2 Out	*	*	*	*	*	0C01H#0.3S	0	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	B+B-=21V >>M2 Out	*	*	*	*	*	0801H#0.1S	0	8-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0.5/0.8)	Loop Relay XLED1 ON	Loop Relay XLED2 ON	*	Loop Relay XLED4 ON	Loop Relay XLED5 ON	
+21	B+B-=21V >>M2 Out	*	*	*	*	*	*	0.2	0.005-0	*	*	*	*	LD1-(0.5/0.8)	*	*	*	*	*	*	*	ON ALL	ON ALL	*	ON ALL	ON ALL	*	*	*	*	*	*	
+22	B+B-=15.35V LED3 No Flash	*	M88-15.45/6	*	*	*	*	0	5-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0.5/0.8)	*	*	*	*	*	
+23	B+B-=15.35V LED3 No Flash	*	*	*	*	*	*	0	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	
+24	B+B-=14.75V LED3 Flash	*	M88-14.85/6	*	*	*	*	0	5-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0.5/0.8)	Loop Relay XLED5 FLASH	*	*	*	*	
+25	B+B-=14.05V No Protection	*	M88-14.15/6	*	*	*	*	0	5-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0.5/0.8)	Loop Relay XLED1 ON	Loop Relay XLED2 ON	*	*	*	
+26	B+B-=14.05V No Protection	*	*	*	*	*	*	0.2	0.005-8	*	*	*	*	LD1-(0.5/0.8)	*	*	*	*	*	*	*	ON ALL	ON ALL	*	*	*	*	*	*	*	*	*	
+27	B+B-=13.5V  Protection	*	M88-13.5/6	*	*	*	*	0	10-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0/0.1)	Loop Relay XLED4 OFF	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	*	*	
+28	B+B-=13.5V  Protection	*	*	*	*	*	*	0.1	0.005-8	*	*	*	*	LD1-(-0.1/0.1)	*	*	*	*	*	*	*	OFF ALL	OFF ALL	*	OFF ALL	*	*	*	*	*	*	*	
+29	Power OFF_2	*	*	*	*	*	0800H#0S	0.8	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+30	B+B-=21V Start up	*	M88-21/4	*	*	*	0881H0801H#0.2S	0.3	6-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	*	*	*	*	*	
+31	B+B-=21V >>M2 Out	*	*	*	*	*	0901H0801H0A01H0801H0C01H0801H#0.2S	0	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0.5/0.8)	*	*	*	*	*	
+32	B+B-=21V >>M2 Out	*	*	*	*	*	*	0.2	8-10	*	*	*	*	LD1-(0.5/0.8)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+33	NTC>75.9K 	*	*	*	*	*	1001H#0.1S	0	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+34	LCD Display "bAE"_NTC>75.9K	*	*	*	*	*	Mes:E03	0	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0/0.1)	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED4 OFF	*	*	
+35	LCD Display "bAE"_NTC>75.9K	*	*	*	*	*	*	0.1	0.005-10	*	*	*	*	LD1-(-0.1/0.1)	*	*	*	*	*	*	*	OFF ALL	OFF ALL	*	OFF ALL	*	*	*	*	*	*	*	
+36	Power OFF_3	*	*	*	*	*	0800H#0.1S	0.3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+37	B+B-=21V Start up	*	M88-21/4	*	*	*	0881H0801H#0.2S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+38	B+B-=21V >>M2 Out	*	*	*	*	*	0901H0801H0A01H0801H0C01H0801H#0.2S	0	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0.5/0.8)	*	*	*	*	*	
+39	B+B-=21V >>M2 Out	*	*	*	*	*	*	0.2	8-10	*	*	*	*	LD1-(0.5/0.8)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+40	LCD Display "BAE"_NTC<2.15K	*	*	*	*	*	2001H#0.2S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+41	LCD Display "BAE"_NTC<2.15K	*	*	*	*	*	Mes:E03	0	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED4 OFF	Loop Relay IX2 LDXI(CH4/CH2~-0.1/0.1)	*	*	
+42	LCD Display "BAE"_NTC<2.15K	*	*	*	*	*	*	0.2	0.005-10	*	*	*	*	LD1-(-0.1/0.1)	*	*	*	*	*	*	*	OFF ALL	OFF ALL	*	OFF ALL	*	*	*	*	*	*	*	
+43	Power OFF_4	*	*	*	*	*	0800H#0.1S	0.8	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+44	C+C-=11.3V Start up	*	M88-11.3/4	*	LD1_CC/0	LD1_CR/21	0882H0802H#0.2S	0	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED2 ON	*	*	*	*	
+45	C+C-=11.3V Start up	*	*	*	*	*	*	0.2	0.005-10	*	*	*	*	*	*	*	*	*	*	*	*	ON ALL	ON ALL	*	*	*	*	*	*	*	*	*	
+46	LCD Display "LOP"<<Wait 3S	*	*	*	*	*	Mes:E03	0	5-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	*	*	*	*	
+47	LCD Display "LOP"<<Wait 3S	*	*	*	*	*	*	0.1	0.005-10	*	*	*	*	*	*	*	*	*	*	*	*	OFF ALL	OFF ALL	*	*	*	*	*	*	*	*	*	
+48	C+C-=16.8V Start up	*	M88-16.8/4	*	*	*	0882H0802H#0.1S	0.2	0.008	*	*	*	*	*	*	*	*	*	*	*	*	ON ALL	ON ALL	*	*	*	*	*	*	*	*	*	
+49	LCD Display "LOP" <<Wait3S	*	*	*	*	*	Mes:E03	0	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	*	*	*	*	
+50	LCD Display "LOP" <<Wait3S	*	*	*	*	*	*	0.2	0.005-10	*	*	*	*	*	*	*	*	*	*	*	*	OFF ALL	OFF ALL	*	*	*	*	*	*	*	*	*	
+51	C+C-=11.8V Start up	*	M88-11.8/4	*	*	*	0882H0802H#0.1S	1	0.006-10	*	*	*	*	*	*	*	*	*	*	*	*	ON ALL	ON ALL	*	*	*	*	*	*	*	*	*	
+52	OFF	*	*	*	*	*	0882H0802H#0.2S	0.5	0.010	*	*	*	*	*	*	*	*	*	*	*	*	OFF ALL	OFF ALL	*	*	*	*	*	*	*	*	*	
+53	C+C-=16.35V Start up	*	M88-16.25/6	*	*	*	0882H0802H#0.2S	0	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED2 ON	*	*	*	*	
+54	C+C-=16.35V Start up	*	*	*	*	*	*	0.2	0.006-10	*	*	*	*	*	*	*	*	*	*	*	*	ON ALL	ON ALL	*	*	*	*	*	*	*	*	*	
+55	C+C-=13.8V >>M2 Out	*	M88-13.8/6	*	*	*	0902H0802H0A02H0802H0C02H0802H#0.2S	0	6-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0.5/0.8)	Loop Relay XLED1 ON	Loop Relay XLED2 ON	*	*	Loop Relay XLED4 ON	
+56	C+C-=13.8V >>M2 Out	*	*	*	*	*	*	0.2	0.005-10	*	*	*	*	LD1-(0.5/0.8)	*	*	*	*	*	*	*	ON ALL	ON ALL	*	ON ALL	*	*	*	*	*	*	*	
+57	C+C-=11.8V  No Protection	*	M88-11.8/6	*	*	*	*	0.8	0.1	*	*	*	*	LD1-(0.5/0.8)	*	*	*	*	*	*	*	*	*	*	*	*	*	* 	*	*	*	*	
+58	LCD Display "E01" C+C-=11.3V Protection	*	M88-11.3/6	*	*	*	Mes:E03	0	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~-0.1/0.1)	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED4 OFF	*	*	
+59	LCD Display "E01" C+C-=11.3V Protection	*	*	*	*	*	*	0.2	0.1	*	*	*	*	LD1-(-0.1/0.1)	*	*	*	*	*	*	*	OFF ALL	OFF ALL	*	OFF ALL	*	*	*	*	*	*	*	
+60	Static Current_C+C-=11.4V OFF	*	*	*	*	*	0406H#0.1S	0.3	0.06-0.06	*	*	*	*	LD1-(-0.1/0.1)	*	HP2-(-0.01/0.01)_0008_0010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+61	Power OFF_5	*	*	*	*	*	0800H#0.2S	0.8	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+62	B+B-=21V Start up	*	M88-21/4	*	*	*	0881H0801H#0.2S	0.8	0.015	*	*	*	*	*	*	*	*	*	*	*	*	ON ALL	*	*	*	*	*	*	*	*	*	*	
+63	B+B-=21V >>M2 Out	*	*	*	*	*	0901H0801H0A01H0801H0C01H0801H#0.2S	0	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0.5/0.8)	Loop Relay XLED1 ON	Loop Relay XLED2 ON	Loop Relay XLED4 ON	*	*	
+64	B+B-=21V >>M2 Out	*	*	*	*	*	*	0.2	0.005-10	*	*	*	*	LD1-(0.5/0.8)	*	*	*	*	*	*	*	ON ALL	ON ALL	*	ON ALL	*	*	*	*	*	*	*	
+65	Auto to truck Battery_C+C-=13.8V 	*	*	*	*	*	4801H#0S	0	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0.5/0.8)	Loop Relay XLED1 ON	Loop Relay LED2 ON	*	*	*	
+66	Auto to truck Battery_C+C-=13.8V 	*	*	*	*	*	*	0.2	0.1	*	*	*	*	LD1-(0.5/0.8)	*	*	*	*	*	*	*	ON ALL	ON ALL	*	*	*	*	*	*	*	*	*	
+67	Auto to Dewalt Battery	*	*	*	*	*	0801H#0S	0.1	8-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH4/CH2~0.5/0.8)	Loop Relay XLED1 ON	Loop Relay XLED2 ON	*	*	*	
+68	Auto to Dewalt Battery	*	*	*	*	*	*	0.1	8-10	*	*	*	*	*	*	HP2-(-0.0001/0.15)_0020_0040	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+69	OFF	*	M88-0/4	*	*	*	0881H0020H#0.1S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+04(0.6/8)	05(0.6/8)	06(0.6/8)	07(0.6/8)	14(4/8)
+08(0.6/8)	09(0.4/8)	10(0.6/8)	11(0.6/8)	15(4/8)
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+3	1
+4	2
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

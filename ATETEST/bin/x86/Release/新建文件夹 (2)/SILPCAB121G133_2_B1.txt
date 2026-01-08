@@ -1,0 +1,147 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA121G133EMP__2__B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:0
+
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+
+Power Meter1_gAddr:0
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:0
+Relay Count:93407
+Relay Count2:1100
+HP Relay:28
+Pass Relay:4000
+Fail Relay:4000
+PassactionRelay1:1000;4000
+PassactionRelay1 Time:0
+FailactionRelay1:2000;8000
+FailactionRelay1 Time:0
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):6
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:1
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:25
+Green Hue Min:10
+Yellow Hue Max:5
+Yellow Hue Min:5
+Red Saturation Max:100
+Red Saturation Min:70
+Green Saturation Max:100
+Green Saturation Min:70
+Yellow Saturation Max:100
+Yellow Saturation Min:50
+Red Bright Min:5
+Yellow Bright Min:100
+Green Bright Min:0
+OSC USE:N
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Load(I)2_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	Other Item5 L/H	Other Item6 L/H
+SetHead End
+Test Start
+1	Initiation Spec Test，Switch position Delay 1 second	230/50	*	*	*	*	0201H#0S	0	500	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON_0201H0201H0201H#0S_0201H0201H0201H#0S	Loop Relay XLED2 OFF_0201H0201H0201H#0S_0201H0201H0201H#0S	Loop Relay XLED3 ON_0201H0201H0201H#0S_0201H0201H0201H#0S	Loop Relay XLED4 OFF_0201H0201H0201H#0S_0201H0201H0201H#0S	Loop Relay XLED5 ON_0201H0201H0201H#0S_0201H0201H0201H#0S	Loop Relay XLED6 OFF_0201H0201H0201H#0S_0201H0201H0201H#0S	
+2	Initiation Spec Test，Switch position Delay 1 second	*	*	*	*	*	*	0.1	0.002	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	ON	OFF	ON	OFF	*	*	*	*	*	*	
+3	Test output voltage 	*	*	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I AD(7/23-23.3/24.7)_0201H0201H0201H#0S_0201H0201H0201H#0S_x2.95	Loop Relay I AD(8/24-4.9/5.1)_0201H0201H0201H#0S_0201H0201H0201H#0S_x2	Loop Relay I AD(6/22-18/32)_0201H0201H0201H#0S_0201H0201H0201H#0S_x4	Loop Relay I AD(9/9-23.3/24.7)_0201H0201H0201H#0S_0201H0201H0201H#0S_x3.12	*	*	
+4	Initiation Spec Test output voltage Delay 2 seconds	*	*	*	*	*	*	0	60-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 FLASH	Loop Relay XLED2 OFF_0201H0201H0201H#0S_0201H0201H0201H#0S	Loop Relay XLED3 ON_0201H0201H0201H#0S_0201H0201H0201H#0S	Loop Relay XLED4 OFF_0201H0201H0201H#0S_0201H0201H0201H#0S	Loop Relay XLED5 ON_0201H0201H0201H#0S_0201H0201H0201H#0S	Loop Relay XLED6 OFF_0201H0201H0201H#0S_0201H0201H0201H#0S	
+5	M18 Current Calibration CC5.98A Delay 0.5 second	*	*	*	LD1_CC/5.96	*	2203H#0S	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-5.94/6)_2203H2203H2203H#0S_2203H2203H2203H#0S	*	*	*	*	*	
+6	M18 Current Calibration Delay 1 second	*	*	*	*	*	*	0	600	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF_2203H2203H2203H#0S_2203H2203H2203H#0S	Loop Relay XLED2 OFF_2203H2203H2203H#0S_2203H2203H2203H#0S	Loop Relay XLED3 ON_2203H2203H2203H#0S_2203H2203H2203H#0S	Loop Relay XLED4 OFF_2203H2203H2203H#0S_2203H2203H2203H#0S	Loop Relay XLED5 ON_2203H2203H2203H#0S_2203H2203H2203H#0S	Loop Relay XLED6 OFF_2203H2203H2203H#0S_2203H2203H2203H#0S	
+7	M18 Current Calibration Delay 1 second	*	*	*	*	*	*	1	0.010	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	ON	OFF	ON	OFF	*	*	*	*	*	*	
+8	M18 Current calibration Switch position  CC1A Delay 0.5 second	*	*	*	LD1_CC/1	*	*	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0.98/1.02)_2203H2203H2203H#0S_2203H2203H2203H#0S	*	*	*	*	*	
+9	M18 Current calibration   Delay 1 second	*	*	*	*	*	*	0	500	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON_2203H2203H2203H#0S_2203H2203H2203H#0S	*	*	*	*	*	
+10	M18 Current calibration   Delay 1 second	*	*	*	*	*	*	0	0.002	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	ON	OFF	ON	OFF	*	*	*	*	*	*	
+11	V4(M18+)/M18 Current calibration V4(M18+) Delay 3.75 Sec  A1(charge current 6A) A-D 	*	*	*	LD1_CR/3.9	*	*	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXV(CH1/CH2-22.5/23.5)_2203H2203H2203H#0S_2203H2203H2203H#0S	Loop Relay I LDXI(CH1/CH2-5.9/6)_2203H2203H2203H#0S_2203H2203H2203H#0S	*	*	*	*	
+12	M18 Self Test A1(charge current 0.5A) A-D Delay 3 Sec	*	*	*	*	*	*	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0.4/0.7)_2203H2203H2203H#0S_2203H2203H2203H#0S	*	*	*	*	*	
+13	M18 Self test Switch position  Delay 2 Sec	*	*	*	*	*	*	1.6	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	M18 Self test A1(charge current 6A) B-E Delay 3 Sec	*	*	*	*	*	0225H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-5.9/6)_0225H0225H0225H#0S_0225H0225H0225H#0S	*	*	*	*	*	
+15	M18 Self Test A1(charge current 0.5A)B-E Delay 3Sec	*	*	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0.4/0.7)_0225H0225H0225H#0S_0225H0225H0225H#0S	*	*	*	*	*	
+16	M18 Self test Switch position  Delay 2Sec	*	*	*	*	*	*	1.6	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	M18 Self test A1(charge current 6A) C-F Delay 3Sec	*	*	*	*	*	1E49H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-5.9/6)_1E49H1E49H1E49H#0S_1E49H1E49H1E49H#0S	*	*	*	*	*	
+18	M18 Self Test A1(charge current 0.5A)C-F Delay 3 Sec	*	*	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXI(CH1/CH2-0.4/0.7)_1E49H1E49H1E49H#0S_1E49H1E49H1E49H#0S	*	*	*	*	*	
+19	M18 Self test Switch position  Delay 2 Sec	*	*	*	*	*	*	1.92	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	CP/CC chck	*	*	*	LD1_CC/0	*	1E01H#0S	0	0-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 FLASH	Loop Relay XLED2 FLASH	Loop Relay XLED3 FLASH	Loop Relay XLED4 FLASH	Loop Relay XLED5 FLASH	Loop Relay XLED6 FLASH	
+21	M18 voltage Calibration Test A-D	*	*	*	*	*	2283H#0S	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXV(CH1/CH2-20.985/21.015)_2283H2283H2283H#0S_2283H2283H2283H#0S	*	*	*	*	*	
+22	M18 voltage Calibration Test A-D	*	*	*	*	*	*	0.1	0-0	*	*	*	LD1-(20.985/21.015)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+23	M18 voltage Calibration Test B-E	*	*	*	*	*	02A5H#0S	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXV(CH1/CH2-20.985/21.015)_02A5H02A5H02A5H#0S_02A5H02A5H02A5H#0S	*	*	*	*	*	
+24	M18 voltage Calibration Test B-E	*	*	*	*	*	*	0.1	0-0	*	*	*	LD1-(20.985/21.015)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+25	M18 voltage Calibration Test C-F	*	*	*	*	*	02C9H#0S	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I LDXV(CH1/CH2-20.985/21.015)_02C9H02C9H02C9H#0S_02C9H02C9H02C9H#0S	*	*	*	*	*	
+26	M18 voltage Calibration Test C-F	*	*	*	*	*	*	0.2	0.010-3	*	*	*	LD1-(20.985/21.015)	*	*	*	*	*	*	*	*	OFF	*	OFF	*	OFF	*	Loop Relay XLED2 FLASH	Loop Relay XLED4 FLASH	Loop Relay XLED6 FLASH	*	*	*	
+27	Vcc voltage Calibration(校准)test	*	*	*	*	*	0301H#0S	0	0.020-0.020	*	*	*	*	*	*	Loop3 HP(20.985/21.015)_0000_8000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	Vcc voltage Calibration(校准)test	*	*	*	*	*	*	0.2	0.030	*	*	*	*	*	*	*	*	*	*	*	*	OFF	ON	OFF	ON	OFF	ON	*	*	*	*	*	*	
+29	Reset switch(AC OFF)	0/0	*	*	LD1_CC/0	*	0000H4000H#0.2S	1	0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(0.85/3)	01(0.85/3)	02(0.85/3)	03(0.85/3)	04(0.85/3)	05(0.85/3)
+16(0.85/3)	17(0.85/3)	18(0.85/3)	19(0.85/3)	20(0.85/3)	21(0.85/3)
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1	2
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

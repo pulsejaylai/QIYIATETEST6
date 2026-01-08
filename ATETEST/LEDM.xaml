@@ -1,0 +1,22 @@
+﻿<Window x:Class="ATETEST.LEDM"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ATETEST"
+        mc:Ignorable="d"
+        Title="LEDM" Height="650" Width="800" Loaded="Window_Loaded">
+    <Window.Background>
+        <LinearGradientBrush EndPoint="0.497,1.167" StartPoint="0.503,-0.167">
+            <GradientStop Color="WhiteSmoke" Offset="0"/>
+            <GradientStop Color="#561199" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+    <Grid>
+        <Image x:Name="image_1" HorizontalAlignment="Left" Height="353" Margin="118,24,0,0" VerticalAlignment="Top" Width="561"  RenderTransformOrigin="0.813,0.293"/>
+        <Label Content="RED : 0+REDHUEMAX 360-REDHUEMIN " HorizontalAlignment="Left" Height="37" Margin="134,427,0,0" VerticalAlignment="Top" Width="264"/>
+        <Label Content="YELLOW : 60-YELLOWHUEMIN 60+YELLOWHUEMAX " HorizontalAlignment="Left" Height="37" Margin="134,447,0,0" VerticalAlignment="Top" Width="317"/>
+        <Label Content="GREEN : 120-GREENHUEMIN 120+GREENHUEMAX " HorizontalAlignment="Left" Height="37" Margin="134,467,0,0" VerticalAlignment="Top" Width="317"/>
+        <Label Content="A0表示0-7通道，A1表示8-15通道 " HorizontalAlignment="Left" Height="37" Margin="134,487,0,0" VerticalAlignment="Top" Width="317"/>
+    </Grid>
+</Window>

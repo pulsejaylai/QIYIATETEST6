@@ -1,0 +1,37 @@
+﻿<Window x:Class="ATETEST.Pcompare"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ATETEST"
+        mc:Ignorable="d"
+        Title="Pcompare" Height="800" Width="800" ResizeMode="CanMinimize" Loaded="Window_Loaded">
+    <Window.Background>
+        <LinearGradientBrush EndPoint="0.497,1.167" StartPoint="0.503,-0.167">
+            <GradientStop Color="WhiteSmoke" Offset="0"/>
+            <GradientStop Color="#561199" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+    
+    <Grid>
+        <DataGrid x:Name="actspec" ItemsSource="{Binding }" VirtualizingStackPanel.IsVirtualizing="False" CanUserSortColumns="False" CanUserAddRows="False" AutoGeneratingColumn ="datagrid_AutoGeneratingColumn"  HorizontalAlignment="Left" Height="310" Margin="83,17,0,0" VerticalAlignment="Top" BeginningEdit="testdt_BeginningEdit" CellEditEnding="testdt_CellEditEnding" Width="643">
+            <DataGrid.CellStyle>
+                <Style TargetType="{x:Type DataGridCell}">
+                    <Style.Triggers>
+                        <Trigger Property="IsSelected" Value="True">
+                            <Setter Property="Background" Value="Gold" />
+                            <Setter Property="Foreground" Value="Black" />
+                        </Trigger>
+                      
+                    </Style.Triggers>
+                </Style>
+
+            </DataGrid.CellStyle>
+
+
+        </DataGrid>
+        <DataGrid x:Name="customerspec" ItemsSource="{Binding }" VirtualizingStackPanel.IsVirtualizing="False" CanUserSortColumns="False" CanUserAddRows="False" AutoGeneratingColumn ="datagrid_AutoGeneratingColumn"  HorizontalAlignment="Left" Height="310" Margin="83,358,0,0" VerticalAlignment="Top" BeginningEdit="testdt_BeginningEdit" CellEditEnding="testdt_CellEditEnding" Width="643"/>
+
+
+    </Grid>
+</Window>

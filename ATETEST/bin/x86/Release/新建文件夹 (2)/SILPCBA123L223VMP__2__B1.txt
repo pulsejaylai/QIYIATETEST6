@@ -1,0 +1,186 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA123L223VMP__2__B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:0
+
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+
+Power Meter1_gAddr:0
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:0
+Relay Count:93407
+Relay Count2:1100
+HP Relay:28
+Pass Relay:4000
+Fail Relay:4000
+PassactionRelay1:1000;4000
+PassactionRelay1 Time:0
+FailactionRelay1:2000;8000
+FailactionRelay1 Time:0
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:1
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):6
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:4
+G2_DC1_gAddr:9
+LifeTime:
+LED TEST_LP:8
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:1
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:25
+Green Hue Min:10
+Yellow Hue Max:5
+Yellow Hue Min:5
+Red Saturation Max:100
+Red Saturation Min:70
+Green Saturation Max:100
+Green Saturation Min:70
+Yellow Saturation Max:100
+Yellow Saturation Min:50
+Red Bright Min:5
+Yellow Bright Min:100
+Green Bright Min:0
+OSC USE:N
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	I3(Load)	V3(Load)	I4(Load)	V4(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	V9(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	Other Item7	Other Item8																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	I3(Load)	V3(Load)	I4(Load)	V4(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	V9(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	Other Item7	Other Item8																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Set Load(G3)_Mode/Value	Set Load(G4)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Load(I)2_L/H	R-Load(V)2_L/H	R-Load(I)3_L/H	R-Load(V)3_L/H	R-Load(I)4_L/H	R-Load(V)4_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(V)7_L/H	R-Other(V)8_L/H	R-Other(V)9_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	Other Item5 L/H	Other Item6 L/H	Other Item7 L/H	Other Item8 L/H
+SetHead End
+Test Start
+1	Both Side SW2 need ON	120/60	*	*	LD1_CC/0	LD1_CC/0	LD1_CC/0	LD1_CC/0	0402H0003H#0.1S	0	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED2 OFF	Loop Relay XLED3 ON	Loop Relay XLED4 OFF	Loop Relay XLED5 ON	Loop Relay XLED6 OFF	Loop Relay XLED7 ON	Loop Relay XLED8 OFF	
+2	Both Side SW2 need ON	*	*	*	*	*	*	*	*	0.1	0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	ON	OFF	ON	OFF	ON	OFF	*	*	*	*	*	*	*	*	
+3	Master Side Calibration Initialization	*	*	*	*	*	*	*	*	0	0.026-0.010	*	*	*	*	*	*	*	*	*	*	Loop3 HP(23.6/25.3)_08000000	Loop3 HP(21.5/23.5)_02000000	Loop3 HP(16.5/18.8)_00800000	*	Loop3 HP(23.6/25.3)_00080000	Loop3 HP(23.6/25.3)_00010000	*	*	*		*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH1~-0.01/0.2)	Loop Relay IX LDXV(CH2~-0.01/0.2)	*	*	*	*	*	*	
+4	Master Side Calibration Initialization	*	*	*	*	*	*	*	*	0.1	0.026-0.010	*	*	*	LD1-(-0.01/0.2)	*	LD1-(-0.01/0.2)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	Cal ibratinon initial iztion	*	*	*	*	*	*	*	*	0	0.015-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(4.9/5.1)_00200000	*	*	Loop3 HP(3.2/3.42)_00020000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+6	Slave Side Calibration Initialization	*	*	*	*	*	*	*	*	0.2	0.026-0.010	*	*	*	*	*	*	*	*	*	*	Loop3 HP(23.6/25.3)_10000000	Loop3 HP(21.5/23.5)_04000000	Loop3 HP(16.5/18.8)_01000000	*	Loop3 HP(23.6/25.3)_00100000	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH3~-0.01/0.2)	Loop Relay IX LDXV(CH4~-0.01/0.2)	*	*	*	*	*	*	
+7	Slave Side Calibration Initialization	*	*	*	*	*	*	*	*	0.1	0.026-0.010	*	*	*	*	*	*	*	LD1-(-0.01/0.2)	*	LD1-(-0.01/0.2)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+8	Cal ibratinon initial iztion-	*	*	*	*	*	*	*	*	0	0.026-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(4.9/5.1)_00400000	*	*	Loop3 HP(3.2/3.42)_00040000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+9	Cal ibratinon initial iztion-	*	*	*	*	*	*	*	*	0	5-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 FLASH4	Loop Relay XLED2 OFF	Loop Relay XLED3 ON	Loop Relay XLED4 OFF	Loop Relay XLED5 FLASH4	Loop Relay XLED6 OFF	Loop Relay XLED7 ON	Loop Relay XLED8 OFF	
+10	Cal ibratinon initial iztion-	*	*	*	*	*	*	*	*	0	0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	ON	OFF	*	OFF	ON	OFF	*	*	*	*	*	*	*	*	
+11	M18/M12 Current Calibration	*	*	*	*	LD1_CC/5.98	*	*	0407H#0S	0	0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH2~5.96/6)	*	*	*	*	*	*	*	
+12	M18/M12 Current Calibration	*	*	*	*	*	*	*	*	0	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED3 ON	Loop Relay XLED4 OFF	*	*	*	*	
+13	M18/M12 Current Calibration	*	*	*	*	*	*	*	*	0	0.010	*	*	*	*	LD1-(5.96/6)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	ON	OFF	*	*	*	*	*	*	*	*	*	*	*	*	
+14	M18/M12 Current Calibration-1	*	*	*	*	LD1_CC/1	*	*	*	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH2~0.98/1.02)	*	*	*	*	*	*	*	
+15	M18/M12 Current Calibration-1	*	*	*	*	*	*	*	*	0	5	*	*	*	*	LD1-(0.98/1.02)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED2 OFF	Loop Relay XLED3 ON	Loop Relay XLED4 OFF	*	*	*	*	
+16	M18/M12 Current Calibration-1	*	*	*	*	*	*	*	*	0	0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	ON	OFF	*	*	*	*	*	*	*	*	*	*	*	*	
+17	M18/M12 Current Calibration-2	*	*	*	LD1_CV/12	LD1_CV/19	*	*	*	0	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH2~18.9/19.1)	Loop Relay XLED1 ON	Loop Relay XLED2 OFF	Loop Relay XLED3 ON	Loop Relay XLED4 OFF	*	*	*	
+18	M18/M12 Current Calibration-2	*	*	*	*	*	*	*	*	0.1	0.02	*	*	*	*	*	LD1-(18.9/19.1)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	ON	OFF	*	*	*	*	*	*	*	*	*	*	*	*	
+19	M12 Current Verification	*	*	*	LD1_CR/3.2	LD1_CV/15	*	*	0403H#0S	0	0.002	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH1~4.4/4.6)	*	*	*	*	*	*	*	
+20	M12 Current Verification-1	*	*	*	*	*	*	*	*	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH1~0.5/0.75)	Loop Relay XLED1 ON	Loop Relay XLED2 OFF	Loop Relay XLED3 FLASH	Loop Relay XLED4 OFF	*	*	*	
+21	M12 Current Verification-1	*	*	*	*	*	*	*	*	0	0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	*	OFF	*	*	*	*	*	*	*	*	*	*	*	*	
+22	M18 Current Verification	*	*	*	*	*	*	*	0437H#0S	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH2~5.9/6)	Loop Relay XLED1 FLASH	Loop Relay XLED2 OFF	Loop Relay XLED3 FLASH	Loop Relay XLED4 OFF	*	*	*	
+23	M18 Current Verification	*	*	*	*	*	*	*	*	0	0.03	*	*	*	*	LD1-(5.9/6)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	OFF	*	*	*	*	*	*	*	*	*	*	*	*	
+24	M18 Current Verification-1	*	*	*	*	*	*	*	0433H#0S	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 FLASH	Loop Relay XLED2 OFF	Loop Relay XLED3 FLASH	Loop Relay XLED4 OFF	*	*	*	
+25	M18 Current Verification-1	*	*	*	*	*	*	*	*	0	0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	OFF	*	*	*	*	*	*	*	*	*	*	*	*	
+26	M18 Current Verification-2	*	*	*	*	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH2-5.9/6)	*	*	*	*	*	*	*	
+27	M18 Current Verification-2	*	*	*	*	*	*	*	*	0.1	0	*	*	*	*	LD1-(5.9/6)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	M18 Current Verification-3	*	*	*	*	*	*	*	*	2	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+29	CP/CC chck	*	*	*	LD1_CC/0	LD1_CC/0	*	*	*	0.5	0-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+30	M12 Volta Calibration Test	*	*	*	*	*	*	*	0483H#0S	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH1-12.58/12.63)	Loop Relay XLED1 FLASH	Loop Relay XLED2 FLASH	Loop Relay XLED3 OFF	Loop Relay XLED4 FLASH	*	*	*	
+31	M12 Volta Calibration Test	*	*	*	*	*	*	*	*	0.1	0.03	*	*	*	LD1-(12.58/12.63)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	
+32	M18 voltage Calibration Test	*	*	*	*	*	*	*	040FH#0S	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH2-20.97/21.03)	Loop Relay XLED1 OFF	Loop Relay XLED2 FLASH	Loop Relay XLED3 OFF	Loop Relay XLED4 FLASH	*	*	*	
+33	M18 voltage Calibration Test	*	*	*	*	*	*	*	*	0.1	0.03	*	*	*	*	*	LD1-(20.97/21.03)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	
+34	M18 Volta Calibration Test-1	*	*	*	*	*	*	*	040BH#0S	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH2-20.97/21.03)	Loop Relay XLED1 OFF	Loop Relay XLED2 ON	Loop Relay XLED3 OFF	Loop Relay XLED4 ON	*	*	*	
+35	M18 Volta Calibration Test-1	*	*	*	*	*	*	*	*	0.2	0.05	*	*	*	*	*	LD1-(20.97/21.03)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	ON	OFF	ON	*	*	*	*	*	*	*	*	*	*	*	*	
+36	Vo Buck Cal ibration Test	*	*	*	*	*	*	*	0443H#0S	0	0.03-0.010	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(12.58/12.63)_02000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+37	Vo Buck Cal ibration Test	*	*	*	*	*	*	*	*	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 ON	Loop Relay XLED3 OFF	Loop Relay XLED4 ON	*	*	*	
+38	Vo Buck Cal ibration Test	*	*	*	*	*	*	*	0443H#0S	0	0.03-0.03	*	*	*	*	*	*	*	*	*	*	*	HP1(12.58/12.63)_02000000	*	*	*	*	*	*	*	*	OFF	ON	OFF	ON	*	*	*	*	*	*	*	*	*	*	*	*	
+39	M18/M12 Current Calibration	*	*	*	*	*	*	LD1_CC/5.98	0407H#0S	0	0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH4~5.96/6)	*	*	*	*	*	*	*	
+40	M18/M12 Current Calibration	*	*	*	*	*	*	*	*	0	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED5 OFF	Loop Relay XLED6 OFF	Loop Relay XLED7 ON	Loop Relay XLED8 OFF	*	*	*	*	
+41	M18/M12 Current Calibration	*	*	*	*	*	*	*	*	0	0.010	*	*	*	*	*	*	*	*	LD1-(5.96/6)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	ON	OFF	*	*	*	*	*	*	*	*	
+42	M18/M12 Current Calibration-1	*	*	*	*	*	*	LD1_CC/1	*	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH4~0.98/1.02)	*	*	*	*	*	*	*	
+43	M18/M12 Current Calibration-1	*	*	*	*	*	*	*	*	0	5	*	*	*	*	*	*	*	*	LD1-(0.98/1.02)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED5 ON	Loop Relay XLED6 OFF	Loop Relay XLED7 ON	Loop Relay XLED8 OFF	*	*	*	*	
+44	M18/M12 Current Calibration-1	*	*	*	*	*	*	*	*	0	0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	ON	OFF	*	*	*	*	*	*	*	*	
+45	M18/M12 Current Calibration-2	*	*	*	*	*	LD1_CV/12	LD1_CV/19	*	0	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH4~18.9/19.1)	Loop Relay XLED5 ON	Loop Relay XLED6 OFF	Loop Relay XLED7 ON	Loop Relay XLED8 OFF	*	*	*	
+46	M18/M12 Current Calibration-2	*	*	*	*	*	*	*	*	0.1	0.02	*	*	*	*	*	*	*	*	*	LD1-(18.9/19.1)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	ON	OFF	*	*	*	*	*	*	*	*	
+47	M12 Current Verification	*	*	*	*	*	LD1_CR/3.2	LD1_CV/15	0403H#0S	0	0.002	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH3~4.4/4.6)	*	*	*	*	*	*	*	
+48	M12 Current Verification-1	*	*	*	*	*	*	*	*	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH3~0.5/0.75)	Loop Relay XLED5 ON	Loop Relay XLED6 OFF	Loop Relay XLED7 FLASH	Loop Relay XLED8 OFF	*	*	*	
+49	M12 Current Verification-1	*	*	*	*	*	*	*	*	0	0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	*	OFF	*	*	*	*	*	*	*	*	
+50	M18 Current Verification	*	*	*	*	*	*	*	0437H#0S	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH4~5.9/6)	Loop Relay XLED5 FLASH	Loop Relay XLED6 OFF	Loop Relay XLED7 FLASH	Loop Relay XLED8 OFF	*	*	*	
+51	M18 Current Verification	*	*	*	*	*	*	*	*	0	0.03	*	*	*	*	*	*	*	*	LD1-(5.9/6)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	OFF	*	*	*	*	*	*	*	*	
+52	M18 Current Verification-1	*	*	*	*	*	*	*	0433H#0S	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED5 FLASH	Loop Relay XLED6 OFF	Loop Relay XLED7 FLASH	Loop Relay XLED8 OFF	*	*	*	
+53	M18 Current Verification-1	*	*	*	*	*	*	*	*	0	0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	OFF	*	*	*	*	*	*	*	*	
+54	M18 Current Verification-2	*	*	*	*	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH4-5.9/6)	*	*	*	*	*	*	*	
+55	M18 Current Verification-2	*	*	*	*	*	*	*	*	0.1	0	*	*	*	*	*	*	*	*	LD1-(5.9/6)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+56	M18 Current Verification-3	*	*	*	*	*	*	*	*	2	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+57	CP/CC chck	*	*	*	*	*	LD1_CC/0	LD1_CC/0	*	0.5	0-10	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+58	M12 Volta Calibration Test	*	*	*	*	*	*	*	0483H#0S	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH3-12.58/12.63)	Loop Relay XLED5 FLASH	Loop Relay XLED6 FLASH	Loop Relay XLED7 OFF	Loop Relay XLED8 FLASH	*	*	*	
+59	M12 Volta Calibration Test	*	*	*	*	*	*	*	*	0.1	0.03	*	*	*	*	*	*	*	LD1-(12.58/12.63)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	*	*	*	*	*	
+60	M18 voltage Calibration Test	*	*	*	*	*	*	*	040FH#0S	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH4-20.97/21.03)	Loop Relay XLED5 OFF	Loop Relay XLED6 FLASH	Loop Relay XLED7 OFF	Loop Relay XLED8 FLASH	*	*	*	
+61	M18 voltage Calibration Test	*	*	*	*	*	*	*	*	0.1	0.03	*	*	*	*	*	*	*	*	*	LD1-(20.97/21.03)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	OFF	*	*	*	*	*	*	*	*	*	
+62	M18 Volta Calibration Test-1	*	*	*	*	*	*	*	040BH#0S	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH4-20.97/21.03)	Loop Relay XLED5 OFF	Loop Relay XLED6 ON	Loop Relay XLED7 OFF	Loop Relay XLED8 ON	*	*	*	
+63	M18 Volta Calibration Test-1	*	*	*	*	*	*	*	*	0.2	0.05	*	*	*	*	*	*	*	*	*	LD1-(20.97/21.03)	*	*	*	*	*	*	*	*	*	*	OFF	ON	OFF	ON	OFF	ON	OFF	ON	*	*	*	*	*	*	*	*	
+64	Vo Buck Cal ibration Test	*	*	*	*	*	*	*	0443H#0S	0	0.03-0.010	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(12.58/12.63)_04000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+65	Vo Buck Cal ibration Test	*	*	*	*	*	*	*	*	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED5 OFF	Loop Relay XLED6 ON	Loop Relay XLED7 OFF	Loop Relay XLED8 ON	*	*	*	
+66	Vo Buck Cal ibration Test	*	*	*	*	*	*	*	*	0	0.03-0.03	*	*	*	*	*	*	*	*	*	*	*	HP(12.58/12.63)_04000000	*	*	*	*	*	*	*	*	OFF	ON	OFF	ON	OFF	ON	OFF	ON	*	*	*	*	*	*	*	*	
+67	Discharge	0/0	*	*	*	*	*	*	0000H0300H#0.1S	2	0.03-0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(0.7/6)	01(1/6)	02(1/6)	03(1.0/6)	04(0.9/6)	05(0.9/6)	06(0.8/6)	07(1.0/6)
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1
+2
+3
+4
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

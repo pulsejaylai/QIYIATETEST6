@@ -1,0 +1,169 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILI171
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+M88_Addr:com2;com1
+M88_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:0
+HP34401(1)_gAddr:7
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):2
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:9;8
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:10
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:48
+Yellow Hue Min:43
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Green Bright Min:50
+Yellow Bright Min:50
+Red Bright Min:50
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	
+SetHead End
+Test Start
+1	BURN	*	M88OFF-0/10_0/10	*	*	*	4000H#0.01S	5	0.1	*	*	*	*	*	*	AD2(CH00/CH01-2/3.5)x2	*	*	*	*	*	*	YELLOW	YELLOW	*	*	*	
+2	BEGIN	*	M88-3.6/10_3.6/10	*	*	*	A001H#0.01S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	YELLOW	YELLOW	*	*	*	
+3	OSC	*	*	*	*	*	A007HA001H#0.5S	0.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	HP2-1(0.03/1)_2000_2000	*	*	*	*	Pulse(0,16,7)-(900/1100)||(2/3) 	
+4	CURR2.0	*	*	PSM2-5.2/7_5.2/7	LD1_CV/3.6	*	A007HA029H#0.1S	5	0.1	*	*	LD1-(1.89/2.32)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	D+	*	*	*	*	*	A001HA039H#0.1S	0.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+6	D+	*	*	*	*	*	*	5.3	0.1	*	*	LD1-(0.8/1)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	LED0	*	M88-0/10	*	LD1_CC/0	*	A001H#0.1S	2	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+8	LED3.1(COMM:ck color )A0	*	M88-3.2/10_3.2/10	*	*	*	*	0.3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	RED	RED	*	*	*	
+9	LED0	*	M88-0/10_0/10	*	*	*	A001H#0.1S	2	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	LED3.6(COMM:ck color )A0	*	M88-3.6/10_3.6/10	*	*	*	A001H#0.1S	2	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	YELLOW	*	*	*	*	
+11	LED0	*	M88-0/10_0/10	*	*	*	A001H#0.1S	2	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+12	LED4.2(COMM:ck color )A0	*	M88-4.2/10_4.2/10	*	*	*	A001H#0.1S	1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	GREEN	GREEN	*	*	*	
+13	LED0	*	M88-0/10_0/10	*	*	*	A041H#0.1S	1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	CAL MODE HIGH	*	M88-3.60/15_0/20	*	*	*	*	3.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 HP2-1(1.79/2)_2000_2000	*	*	*	*	*	
+15	CAL MODE HIGH	*	*	*	*	*	A001H#0.1S	1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 Loop Relay I HP2(1.79/1.8)_A001HA003HA001H#0.2S _A001HA005HA001H#0.2S	
+16	CAL MODE LOW	*	*	*	*	*	A007H#0.1S	3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+17	CAL MODE LOW	*	*	*	*	*	A001H#0.1S	2	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 HP2-1(0.075/0.5)_2000_2000	*	*	*	*	 	
+18	CAL MODE LOW	*	*	*	*	*	A001H#0.1S	1	0.1	*	*	*	*	*	*		*	*	*	*	*	*	*	*	*	*	TEST1 Loop Relay I HP2(0.068/0.075)_A001HA003HA001H#0.2S_A001HA005HA001H#0.2S	
+19	CAL MODE SAVE(COMM:ck color )A0	*	*	*	*	*	A007H#0.1S	3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+20	CAL MODE SAVE(COMM:ck color )A0	*	*	*	*	*	A001H#0.1S	3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 GREEN	TEST1 GREEN	*	*	 	
+21	BOOST	*	M88OFF-0/15_0/15	*	*	*	A201H#0.1S	3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+22	BOOST	*	M88-4.30/15_0/20	*	*	*	A207H#0.1S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+23	BOOST	*	*	*	*	*	A201H#0.1S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+24	BOOST	*	*	*	*	*	A207HA201H#0.1S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+25	BOOST	*	*	*	*	*	*	3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 HP2-1(1.75/1.85)_2000_2000	*	*	*	*	*	
+26	HIGH	*	*	*	*	*	A207HA201H#1S	2	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 HP2-1(1/1.1)_2000_2000	*	*	*	*	*	
+27	MED	*	*	*	*	*	A207HA201H#1S	1.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 HP2-1(0.55/0.65)_2000_2000	*	*	*	*	*	
+28	LOW	*	*	*	*	*	A207HA201H#1S	1.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST1 HP2-1(0.06/0.08)_2000_2000	*	*	*	*	*	
+29	LED0	*	M88-0/15_0/15	*	*	*	A041H#0.1S	1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+30	CAL MODE HIGH	*	M88-0/15_3.6/20	*	*	*	*	3.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 Loop Relay I HP2(1.79/2)_A041HA003HA041H#1S _A041HA041HA041H#3S	
+31	CAL MODE HIGH	*	*	*	*	*	A001H#0.1S	1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 Loop Relay I HP2(1.79/1.8)_A001HA003HA001H#0.2S _A001HA005HA001H#0.2S	
+32	CAL MODE LOW	*	*	*	*	*	A007H#0.1S	3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+33	CAL MODE LOW	*	*	*	*	*	A001H#0.1S	2	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 HP2-1(0.075/0.5)_2000_2000	*	*	*	*	 	
+34	CAL MODE LOW	*	*	*	*	*	A001H#0.1S	1	0.1	*	*	*	*	*	*		*	*	*	*	*	*	*	*	*	*	TEST2 Loop Relay I HP2(0.068/0.075)_A001HA003HA001H#0.2S_A001HA005HA001H#0.2S	
+35	CAL MODE SAVE(COMM:ck color )A0	*	*	*	*	*	A007H#0.1S	3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+36	CAL MODE SAVE(COMM:ck color )A0	*	*	*	*	*	A001H#0.1S	3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 GREEN	TEST2 GREEN	*	*	 	
+37	BOOST	*	M88OFF-0/15_0/15	*	*	*	A201H#0.1S	3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+38	BOOST	*	M88-0/15_4.3/20	*	*	*	A207H#0.1S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+39	BOOST	*	*	*	*	*	A201H#0.1S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+40	BOOST	*	*	*	*	*	A207HA201H#0.1S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	 	
+41	BOOST	*	*	*	*	*	*	3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 HP2-1(1.75/1.85)_2000_2000	*	*	*	*	*	
+42	HIGH	*	*	*	*	*	A207HA201H#1S	2	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 HP2-1(1/1.1)_2000_2000	*	*	*	*	*	
+43	MED	*	*	*	*	*	A207HA201H#1S	1.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 HP2-1(0.55/0.65)_2000_2000	*	*	*	*	*	
+44	LOW	*	*	*	*	*	A207HA201H#1S	1.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	TEST2 HP2-1(0.06/0.08)_2000_2000	*	*	*	*	*	
+45	led0	*	M88-0/15_0/15	*	*	*	*	0.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+46	LED 3.325	*	M88-3.1/15_3.15/15	*	*	*	*	0.2	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+47	LED 3.325(COMM:ck color )A0	*	*	*	*	*	A207HA201HA207HA201H#0.2S	0.1	1-25	*	*	*	*	*	*	*	*	*	*	*	*	 HP2-1(0.02/1.7)_2000_2000	*	RFLASH2	*	*	*	
+48	LED 3(COMM:ck color )A0	*	M88-2.95/15_2.95/15	*	*	*	*	3.5	0.5-15	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	
+49	usb 4.4V	*	M88-0/15_0/15	PSM2-0/7_0/7	LD1_CV/3.6	*	A229H#0.1S	1	0.5-15	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+50	usb 4.4V	*	M88-3.6/15_3.6/15	PSM2-4.4/7_4.4/7	*	*	*	1	0.5-15	*	*	LD1-(-0.1/0.11)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+51	usb 5.4V	*	*	PSM2-5.4/7_5.4/7	*	*	A201HA229H#0.3S	5	0.5-15	*	*	LD1-(1.89/2.32)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+52	BATTY NTC 1.75K	*	*	*	*	*	2629H#0.3S	3	0.5-15	*	*	LD1-(-0.1/0.1)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+53	BATTY NTC 3K	*	*	*	*	*	2A29H#0.3S	6.8	0.5-15	*	*	LD1-(1.89/2.32)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+54	OFF	*	M88-0/15_0/15	PSM2-0/7_0/7	LD1_CC/0	*	A201H#0.1S	0.1	0.5-15	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+55	ON	*	M88-4.5/15_4.5/15	*	*	*	A201H#0.3S	0.1	0.5-15	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+56	LOW	*	*	*	*	*	A207HA201H#0.5S	1.8	0.5-15	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+57	LED NTC>120(COMM:ck color )A0	*	*	*	*	*	A101H#0.3S	1	0.5-15	*	*	*	*	*	*	*	*	*	*	*	*	HP2-1(-1/0.01)_1000_1000	RED	RED	*	*	*	
+58	LED NTC<100(COMM:ck color )A0	*	*	*	*	*	A081H#0.3S	2	0.5-15	*	*	*	*	*	*	*	*	*	*	*	*	HP2-1(-1/0.01)_1000_1000	*	OFF	*	*	*	
+59	USB 5.2	*	M88-3.6/15_3.6/15	PSM2-5.2/7_5.2/7	LD1_CV/3.6	*	A229H#0.3S	6.8	0.5-15	*	*	LD1-(1.89/2.32)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+60	BATTY 1.5	*	M88-1.5/15_1.5/15	*	LD1_CV/1.5	*	A229H#0.3S	4	0.5-15	*	*	LD1-(0.03/0.15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+61	OFF	*	M88-0/15_0/15	PSM2-0/7_0/7	LD1_CC/0	*	*	0.1	0.5-15	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*																																																																																																				
+LED SET End
+
+
+cLED Set
+02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)																																																																																																
+00(F1-1/7000)	01(F1-1/7000)	05(F1-1/7000)	01(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1	2																																																																																																
+Loader SET End
+
+OSC Set
+1	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

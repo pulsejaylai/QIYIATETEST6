@@ -1,0 +1,140 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA122J082__2__B1
+LoaderA_gAddr:0
+LoaderB_gAddr:0
+AC Power_gAddr:0
+G1_DC1_gAddr:7;8;9;10
+G1_DC2_gAddr:0
+Power Meter1_gAddr:0
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+ICATSCAN:Y
+BarCode Length:16
+PLCIP:192.168.1.20
+Pass Relay:0000
+PassactionRelay1:00080000;00040000;00020000;00010000
+PassactionRelay1 Time:0.1
+FailactionRelay1:00800000;00400000;00200000;00100000
+FailactionRelay1 Time:0.1
+Fail Relay:0000
+Relay Count:1200
+Relay Count2:400
+HP Relay:28
+Start Signal:00
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+HP34401(3)_gAddr:5
+HP34401(4)_gAddr:5
+HP34970_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:4
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):4
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:0
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Lux Flash Min:500
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:30
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:20
+Red Bright Min:30
+Yellow Bright Min:80
+Green Bright Min:180
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3	Other Item4																																																																																	
+DUT No.	Step	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3	Other Item4																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Command String	Delay	TimeOut	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	
+SetHead End
+Test Start
+1	Close Sx1-5	*	PSM1-0/4_0/4_0/4_0/4	*	01F0H#0S	0	0-0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	3.1.Step1	*	PSM1-19/0.5_19/0.5_19/0.5_19/0.5	*	Relay Select2_0010H0020H0040H0080H0100H_0000H#0S	0	1	Loop 34970A1(CH101/CH110/CH201/CH210_-0.05/0.2)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	3.2.Step2	*	*	*	Relay Select2_0010H0020H0040H0080H0100H_0600H#0S	0	1	Loop 34970A1(CH101/CH110/CH201/CH210_3.2/3.4)	Loop 34970A1(CH102/CH111/CH202/CH211_2.975/3.025)	Loop 34970A1(CH106/CH115/CH206/CH215_-0.05/0.2)	*	*	*	*	*	*	*	*	*	*	*	*	
+4	3.2.Step2	*	*	*	*	0	0.010-0.1	*	*	*	*	*	*	Loop3 34970A1(0.0045/0.006)_CH121_0001_0002_0004_0008	*	*	*	*	*	*	*	*	
+5	3.3.Step3	*	PSM1-19.95/0.5_19.95/0.5_19.95/0.5_19.95/0.5	*	*	0	1	*	*	Loop 34970A1(CH106/CH115/CH206/CH215_4.8/5.2)	*	*	*	*	*	*	*	*	*	*	*	*	
+6	3.4.Step4	*	PSM1-19/0.5_19/0.5_19/0.5_19/0.5	*	*	0.2	1	*	*	Loop 34970A1(CH106/CH115/CH206/CH215_4.8/5.2)	*	*	*	*	*	*	*	*	*	*	*	*	
+7	3.5.Step5	*	*	*	Relay Select2_0010H0020H0040H0080H0100H_0200H#0.5S	0.2	1	Loop 34970A1(CH101/CH110/CH201/CH210_3.2/3.4)	*	Loop 34970A1(CH106/CH115/CH206/CH215_-0.05/0.2)	*	*	*	*	*	*	*	*	*	*	*	*	
+8	3.5.Step5-1	*	*	*	Relay Select2_0010H0020H0040H0080H0100H_0000H#0S	0	1	Loop 34970A1(CH101/CH110/CH201/CH210_-0.05/0.2)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+9	3.5.Step5-1	*	*	*	*	0	0.010-0.1	*	*	*	*	*	*	Loop3 34970A1(0.0000004000/0.000002000)_CH121_0001_0002_0004_0008	*	*	*	*	*	*	*	*	
+10	3.6.Step6.0	*	*	*	*	0	1	*	*	*	*	*	*	*	*	*	*	*	OHP HP34970A1 REF1(CH108_CH107/CH116/CH207/CH216_10000_700)	*	*	*	
+11	3.7.Step7	*	*	*	Relay Select2_0010H0020H0040H0080H0100H_0200H#0.03S	0	1	*	*	*	*	*	*	*	*	*	*	*	OHP HP34970A1 REF2(CH109_CH103/CH112/CH203/CH212_20000_1000)	*	*	*	
+12	3.8.Step8	*	PSM1-0/4_0/4_0/4_0/4	*	Relay Select2_0010H0020H0040H0080H0100H_0000H#0.03S	0	1	*	*	*	*	*	*	*	*	*	*	*	OHP 34970A1(CH105/CH114/CH205/CH214_122512/125488)	*	*	*	
+13	3.8.Step8-1	*	*	*	*	0	1	*	*	*	*	*	*	*	*	*	*	*	OHP 34970A1(CH104/CH113/CH204/CH213_11164.4/11435.6)	*	*	*	
+Test End
+
+LED Set
+00(6/10)	01(6/10)	02(6/10)	03(6/10)	
+04(6/10)	05(6/10)	06(6/10)	07(6/10)	
+08(6/10)	09(6/10)	10(6/10)	11(6/10)	
+12(6/10)	13(6/10)	14(6/10)	15(6/10)																																																																																																			
+LED SET End
+
+
+cLED Set
+02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)
+02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)
+02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)
+02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)	
+cLED SET End
+
+
+Loader Set
+1	2	3	4
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

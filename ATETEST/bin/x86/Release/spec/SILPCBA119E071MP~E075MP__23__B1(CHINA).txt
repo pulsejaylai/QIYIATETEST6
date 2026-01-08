@@ -1,0 +1,172 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA119E071MP~E075MP__23__B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:0
+G1_DC1_gAddr:0;0
+G1_DC2_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+Power Meter1_gAddr:0
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Pass Relay:0000
+Fail Relay:0000
+Relay Count:38
+Start Signal:12
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:7
+HPI Flash Min:0.1
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):6
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:2
+G2_DC1_gAddr:9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Lux Flash Min:5
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:30
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:20
+Red Bright Min:30
+Yellow Bright Min:80
+Green Bright Min:180
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1 L/H	
+SetHead End
+Test Start
+1	烧录	*	M88-0/0_0/0	PT1-0/0	LD1_CC/0	LD1_CC/0	000H4000H#0.3S	5.3	0.5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	M88 Input I(-0.1/0.1)	
+2	TP32对BAT-短路	*	*	*	*	*	0000H0800H#0.3S	0.3	0.5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	M88 Input I(-0.1/0.1)	
+3	BAT 16V开始校准 stop on fail	*	M88-16/20_16/20	*	*	*	0800H0900H#0.3S	0.6	0.1	*	*	*	*	*	*	*	HP2-1(1.2/2)_0000_0000	OFF	OFF	ON	OFF	ON	*	M88 Input I(2/5)	
+4	输出电流调整1	*	*	*	*	*	0120H0100H#0.3S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Condition Loop HPI(1.298/1.320)_0100H0101H0100H#0.1S _0100H0102H0100H#0.1S_0100H0104H0100H#0.1S _0100H0108H0100H#0.1S	
+5	输出电流调整2	*	*	*	*	*	0120H0100H#0.3S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Condition Loop HPI(1.304/1.306)_0100H0101H0100H#0.1S _0100H0102H0100H#0.1S_0100H0104H0100H#0.1S _0100H0108H0100H#0.1S	
+6	保存输出电流	*	*	*	*	*	0110H#0.3S	1.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	校准16V电压	*	*	*	*	*	0100H#0.3S	2	0.1	*	*	*	*	*	*	*	HP2-1(-0.1/0.1)_0000_0000	ON	ON	ON	OFF	ON	*	*	
+8	OFF	*	*	*	*	*	0000H#0.3S	1	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+9	BAT<15.3V低压保护	*	M88-15.25/20_15.25/20	*	*	*	0100H#0.3S	0.5	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	按K2灯不亮	*	*	*	*	*	0110H0100H#0.3S	0.5	0.3	*	*	*	*	*	*	*	HP2-1(-0.1/0.1)_0000_0000	*	*	*	*	*	*	*	
+11	按K4USB无输出	*	*	*	*	LD1_CC/2.1	0120H0100H#0.3S	0.6	0.3	*	*	*	*	*	LD1-(-0.1/0.1)	*	*	*	*	*	*	*	*	*	
+12	BAT 15.6V 按K2灯亮	*	M88-15.6/20_15.6/20	*	*	*	0110H0100H#0.3S	3.5	0.3	*	*	*	*	*	*	*	HP2-1(0.2/0.354)_0000_0000	*	*	*	*	*	*	*	
+13	按K4USB输出	*	*	*	*	*	0120H0100H#0.3S	1	0	*	*	*	*	*	LD1-(4.75/5.25)	*	*	*	*	*	*	*	*	*	
+14	OFF	*	*	*	*	*	0000H#0.3S	1	0	*	*	*	*	*	*	*	HP2-1(-0.1/0.1)_0000_0000	*	*	*	*	*	*	*	
+15	BAT 21V供电静态电流<35	*	M88-21/20_21/20	*	*	*	0100H#0.3S	1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	M88 Input I(-0.000001/0.000035)	
+16	按K2灯亮	*	*	*	*	*	0110H0100H#0.3S	1.5	0	*	*	*	*	*	*	*	HP2-1(0.2/0.354)_0000_0000	*	*	*	*	*	*	*	
+17	按KK4 启动USB输出	*	*	*	*	*	0120H0100H#0.3S	1	0	*	*	*	*	*	LD1-(4.75/5.25)	*	HP2-1(0.2/0.354)_0000_0000	*	*	*	*	*	*	*	
+18	BAT 16.15V灯不闪	*	M88-16.15/20_16.15/20	*	*	*	*	0	0	*	*	*	*	*	*	*	HP2-1(0.2/0.354)_0000_0000	*	*	*	*	*	*	*	
+19	BAT 16+-0.1V灯闪3次	*	M88-16.0/20_16.0/20	*	*	*	*	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	HPI FLASH	*	
+20	BAT 15.15V灯亮，USB输出	*	M88-15.15/20_15.15/20	*	*	*	*	0.8	0	*	*	*	*	*	LD1-(4.75/5.25)	*	HP2-1(0.2/0.354)_0000_0000	*	*	*	*	*	*	*	
+21	BAT 15±0.1V灯灭，USB无输出	*	M88-14.9/20_14.9/20	*	*	*	*	5	0	*	*	*	*	*	LD1-(-0.1/0.1)	*	HP2-1(-0.1/0.1)_0000_0000	*	*	*	*	*	*	M88 Input I(-0.000001/0.000035)	
+22	BAT 17V按K2K4灯不亮USB无输出	*	M88-17/20_17/20	*	*	*	0130H0100H#0.3S	0.1	0.3	*	*	*	*	*	LD1-(-0.1/0.1)	*	HP2-1(-0.1/0.1)_0000_0000	*	*	*	*	*	*	*	
+23	断开输入电压2S	*	*	*	*	*	0000H#0.3S	2	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+24	BAT供电	*	M88-17/20_17/20	*	*	*	0100H#0.3S	1	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+25	按K2灯亮	*	*	*	*	*	0110H0100H#0.3S	1.5	0.3	*	*	*	*	*	*	*	HP2-1(0.3186/0.3591)_0000_0000	*	*	*	*	*	*	*	
+26	按KK4 启动USB输出	*	*	*	*	*	0120H0100H#0.3S	1	0.3	*	*	*	*		LD1-(4.75/5.25)	*	HP2-1(0.3186/0.3591)_0000_0000	*	*	*	*	*	*	*	
+27	BAT 18V供电 低档电流	*	M88-18/20_18/20	*	*	*	*	0.5	0.105-0	*	*	*	*	*	LD1-(4.75/5.25)	*	Loop5 HP(0.1062/0.1197~3)_0000_0000	OFF	OFF	ON	OFF	ON	*	*Loop Relay I HP2(0.3186/0.3591)_0100H0100H0100H#0.15S _0100H0100H0100H#0.15S	
+28	BAT 18V供电 中档电流	*	*	*	*	*	010AH0100H#0.3S	0.5	0.105-0	*	*	*	*	*	LD1-(4.75/5.25)	*	Loop5 HP(0.2021/0.2279~3)_0000_0000	OFF	ON	ON	OFF	ON	*	*Loop Relay I HP2(0.6063/0.6837)_0100H0000H0100H#0.15S _0100H0100H0100H#0.15S	
+29	BAT 18V供电 高档电流	*	*	*	*	*	010AH0100H#0.3S	0.5	0.105-0	*	*	*	*	*	LD1-(4.75/5.25)	*	Loop5 HP(0.4089/0.4611~3)_0000_0000	ON	ON	ON	OFF	ON	*	*Loop Relay I HP2(1.2267/1.3833)_0100H0100H0100H#0.15S _0100H0100H0100H#0.15S	
+30	BAT 18V供电 转中档	*	*	*	*	*	0105H0100H#0.3S	0.6	0.105-0	*	*	*	*	*	LD1-(4.75/5.25)	*	Loop5 HP(0.2021/0.2279~3)_0000_0000	OFF	ON	ON	OFF	ON	*	*Loop Relay I HP2(0.6063/0.6837)_0100H0100H0100H#0.15S _0100H0100H0100H#0.15S	
+31	BAT 18V供电 转低档	*	*	*	*	*	0105H0100H#0.3S	0.6	0.105-0	*	*	*	*	*	LD1-(4.75/5.25)	*	Loop5 HP(0.1062/0.1197~3)_0000_0000	*	*	*	*	*	*	*Loop Relay I HP2(0.3186/0.3591)_0100H0100H0100H#0.15S _0100H0100H0100H#0.15S	
+32	BAT 21V供电PSU供电	*	M88-21/20_21/20	*	*	LD1_CC/2.1	0500H#0.3S	1.5	0.1	*	*	*	*	*	LD1-(4.75/5.25)	*	HP2-1(0.3186/0.3591)_0000_0000	OFF	OFF	ON	ON	OFF	*	M88 Input I(-0.000001/0.000035)	
+33	断开BAT 21V PSU供电	*	*	*	*	*	0400H#0.3S	0.5	0.1	*	*	*	*	*	LD1-(4.75/5.25)	*	HP2-1(0.3186/0.3591)_0000_0000	OFF	OFF	ON	ON	OFF	*	*	
+34	PSU供电 低档电流	*	*	*	*	*	*	0.2	0.105-0	*	*	*	*	*	*	*	Loop5 HP(0.1062/0.1197~3)_0000_0000	*	*	*	*	*	*	*Loop Relay I HP2(0.3186/0.3591)_0400H0400H0400H#0.15S _0400H0400H0400H#0.15S	
+35	PSU供电 中档电流	*	*	*	*	*	040AH0400H#0.3S	0.5	0.105-0	*	*	*	*	*	LD1-(4.75/5.25)	*	Loop5 HP(0.2021/0.2279~3)_0000_0000	OFF	ON	ON	ON	OFF	*	*Loop Relay I HP2(0.6063/0.6837)_0400H0400H0400H#0.15S _0400H0400H0400H#0.15S	
+36	PSU供电 高档电流	*	*	*	*	*	040AH0400H#0.3S	0.5	0.105-0	*	*	*	*	*	LD1-(4.75/5.25)	*	Loop5 HP(0.4089/0.4611~3)_0000_0000	ON	ON	ON	ON	OFF	*	*Loop Relay I HP2(1.2267/1.3833)_0400H0400H0400H#0.15S _0400H0400H0400H#0.15S	
+37	BAT 21V供电PSU供电	*	*	*	*	*	0500H#0.3S	0.5	0.2	*	*	*	*	*	LD1-(4.75/5.25)	*	HP2-1(1.2267/1.3833)_0000_0000	ON	ON	ON	ON	OFF	*	*	
+38	BAT 21V供电 断开PSU	*	*	*	*	*	0100H#0.3S	1	0.2	*	*	*	*	*	LD1-(4.75/5.25)	*	HP2-1(1.2267/1.3833)_0000_0000	ON	ON	ON	OFF	ON	*	M88 Input I(2/4.1)	
+39	BAT 18V供电 CV37.8 USB2.1A	*	M88-18/20_18/20	*	LD1_CV/37.8	*	1100H#0.3S	0.5	0.2	*	*	LD1-(1.2267/1.3833)	*	LD1-(37.4/42.5)	LD1-(4.75/5.25)	*	*	ON	ON	ON	OFF	ON	*	M88 Input I(2/4.2)	
+40	PSU供电 CV37.8 USB2.1A	*	*	*	*	*	1300H1200H#0.3S	0.5	0.2	*	*	LD1-(1.2267/1.3833)	*	LD1-(37.4/42.5)	LD1-(4.75/5.25)	*	*	ON	ON	ON	ON	OFF	*	M88 Input I(2/4.2)	
+41	LED温度<90度灯亮	*	M88-18/20_18/20	*	*	*	0200H0240H#0.3S	0.5	0.2	*	*	*	*	*	*	*	HP2-1(1.2267/1.3833)_0000_0000	*	*	*	*	*	*	*	
+42	LED温度>110度灯灭	*	*	*	*	*	0280H#0.3S	0.6	0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I HP2(-0.1/0.1)_0280H0280H0280H#0.15S _0280H0280H0280H#0.15S	
+43	断开输入电压2S	*	*	*	*	*	0000H#0.3S	2.2	0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+44	BAT供电	*	*	*	*	*	0100H#0.3S	1	0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+45	按K2灯亮	*	*	*	*	*	0110H0100H#0.3S	1.5	0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I HP2(1.2267/1.3833)_0100H0100H0100H#0.15S _0100H0100H0100H#0.15S	
+46	按K4启动USB输出	*	*	PT1-3/0.31	*	*	0120H0100H#0.3S	1	0.2	*	*	*	*	*	LD1-(4.75/5.25)	*	HP2-1(1.2/1.32)_0000_0000	*	*	*	*	*	*	*	
+47	LED输出1600mA灯亮	*	M88-18/20_18/20	PT2-3/0.31	*	*	2100H#0.3S	0.5	0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+48	LED输出>1700mA	*	*	PT1-3/0.46	*	*	*	0.1	0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+49	LED输出>1700mA灯灭	*	*	PT2-3/0.46	*	*	*	0.8	0.2	*	*	*	*	*	*	*	HP2-1(-0.1/0.1)_0000_0000	*	*	*	*	*	*	*	
+50	断开输入电压2S	*	*	PT1-0/0	*	*	0000H#0.3S	2	0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+51	BAT供电	*	M88-21/20_21/20	PT2-0/0	*	*	0100H#0.3S	0.5	0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+52	按K2灯亮	*	*	PT2-0/0	*	*	0110H0100H#0.3S	1.5	0.2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I HP2(1.2267/1.3833)_0100H0100H0100H#0.15S _0100H0100H0100H#0.15S	
+53	按K4启动 2.1A 输出	*	M88-18/20_18/20	*	*	*	0120H0100H#0.3S	1	0.2	*	*	*	*	*	LD1-(4.75/5.25)	*	HP2-1(1.2/1.32)_0000_0000	*	*	*	*	*	*	*	
+54	USB2.35A OCP保护	*	*	*	*	LD1_CC/2.35	*	3.3	0.2	*	*	*	*	*	LD1-(-0.1/0.)	*	*	*	*	*	*	*	*	*	
+55	待机电流<35	*	*	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	M88 Input I(-0.000001/0.000035)	
+56	USB2.1A 按K4恢复输出	*	*	*	*	LD1_CC/2.1	0120H0100H#0.1S	0.8	0	*	*	*	*	*	LD1-(4.75/5.25)	*	HP2-1(1.2/1.32)_0000_0000	*	*	*	*	*	*	*	
+57	OFF	*	M88-0/0_0/0	*	LD1_CC/0	LD1_CC/0	0000H#0.1S	0.8	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(4.2/12)	01(4.5/12)	02(3.5/12)	03(3.0/12)	04(4.5/12)	04(5.5/12)	*
+05(4.2/10)	06(4.5/12)	07(3.5/12)	08(3.0/12)	09(4.5/12)	09(5.5/12)	*																																																																																																				
+LED SET End
+
+
+cLED Set
+02(F1-1/7000)	04(F1-1/7000)	00(F1-1/7000)	01(F1-1/7000)	01(F1/7000)	01(F1/7000)																																																																																																
+00(F1-1/7000)	01(F1-1/7000)	05(F1-1/7000)	01(F1-1/7000)	01(F1/7000)	01(F1/7000)
+cLED SET End
+
+
+Loader Set
+1	3
+2	4																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

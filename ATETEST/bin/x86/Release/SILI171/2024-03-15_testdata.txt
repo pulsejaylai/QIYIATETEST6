@@ -1,0 +1,147 @@
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.06		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.03		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.03		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.03		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.03		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.03		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.03		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.02		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.02		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.02		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.01		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.01		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.01		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.03		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.03		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.03		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.03		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0322		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0325		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0325		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0325		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0322		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0066		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0116		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0091		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0084		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0316		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0313		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0338		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0319		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0344		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0325		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0313		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0303		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0313		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0291		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0263		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0250		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0231		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0231		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0222		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0094		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0084		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0091		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0088		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0319		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0316		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0325		
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	
+1	1	TEST(COMM:ck color )	PASS																				
+1	2	TEST(COMM:ck color )	PASS																		0.0313		

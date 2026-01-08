@@ -1,0 +1,34 @@
+﻿<Window x:Class="ATETEST.MesInfo"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ATETEST"
+        mc:Ignorable="d"
+        Title="MesInfo" Height="450" Width="800" ResizeMode="CanMinimize" Loaded="Window_Loaded">
+    <Window.Background>
+        <LinearGradientBrush EndPoint="0.497,1.167" StartPoint="0.503,-0.167">
+            <GradientStop Color="WhiteSmoke" Offset="0"/>
+            <GradientStop Color="#561199" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+
+    <Grid Margin="0,0,3.6,7">
+        <Label Content="工号"  FontSize="14" VerticalAlignment="Top" Margin="148,2,594,0"/>
+        <TextBox x:Name="Empleerno" HorizontalAlignment="Left" Height="23" Margin="240,6,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="255"/>
+        <Label Content="工序名称"  FontSize="14" VerticalAlignment="Top" Margin="148,47,555,0"/>
+        <TextBox x:Name="Station" HorizontalAlignment="Left" Height="23" Margin="240,48,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="255"/>
+        <Label Content="资源名称"  FontSize="14" VerticalAlignment="Top" Margin="148,91,555,0"/>
+        <TextBox x:Name="LineNo" HorizontalAlignment="Left" Height="23" Margin="240,94,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="255"/>
+        <Label Content="设备编码"  FontSize="14" VerticalAlignment="Top" Margin="148,134,555,0"/>
+        <TextBox x:Name="EquipmentNo" HorizontalAlignment="Left" Height="23" Margin="240,138,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="255"/>
+        <Label Content="治具编码"  FontSize="14" VerticalAlignment="Top" Margin="148,187,555,0"/>
+        <TextBox x:Name="FixturetNo" HorizontalAlignment="Left" Height="23" Margin="240,189,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="255"/>
+        <Label Content="工单"  FontSize="14" VerticalAlignment="Top" Margin="148,237,555,0"/>
+        <Label Content="服务器"  FontSize="14" VerticalAlignment="Top" Margin="148,281,555,0"/>
+        <ComboBox Name="Serveradd" HorizontalAlignment="Left" Height="23" Margin="240,286,0,0" VerticalAlignment="Top" Width="255" DisplayMemberPath="ID"  SelectedValuePath="add"/>
+        <TextBox x:Name="WorkOrderNo" HorizontalAlignment="Left" Height="23" Margin="240,240,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="255"/>
+        <Button x:Name="MesOk" IsEnabled="True"   FontSize="15"  Content="确认" Style="{DynamicResource GlassButtonStyle}" Foreground="Black" Background="Red" HorizontalAlignment="Left" VerticalAlignment="Top" Height="31" Width="100" Margin="248,359,0,0" RenderTransformOrigin="2.56,-3.828" Click="MesOk_Click"/>
+
+    </Grid>
+</Window>

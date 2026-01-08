@@ -1,0 +1,144 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILI072
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+M88_Addr:com2;com1
+M88_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Pass Relay:0400
+Fail Relay:0000
+Relay Count:35
+Start Signal:0
+HP34401(1)_gAddr:7
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):2
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:9;8
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:30
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:20
+Red Bright Min:30
+Yellow Bright Min:80
+Green Bright Min:180
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	
+SetHead End
+Test Start
+1	开机	*	M88-4.2/20_4.2/20	PSM2-0/7_0/7	LD1_CC/0	*	0081H#0.01S	0.5	0.1	*	*	*	*	*	*	HP1(0.00001/0.00003)_0000_0000	*	*	*	*	*	*	*	*	*	*	M88 Input I(-1/100)	
+2	手电灯亮	*	*	*	*	*	0081H00E1H0081H#0.5S	0.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*		*	*	*	*	M88 Input I(0.1/4)	
+3	调节档位	*	*	*	*	*	*	0.3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I M88(2.95/3.75)_0081H00A1H0081H#1S _0081H00C1H0081H#1S	
+4	关机	*	M88-0/20_0/20	*	*	*	*	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	高档	*	M88-4.2/20_4.2/20	*	*	*	00E1H0081H#0.5S	0.3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OHP1(0.1/3000)_0000_0000	
+6	高档	*	*	*	*	*	0081H#0.1S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	M88 Input I(2.95/3.75)	
+7	中档	*	*	*	*	*	*	0	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I2 M88(1.25/1.65)_00A1H00A1H00A1H0081H#0.05S _00E1H00E1H00E1H0081H#0.05S	
+8	中档	*	*	*	*	*	*	0.3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OHP1(0.1/3000)_0000_0000	
+9	中档	*	*	*	*	*	0081H#0.1S	0	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	M88 Input I(1.25/1.65)	
+10	低档	*	*	*	*	*	*	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I2 M88(0.19/0.34)_00A1H00A1H00A1H0081H#0.05S _00E1H00E1H00E1H0081H#0.05S	
+11	低档	*	*	*	*	*	*	0.3	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OHP1(0.1/3000)_0000_0000	
+12	低档	*	*	*	*	*	0081H#0.1S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	M88 Input I(0.19/0.34)	
+13	关机	*	M88-0/20_0/20	*	*	*	*	0.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	3.6V黄色(COMM:ck color )A0	*	M88-3.6/20_3.6/20	*	*	*	00E1H0081H#0.5S	0.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+15	关机	*	M88-0/20_0/20	*	*	*	*	0.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+16	3.75V绿色(COMM:ck color )A0	*	M88-3.75/20_3.75/20	*	*	*	00E1H0081H#0.5S	0.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OHP1(0.1/3000)_0000_0000	
+17	关机	*	M88-0/20_0/20	*	*	*	*	0.5	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+18	3.19V关机(COMM:ck color )A0	*	M88-3.19/20_3.19/20	*	*	*	*	1	1-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+19	关机	*	M88-0/20_0/20	*	*	*	*	2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	3.13V红色(COMM:ck color )A0	*	M88-3.13/20_3.13/20	*	*	*	00E1H0081H#0.5S	0.3	1-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OHP1(0.1/3000)_0000_0000	
+21	3V红色(COMM:ck color )A0	*	M88-3/20_3/20	*	*	*	*	3.8	1-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OHP1(20000/100000)_0000_0000	
+22	关机	*	M88-0/20_0/20	*	*	*	*	0.5	1-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+23	5V充电	*	M88-3.6/20_3.6/20	PSM2-5.1/7_5.1/7	LD1_CV/3.6	*	0081H#0.5S	3	1-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+24	5V充电	*	*	*	*	*	008BH#0.5S	5	1-25	*	*	LD1-(1.89/2.32)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+25	4.4V不充电	*	*	PSM2-4.4/7_4.4/7	*	*	*	1.5	1-25	*	*	LD1-(-1/0.1)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+26	5.4V充电	*	*	PSM2-5.4/7_5.4/7	*	*	*	1.5	1-25	*	*	LD1-(1.89/2.32)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+27	NTC1.75K不充电	*	*	*	*	*	020BH#0.5S	2	1-25	*	*	LD1-(-1/0.15)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	NTC3K充电	*	*	*	*	*	010BH#0.5S	5	1-25	*	*	LD1-(1.89/2.32)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+29	1.5V不充电	*	M88-1.5/20_1.5/20	*	LD1_CV/1.5	*	*	3	1-25	*	*	LD1-(0.03/0.1)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+30	5V充电	*	M88-3.6/20_3.6/20	*	LD1_CV/3.6	*	*	1.5	1-25	*	*	LD1-(1.89/2.32)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+31	D+电流	*	*	*	*	*	0105H#0.5S	0.3	1-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+32	D+电流	*	*	*	*	*	010FH#0.5S	5.3	1-25	*	*	LD1-(0.8/1.2)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+33	关机	*	M88-0/20_0/20	*	LD1_CC/0	*	*	0	1-25	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*																																																																																																				
+LED SET End
+
+
+cLED Set
+02(F1-1/7000)	04(F1-1/7000)	00(F1-1/7000)	01(F1-1/7000)																																																																																																
+00(F1-1/7000)	01(F1-1/7000)	05(F1-1/7000)	01(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1	2																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

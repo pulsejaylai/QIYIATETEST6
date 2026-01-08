@@ -1,0 +1,190 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILC35AUF124E3002-03__3__B1
+LoaderA_gAddr:1
+LoaderB_gAddr:2
+LoaderC_gAddr:3
+LoaderD_gAddr:4
+AC Power_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+FanSpeed_Addr:com7;com10;com8;com11;com9;com12
+Fan_No:3
+FanSpeed_BaudRate:9600
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:7340
+Relay Count2:4000
+HP Relay:28
+POW Relay:38
+Pass Relay:01000000
+Fail Relay:01000000
+PassactionRelay1:1000;4000
+PassactionRelay1 Time:0
+FailactionRelay1:2000;8000
+FailactionRelay1 Time:0
+HP34401(1)_gAddr:22
+HP34401(2)_gAddr:22
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):6
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:2
+G2_DC1_gAddr:8;9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:1
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:25
+Green Hue Min:10
+Yellow Hue Max:5
+Yellow Hue Min:5
+Red Saturation Max:100
+Red Saturation Min:70
+Green Saturation Max:100
+Green Saturation Min:70
+Yellow Saturation Max:100
+Yellow Saturation Min:50
+Red Bright Min:5
+Yellow Bright Min:100
+Green Bright Min:0
+OSC USE:N
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	PF	I1(Load)	V1(Load)	I2(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	V9(Test)	V10(Test)	V11(Test)	V12(Test)	V13(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	Other Item7																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	PF	I1(Load)	V1(Load)	I2(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	V9(Test)	V10(Test)	V11(Test)	V12(Test)	V13(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	Other Item7																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	PFL/H	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Load(I)2_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(V)7_L/H	R-Other(V)8_L/H	R-Other(V)9_L/H	R-Other(V)10_L/H	R-Other(V)11_L/H	R-Other(V)12_L/H	R-Other(V)13_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	Other Item5 L/H	Other Item6 L/H	Other Item7 L/H
+SetHead End
+Test Start
+1	Standby Tests-1	*	M88-24/20_24/20	PT1-0/0_0/0	*	*	00000000H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	Standby Tests-1	*	*	PT2-0/0_0/0	LDIT88_CC/0	LDIT88_CC/0	*	0	0.06-0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(4.9/5.1)_00400000_00800000	Loop3 HP(16/18)_00040000_00200000	*	*	*	*	Loop3 HP(-0.01/0.1)_01000000_02000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	Standby Tests-1	*	*	*	*	*	*	0.2	0.08-0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	HP1(4.9/5.1)_00400000_00800000	HP1(16/18)_00040000_00200000	*	*	M88(23.9/24.1)	*	HP1(-0.01/0.1)_01000000_02000000	*	OFF	OFF	OFF	OFF	OFF	OFF	Loop Relay IX LDITXV(CH2/CH4~-0.1/0.1)	Loop Relay IX LDITXV(CH1/CH3~-0.1/0.1)	*	*	*	*	*	
+4	Standby Tests-2	*	*	*	*	*	*	0	0.06-0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(-0.01/0.1)_04000000_08000000	Loop3 HP(-0.01/0.1)_10000000_40000000	*	Loop3 HP(23.9/24.1)_20000000_80000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	Standby Tests-2	*	*	*	*	*	*	0	0-2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop FanSpeed(0/5)_1	Loop FanSpeed(0/5)_2	Loop FanSpeed(0/5)_3	*	*	*	*	
+6	Standby Tests-2	*	*	*	*	*	*	0.2	0-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	HP(-0.01/0.1)_04000000_08000000	HP(-0.01/0.1)_10000000_40000000	*	HP(23.9/24.1)_20000000_80000000	*	*	*	*	*	*	*	*	Loop FanSpeed(0/5)_1	Loop FanSpeed(0/5)_2	Loop FanSpeed(0/5)_3	*	*	*	*	
+7	Left Port Olip Bulk charge-1	*	*	PT1-0/0_0/0	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+8	Left Port Olip Bulk charge-1	*	*	PT2-19.51/0.2_19.51/0.2	LDIT88_CV/20.1	*	1310H#0S	2	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+9	Left Port Olip Bulk charge-2	*	M88-0/0_0/0	*	*	*	*	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	Left Port Olip Bulk charge-3	*	M88-24/20_24/20	*	*	*	*	0	0.5-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(20.1/20.8)_04000000_08000000	Loop3 HP(20.1/20.8)_10000000_40000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+11	Left Port Olip Bulk charge-3	*	*	*	*	*	*	0.2	10-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	HP(20.1/20.8)_04000000_08000000	HP(20.1/20.8)_10000000_40000000	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED2 OFF	Loop Relay XLED3 ON	Loop Relay XLED4 OFF	Loop Relay XLED5 OFF	Loop Relay XLED6 OFF	*	
+12	Left Port Olip Bulk charge-3	*	*	*	*	*	*	0	0.08	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	ON	OFF	OFF	OFF	*	*	*	*	*	*	*	
+13	Left Port Olip Bulk charge-4	*	*	*	*	*	*	0	0.1-0.02	*	*	*	*	*	*	*	*	Loop3 HP(10/17)_00020000_00100000	*	*	*	*	*	*	*	*	*	Loop3 HP(0/0.1)_20000000_80000000	Loop3 HP(3/3.3)_01000000_02000000	*	*	*	*	*	*	*	Loop Relay IX LDITXI(CH2/CH4~18.5/19)	Loop Relay IX LDITXI(CH1/CH3~-0.1/0.1)	Loop Relay IX LDITXV(CH2/CH4~19.9/20.3)	*	*	*	*	
+14	Left Port Olip Bulk charge-4	*	*	*	*	*	*	0.2	0.8-0.02	*	*	*	LDIT88-(18.5/19)	LDIT88-(19.9/20.3)	LDIT88-(-0.1/0.1)	*	*	HP(10/17)_00020000_00100000	*	*	*	*	*	*	*	*	M88(23.7/24.1)	HP(0/0.1)_20000000_80000000	HP(3/3.3)_01000000_02000000	*	*	*	*	*	*	*	M88 Input I(16/17.5)	*	*	*	*	*	*	
+15	Left Port NOlip top off charge-1/2	*	*	*	*	*	4710H#0S	0	0.5-0.02	*	*	*	*	*	*	*	*	Loop3 HP(14/17)_00020000_00100000	*	*	*	*	*	*	Loop3 HP(-0.001/0.1)_04000000_08000000	Loop3 HP(20/20.5)_10000000_40000000	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDITXI(CH2/CH4~0.5/0.88)	Loop Relay IX LDITXI(CH1/CH3~-0.1/0.1)	Loop Relay IX LDITXV(CH2/CH4~19.9/20.3)	*	*	*	*	
+16	Left Port NOlip top off charge-1/2	*	*	*	*	*	*	0	8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 FLASH	Loop Relay XLED3 OFF	Loop Relay XLED4 OFF	Loop Relay XLED5 OFF	Loop Relay XLED6 OFF	*	
+17	Left Port NOlip top off charge-1/2	*	*	*	*	*	*	0.2	0.06-0.02	*	*	*	LDIT88-(0.5/0.88)	LDIT88-(19.9/20.3)	LDIT88-(-0.1/0.1)	*	*	HP(14/17)_00020000_00100000	*	*	*	*	*	*	HP(-0.001/0.1)_04000000_08000000	HP(20/20.5)_10000000_40000000	*	*	*	*	OFF	*	OFF	OFF	OFF	OFF	M88 Input I(0.6/1.2)	*	*	*	*	*	*	
+18	Left port out of temp charge-1/2	*	*	*	*	*	8710H#0S	0	0.1-0.02	*	*	*	*	*	*	*	*	Loop3 HP(14/17)_00020000_00100000	*	*	*	*	*	*	Loop3 HP(-0.001/0.1)_04000000_08000000	Loop3 HP(-0.001/0.5)_10000000_40000000	*	Loop3 HP(0/0.1)_20000000_80000000	Loop3 HP(3/3.3)_01000000_02000000	*	*	*	*	*	*	*	Loop Relay IX LDITXI(CH2/CH4~-0.1/0.1)	Loop Relay IX LDITXI(CH1/CH3~-0.1/0.1)	Loop Relay IX LDITXV(CH2/CH4~17/19)	*	*	*	*	
+19	Left port out of temp charge-1/2	*	*	*	*	*	*	0	8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 FLASH	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	Loop Relay XLED4 OFF	Loop Relay XLED5 OFF	Loop Relay XLED6 OFF	*	
+20	Left port out of temp charge-1/2	*	*	*	*	*	*	0.2	0.06-0.02	*	*	*	LDIT88-(-0.1/0.1)	LDIT88-(17/19)	LDIT88-(-0.1/0.1)	*	*	HP(14/17)_00020000_00100000	*	*	*	*	*	*	HP(-0.001/0.1)_04000000_08000000	HP(-0.001/0.5)_10000000_40000000	*	HP(0/0.1)_20000000_80000000	HP(3/3.3)_01000000_02000000	*	*	OFF	OFF	OFF	OFF	OFF	M88 Input I(0.1/0.3)	*	*	*	*	*	*	
+21	Left port NOlip Full charge-1	*	*	*	*	*	0710H2710H#0.2S	0	0.1-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(23.9/24.1)_20000000_80000000	Loop3 HP(-0.001/0.1)_01000000_02000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+22	Left port NOlip Full charge-1	*	*	*	*	*	*	0	3-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 ON	Loop Relay XLED3 OFF	Loop Relay XLED4 OFF	Loop Relay XLED5 OFF	Loop Relay XLED6 OFF	*	
+23	Left port NOlip Full charge-1	*	*	*	*	*	*	0.5	0.06-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	HP(23.9/24.1)_20000000_80000000	HP(-0.1/0.1)_01000000_02000000	*	OFF	ONX	OFF	OFF	OFF	OFF	*	*	*	*	*	*	*	
+24	Left port NOlip Full charge-2	*	*	*	*	*	*	0	0.06-0.020	*	*	*	LDIT88-(-0.1/0.1)	LDIT88-(17/19)	LDIT88-(-0.1/0.1)	*	*	HP(14/17)_00020000_00100000	*	*	*	*	*	*	HP(-0.001/0.1)_04000000_08000000	HP(-0.001/0.5)_10000000_40000000	*	*	*	*	*	*	*	*	*	*	M88 Input I(0/0.02)	*	*	*	*	*	*	
+25	Right Port Olip Bulk charge-1	*	*	PT2-0/0_0/0	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+26	Right Port Olip Bulk charge-1	*	*	PT1-19.51/0.2_19.51/0.2	LDIT88_CC/0	LDIT88_CV/20.1	001BH#0S	1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+27	Right Port Olip Bulk charge-2	*	M88-0/0_0/0	*	*	*	*	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	Right Port Olip Bulk charge-3	*	M88-24/20_24/20	*	*	*	*	0	0.1-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(0/0.1)_20000000_80000000	Loop3 HP(3/3.3)_01000000_02000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+29	Right Port Olip Bulk charge-3	*	*	*	*	*	*	0.2	10-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	HP(0/0.1)_20000000_80000000	 HP(3/3.3)_01000000_02000000	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	Loop Relay XLED4 ON	Loop Relay XLED5 OFF	Loop Relay XLED6 ON	*	
+30	Right Port Olip Bulk charge-3	*	*	*	*	*	*	0.5	0.08	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	OFF	ONX	OFF	ON	*	*	*	*	*	*	*	
+31	Right Port Olip Bulk charge-4	*	*	*	*	*	*	0	0.9-0.02	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(10/17)_00010000_00080000	*	*	*	Loop3 HP(20.1/20.8)_04000000_08000000	Loop3 HP(20.1/20.8)_10000000_40000000	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDITXI(CH1/CH3~18.5/19)	Loop Relay IX LDITXI(CH2/CH4~-0.1/0.1)	Loop Relay IX LDITXV(CH1/CH3~19.9/20.3)	*	*	*	*	
+32	Right Port Olip Bulk charge-4	*	*	*	*	*	*	0.2	0.9-0.02	*	*	*	LDIT88-(-0.1/0.1)	*	LDIT88-(18.5/19)	LDIT88-(19.9/20.3)	*	*	*	*	HP(10/17)_00010000_00080000	*	*	*	HP(20.1/20.8)_04000000_08000000	HP(20.1/20.8)_10000000_40000000	M88(23.7/24.1)	*	*	*	*	*	*	*	*	*	M88 Input I(16/17.5)	*	*	*	*	*	*	
+33	Right Port NOlip top off charge-1/2	*	*	*	*	*	0057H#0S	0	0.9-0.02	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(14/17)_00010000_00080000	*	*	*	Loop3 HP(19.985/20.5)_04000000_08000000	Loop3 HP(-0.1/0.1)_10000000_40000000	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDITXI(CH1/CH3~0.5/0.88)	Loop Relay IX LDITXI(CH2/CH4~-0.1/0.1)	Loop Relay IX LDITXV(CH1/CH3~19.9/20.3)	*	*	*	*	
+34	Right Port NOlip top off charge-1/2	*	*	*	*	*	*	0	8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	Loop Relay XLED4 OFF	Loop Relay XLED5 FLASH	Loop Relay XLED6 OFF	*	
+35	Right Port NOlip top off charge-1/2	*	*	*	*	*	*	0.2	0.06-0.02	*	*	*	LDIT88-(-0.1/0.1)	*	LDIT88-(0.5/0.88)	LDIT88-(19.9/20.3)	*	*	*	*	HP(14/17)_00010000_00080000	*	*	*	HP(19.985/20.5)_04000000_08000000	HP(-0.001/0.1)_10000000_40000000	*	*	*	*	OFF	OFF	OFF	OFF	*	OFF	M88 Input I(0.6/1.2)	*	*	*	*	*	*	
+36	Right port out of temp charge-1/2	*	*	*	*	*	0097H#0S	0	0.1-0.02	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(14/17)_00010000_00080000	*	*	*	Loop3 HP(-0.001/0.5)_04000000_08000000	Loop3 HP(-0.001/0.1)_10000000_40000000	*	Loop3 HP(0/0.1)_20000000_80000000	Loop3 HP(3/3.3)_01000000_02000000	*	*	*	*	*	*	*	Loop Relay IX LDITXI(CH2/CH4~-0.1/0.1)	Loop Relay IX LDITXI(CH1/CH3~-0.1/0.1)	Loop Relay IX LDITXV(CH1/CH3~17/19)	*	*	*	*	
+37	Right port out of temp charge-1/2	*	*	*	*	*	*	0	8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	Loop Relay XLED4 FLASH	Loop Relay XLED5 OFF	Loop Relay XLED6 OFF	*	
+38	Right port out of temp charge-1/2	*	*	*	*	*	*	0.2	0.06-0.02	*	*	*	LDIT88-(-0.1/0.1)	*	LDIT88-(-0.1/0.1)	LDIT88-(17/19)	*	*	*	*	HP(14/17)_00010000_00080000	*	*	*	HP(-0.001/0.5)_04000000_08000000	HP(-0.001/0.1)_10000000_40000000	*	HP(0/0.1)_20000000_80000000	HP(3/3.3)_01000000_02000000	*	OFF	OFF	OFF	*	OFF	OFF	M88 Input I(0.1/0.3)	*	*	*	*	*	*	
+39	Right port NOlip Full charge-1	*	*	*	*	*	0017H0037H#0.2S	0	0.1-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(23.9/24.1)_20000000_80000000	Loop3 HP(-0.001/0.1)_01000000_02000000	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+40	Right port NOlip Full charge-1	*	*	*	*	*	*	0	3-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	Loop Relay XLED4 OFF	Loop Relay XLED5 ON	Loop Relay XLED6 OFF	*	
+41	Right port NOlip Full charge-1	*	*	*	*	*	*	0.5	0.06-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	HP(23.9/24.1)_20000000_80000000	HP(-0.1/0.1)_01000000_02000000	*	OFF	OFF	OFF	OFF	ONX	OFF	*	*	*	*	*	*	*	
+42	Right port NOlip Full charge-2	*	*	*	*	*	0017H0037H#0.2S	0	0.06-0.020	*	*	*	LDIT88-(-0.1/0.1)	*	LDIT88-(-0.1/0.1)	LDIT88-(17/19)	*	*	*	*	HP(14/17)_00010000_00080000	*	*	*	HP(-0.001/0.5)_04000000_08000000	HP(-0.001/0.1)_10000000_40000000	*	*	*	*	*	*	*	*	*	*	M88 Input I(0/0.02)	*	*	*	*	*	*	
+43	M18 Olip Simultaneous Bulk charge-1	*	M88-0/0_0/0	PT1-0/0_0/0	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+44	M18 Olip Simultaneous Bulk charge-1	*	*	PT2-19.5/0.2_19.5/0.2	LDIT88_CV/20.1	LDIT88_CC/0	1310H#0S	2	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+45	M18 Olip Simultaneous Bulk charge-2	*	M88-24/20_24/20	PT1-19.5/0.2_19.5/0.2	*	LDIT88_CV/20.1	131BH#0S	2	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+46	M18 Olip Simultaneous Bulk charge-3	*	M88-0/0_0/0	*	*	*	*	0.2	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+47	M18 Olip Simultaneous Bulk charge-4/5	*	M88-24/20_24/20	*	*	*	*	0	0.1-0.02	*	*	*	*	*	*	*	*	Loop3 HP(14/17)_00020000_00100000	*	*	*	*	*	*	Loop3 HP(20.1/20.5)_04000000_08000000	Loop3 HP(20.1/20.5)_10000000_40000000	*	Loop3 HP(0/0.1)_20000000_80000000	Loop3 HP(3/3.3)_01000000_02000000	*	*	*	*	*	*	*	Loop Relay IX LDITXI(CH2/CH4~11.75/12)	Loop Relay IX LDITXI(CH1/CH3~6.75/7)	Loop Relay IX LDITXV(CH2/CH4~19.9/20.3)	Loop Relay IX LDITXV(CH2/CH4~19.9/20.3)	*	*	*	
+48	M18 Olip Simultaneous Bulk charge-4/5	*	*	*	*	*	*	0	15-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 ON	Loop Relay XLED2 OFF	Loop Relay XLED3 ON	Loop Relay XLED4 ON	Loop Relay XLED5 OFF	Loop Relay XLED5 OFF	*	
+49	M18 Olip Simultaneous Bulk charge-4/5	*	*	*	*	*	*	0.5	0.06-0.02	*	*	*	LDIT88-(11.75/12)	LDIT88-(19.9/20.3)	LDIT88-(6.5/7)	LDIT88-(19.9/20.3)	*	HP(14/17)_00020000_00100000	*	*	*	*	*	*	HP(20.1/20.5)_04000000_08000000	HP(20.1/20.5)_10000000_40000000	M88(23.7/24.1)	HP(0/0.1)_20000000_80000000	HP(3/3.3)_01000000_02000000	*	ONX	OFF	ON	ONX	OFF	OFF	M88 Input I(16/17.5)	*	*	*	*	*	*	
+50	M18 Olip Simultaneous Bulk charge-4/5	*	*	*	*	*	*	0	0.06-6	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop FanSpeed(80/110)_1	Loop FanSpeed(30/80)_2	Loop FanSpeed(30/80)_3	*	*	*	*	
+51	AC brownout	*	*	*	*	*	130BH#0S	0	8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 FLASH	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	Loop Relay XLED4 FLASH	Loop Relay XLED5 OFF	Loop Relay XLED6 OFF	*	
+52	AC brownout	*	*	*	*	*	*	0	8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDITXI(CH2/CH4~-0.1/0.1)	Loop Relay IX LDITXI(CH1/CH3~-0.1/0.1)	*	*	*	*	*	
+53	AC brownout	*	*	*	*	*	*	0.2	0.06	*	*	*	LDIT88-(-0.1/0.1)	*	LDIT88-(-0.1/0.1)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	OFF	*	OFF	OFF	*	*	*	*	*	*	*	
+54	OverVoltage Left	*	*	PT1-19.5/0.2_19.5/0.2	*	*	*	0	0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+55	OverVoltage Left	*	*	PT2-25/0.2_25/0.2	LDIT88_CC/0	LDIT88_CC/0	1310H#0S	0	15-15	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 FLASH	Loop Relay XLED2 FLASH	Loop Relay XLED3 OFF	Loop Relay XLED4 FLASH	Loop Relay XLED5 FLASH	Loop Relay XLED6 OFF	*	
+56	OverVoltage Left	*	*	*	*	*	*	0.2	0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	OFF	*	*	*	*	*	*	*	
+57	Power off and discharge	*	M88-0/0_0/0	PPT1-0/0	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+58	Power off and discharge	*	*	PPT2-0/0	*	*	0000H0800H#0S	2	0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	Loop Relay XLED4 OFF	Loop Relay XLED5 OFF	Loop Relay XLED6 OFF	*	
+59	OverVoltage Rghht	*	M88-24/20_24/20	PT2-19.5/0.2_19.5/0.2	*	*	*	0	0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+60	OverVoltage Rghht	*	*	PT1-25/0.2_25/0.2	*	*	001BH#0S	0	15-15	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 FLASH	Loop Relay XLED2 FLASH	Loop Relay XLED3 OFF	Loop Relay XLED4 FLASH	Loop Relay XLED5 FLASH	Loop Relay XLED6 OFF	*	
+61	OverVoltage Rghht	*	*	*	*	*	*	0.2	0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	OFF	*	*	*	*	*	*	*	
+62	Power off and discharge	*	M88-0/0_0/0	PPT1-0/0	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+63	Power off and discharge	*	*	PPT2-0/0	*	*	0000H0800H#0S	2	0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	Loop Relay XLED4 OFF	Loop Relay XLED5 OFF	Loop Relay XLED6 OFF	*	
+64	Switch position	*	*	*	*	*	*	0.1	0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+05(0.1/3.5)	04(0.1/3.5)	01(0.1/3.5)	03(0.1/3.5)	02(0.1/3.5)	00(0.1/4)
+13(0.1/3.5)	12(0.1/3.5)	09(0.1/3.5)	11(0.1/3.5)	10(0.1/3.5)	08(0.1/4)
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)	10(F1-1/7000)	11(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+2	4
+1	3
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

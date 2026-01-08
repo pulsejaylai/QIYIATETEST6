@@ -1,0 +1,152 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILR8SUSF118J1604V-1_X4_PCB K143
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+Power Meter1_gAddr:0
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+ICATSCAN:N
+BarCode Length:15
+
+Pass Relay:0000
+PassactionRelay1:00080000;00040000;00020000;00010000
+PassactionRelay1 Time:0
+FailactionRelay1:0080000;00400000;00200000;00100000
+FailactionRelay1 Time:0
+Fail Relay:0000
+Relay Count:1500
+Relay Count2:4000
+HP Relay:28
+Start Signal:12
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+HP34401(3)_gAddr:5
+HP34401(4)_gAddr:5
+HP34970_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:4
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):8
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:0
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Lux Flash Min:500
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:30
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:20
+Red Bright Min:30
+Yellow Bright Min:80
+Green Bright Min:180
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	I1(Load)	V1(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	Other Item1	Other Item2	Other Item3	Other Item4																																																																																	
+DUT No.	Step	I1(Load)	V1(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	Other Item1	Other Item2	Other Item3	Other Item4																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Command String	Delay	TimeOut	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	LED5	LED6	LED7	LED8	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	
+SetHead End
+Test Start
+1	MES	*	*	*	*	Mes:Test	0	0.5-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	Fast Chargeing 0.5A	120/60	PT1-18/0.015_18/0.015	*	*	*	0	0-1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	Fast Chargeing 0.5A	*	PT2-18/0.015_18/0.015	*	LD1_CV/14.1	0006H#0S	0.1	0-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+4	Fast Chargeing 0.5A	*	*	*	*	0007H#0S	0	14-8	*	*	Loop AD(7/15/23/31~10/14)_x2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2/CH3/CH4~0.46/0.6)	Loop Relay XLED1 ON	*	*	
+5	Fast Chargeing 0.5A	*	*	*	*	*	0.2	0.05-8	LD1-(0.46/0.6)	*	AD(CH7/CH15/CH23/CH31-10/14)_x2	*	*	*	*	*	*	ON	*	*	*	*	*	*	*	*	*	*	*	
+6	Fast Chargeing 1.5A	*	*	*	*	*	0	12-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2/CH3/CH4~1.25/1.8)	Loop Relay XLED2 ON	*	*	
+7	Fast Chargeing 1.5A	*	*	*	*	*	0.2	0.05-8	LD1-(1.25/1.8)	*	AD(CH7/CH15/CH23/CH31-10/14)_x2	*	*	*	*	*	*	ON 	ON	*	*	*	*	*	*	*	*	*	*	
+8	Fast Chargeing 2.0A	*	*	*	LD1_CV/14	*	0	16-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2/CH3/CH4~1.8/2.2)	Loop Relay XLED3 ON	*	*	
+9	Fast Chargeing 2.0A	*	*	*	*	*	0.2	0.05-8	LD1-(1.8/2.2)	*	AD(CH7/CH15/CH23/CH31-10/14)_x2	*	*	*	*	*	*	ON	ON	ON	*	*	*	*	*	*	*	*	*	
+10	Fast Chargeing 0.3A	*	*	*	LD1_CV/14.23	*	0	16-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2/CH3/CH4~0.1/0.3)	Loop Relay XLED4 ON	*	*	
+11	Fast Chargeing 0.3A	*	*	*	*	*	0.1	0.05-8	LD1-(0.1/0.3)	*	AD(CH7/CH15/CH23/CH31-10/14)_x2	*	*	*	*	*	*	ON	ON	ON	ON	*	*	*	*	*	*	*	*	
+12	Chargeing Full 	*	*	*	LD1_CV/14.68	*	0	16-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2/CH3/CH4~-0.01/0.1)	Loop Relay XLED1 OFF	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	
+13	Chargeing Full 	*	*	*	*	*	0	0.05	*	*	*	*	*	*	*	*	*	OFF	OFF	OFF	ON	*	*	*	*	*	*	*	*	
+14	NTC open test	*	*	*	LD1_CV/12	0037H#0S	0	8-80	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay XLED7 FLASH3	Loop Relay XLED8 FLASH3	Loop Relay XLED4 OFF	Loop Relay XLED5 OFF	
+15	NTC open test	*	*	*	*	*	0	0.06	LD1-(-0.01/0.1)	*	*	*	*	*	*	*	*	OFF	OFF	OFF	OFF	OFF	*	*	*	*	*	*	*	
+16	Load open test	*	*	*	*	0007H#0.1S	0	0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	Load open test	*	*	*	*	0001H#0S	0	5-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2/CH3/CH4~-0.01/0.1)	Loop Relay XLED5 ON	*	*	
+18	Load open test	*	*	*	*	*	0.2	0.06	LD1-(-0.01/0.1)	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	*	
+19	LD-/+ test	*	*	*	*	000FH#0S	0	5-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2/CH3/CH4~-0.01/0.1)	Loop Relay XLED6 ON	*	*	
+20	LD-/+ test	*	*	*	*	*	0.2	0.06	LD1-(-0.01/0.1)	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	
+21	CV0.5V test	*	*	*	LD1_CV/0.5	0007H#0S	0	5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2/CH3/CH4~-0.01/0.1)	Loop Relay XLED5 ON	*	*	
+22	CV0.5V test	*	*	*	*	*	0.2	0.06	LD1-(-0.01/0.1)	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	*	
+23	CV16V test	*	*	*	LD1_CV/15.5	*	0	5-10	*	*	Loop AD(7/15/23/31~0/5)_x2	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2/CH3/CH4~-0.01/0.1)	Loop Relay XLED7 ON	*	*	
+24	CV16V test	*	*	*	*	*	0.2	0.05-10	LD1-(-0.01/0.1)	*	AD(CH7/CH15/CH23/CH31-0/5)_x2	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	
+25	AC OFF	*	*	*	LD1_CC/1	0006H#0S	1	0.5-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(5/15)	01(5/15)	02(5/15)	03(5/15)	04(4/15)	05(5.5/15)	06(4/15)	07(4/15)
+08(5/15)	09(5/15)	10(5/15)	11(5/15)	12(4/15)	13(5.5/15)	14(4/15)	15(4/15)
+16(5/15)	17(2.5/15)	18(5/15)	19(5/15)	20(4/15)	21(5.5/15)	22(4/15)	23(4/15)
+24(5/15)	25(5/15)	26(4/15)	27(5/15)	28(4/15)	29(5.5/15)	30(4/15)	31(4/15)																																																																																																			
+LED SET End
+
+
+cLED Set
+02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)
+02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)
+02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)
+02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)	
+cLED SET End
+
+
+Loader Set
+1	2	3	4
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

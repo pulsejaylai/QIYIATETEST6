@@ -1,0 +1,28 @@
+﻿<Window x:Class="ATETEST.Wave"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+          xmlns:wf="clr-namespace:System.Windows.Forms;assembly=System.Windows.Forms"
+       xmlns:wfi ="clr-namespace:System.Windows.Forms.Integration;assembly=WindowsFormsIntegration"
+        xmlns:Chr="clr-namespace:System.Windows.Forms.DataVisualization.Charting;assembly=System.Windows.Forms.DataVisualization"
+        xmlns:local="clr-namespace:ATETEST"
+        mc:Ignorable="d"
+        Title="Wave" Height="450" Width="800" Loaded="Window_Loaded">
+    <Window.Background>
+        <LinearGradientBrush EndPoint="0.497,1.167" StartPoint="0.503,-0.167">
+            <GradientStop Color="WhiteSmoke" Offset="0"/>
+            <GradientStop Color="#561199" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+
+
+    <Grid>
+        <WindowsFormsHost x:Name="WFHost_HistoryFlow" Margin="38,10,29.6,29">
+            <Chr:Chart x:Name="Chart_HistoryFlow" />
+        </WindowsFormsHost>
+
+
+
+    </Grid>
+</Window>

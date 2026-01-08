@@ -1,0 +1,209 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA124A221__PCB
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:100
+Relay Count2:100
+HP Relay:45
+Pass Relay:0000
+Fail Relay:0000
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):4
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:3
+G2_DC1_gAddr:10
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:13
+Yellow Hue Max:20
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:58
+Green Saturation Max:100
+Green Saturation Min:88
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Red Bright Min:50
+Yellow Bright Min:50
+Green Bright Min:50
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6																																																																											
+DUT No.	Step	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6																																																																										
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Set Load(G3)_Mode/Value	Command String	Delay	TimeOut	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(V)7_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	Other Item5 L/H	Other Item6 L/H
+SetHead End
+Test Start
+1	开始测试	*	*	*	*	*	*	Mes:准备测试	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	BATT Charge Control Test	*	PT1-3.6/0.05_3.6/0.05	PT1-3.6/0.05	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	BATT Charge Control Test	*	PT2-3.6/0.08_3.6/0.08	PT2-3.6/0.05	LD1_CV/10.8	LD1_CC/0	LD1_CC/0	0010H#0S	0	5-0.030	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+4	Adjust PSU1 to 4.2V	*	PT1-4.2/0.08_4.2/0.08	*	*	*	*	*	0	0.025-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	Adjust PSU1 to 4.2V	*	*	*	LD1_CV/11.44	*	*	*	0	0.115-0.020	*	*	*	*	Loop3 HP(13.5/16.5)_0040_0800	Loop3 HP(13.5/16.5)_0080_1000	Loop3 HP(6.0/8.4)_0100_2000	*	*	*	*	*	OFF*	*	*	*	*	*	*	*	*	*	
+6	Adjust PSU1 to 4.2V	*	*	*	*	*	*	*	0	5-0.030	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~-0.1/0.05)	*	*	Loop Relay XLED1 OFF	*	*	
+7	Reduce PSU1 to 3.9V	*	PT1-3.9/0.05_3.9/0.05	*	*	*	*	*	0	0.025-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+8	Reduce PSU1 to 3.9V	*	*	*	LD1_CV/11.1	*	*	*	1	0.025-0.020	*	*	*	*	*	Loop3 HP(0.3/1.1)_0080_1000	Loop3 HP(6.0/8.4)_0100_2000	*	*	*	*	*	On*	*	*	*	*	*	*	*	*	*	
+9	Reduce PSU1 to 3.9V	*	*	*	*	*	*	*	0	5-0.030	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+10	Adjust PSU1 to 3.6V	*	PT1-3.6/0.05_3.6/0.05	*	*	*	*	*	0	0.025-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+11	Adjust PSU1 to 3.6V	*	*	*	LD1_CV/10.8	*	*	*	0	5-0.030	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+12	Adjust PSU2 to 4.2V	*	*	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+13	Adjust PSU2 to 4.2V	*	PT2-4.2/0.08_4.2/0.08	*	LD1_CV/11.44	*	*	*	0	0.115-0.020	*	*	*	*	Loop3 HP(13.5/16.5)_0040_0800	Loop3 HP(13.5/16.5)_0080_1000	Loop3 HP(6.0/8.4)_0100_2000	*	*	*	*	*	OFF*	*	*	*	*	*	*	*	*	*	
+14	Adjust PSU2 to 4.2V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~-0.1/0.05)	*	*	Loop Relay XLED1 OFF	*	*	
+15	Reduce PSU2 to 3.9V	*	*	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+16	Reduce PSU2 to 3.9V	*	PT2-3.9/0.05_3.9/0.05	*	LD1_CV/11.1	*	*	*	0	0.025-0.020	*	*	*	*	*	Loop3 HP(0.3/1.1)_0080_1000	Loop3 HP(6.0/8.4)_0100_2000	*	*	*	*	*	On*	*	*	*	*	*	*	*	*	*	
+17	Reduce PSU2 to 3.9V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+18	Adjust PSU2 to 3.6V	*	*	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+19	Adjust PSU2 to 3.6V	*	PT2-3.6/0.09_3.6/0.09	*	LD1_CV/10.8	*	*	*	0	5-0.030	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+20	Adjust PSU3 to 4.2V	*	*	PT1-4.2/0.08	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+21	Adjust PSU3 to 4.2V	*	*	PT2-4.2/0.08	LD1_CV/11.55	*	*	*	0	0.125-0.020	*	*	*	*	Loop3 HP(13.5/16.5)_0040_0800	Loop3 HP(13.5/16.5)_0080_1000	Loop3 HP(6.0/8.4)_0100_2000	*	*	*	*	*	OFF*	*	*	*	*	*	*	*	*	*	
+22	Adjust PSU3 to 4.2V	*	*	*	*	*	*	*	0	8-0.020	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~-0.1/0.05)	*	*	Loop Relay XLED1 OFF	*	*	
+23	Reduce PSU3 to 3.9V	*	*	PT1-3.9/0.05	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+24	Reduce PSU3 to 3.9V	*	*	PT2-3.9/0.05	LD1_CV/11.1	*	*	*	0	0.115-0.020	*	*	*	*	*	Loop3 HP(0.3/1.1)_0080_1000	Loop3 HP(6.0/8.4)_0100_2000	*	*	*	*	*	On*	*	*	*	*	*	*	*	*	*	
+25	Reduce PSU3 to 3.9V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+26	Adjust PSU3 to 3.6V	*	*	PT1-3.6/0.05	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+27	Adjust PSU3 to 3.6V	*	*	PT2-3.6/0.05	LD1_CV/10.8	*	*	*	0	8-0.030	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+28	Apply short betwen I17 and I11	*	*	*	*	*	*	0030H#0S	0.3	8-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	*	*	*	
+29	Adjust PSU1 to 4.3V	*	PT1-4.3/0.05_4.3/0.05	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+30	Adjust PSU1 to 4.3V	*	*	*	LD1_CV/11.5	*	*	*	0	0.85-0.020	*	*	*	*	Loop3 HP(13.5/16.5)_0040_0800	Loop3 HP(13.5/16.5)_0080_1000	Loop3 HP(-0.01/1.1)_0100_2000	*	*	*	*	*	OFF*	*	*	*	*	*	*	*	*	*	
+31	Adjust PSU1 to 4.3V	*	*	*	*	*	*	*	0	8-0.020	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~-0.1/0.05)	*	*	Loop Relay XLED1 OFF	*	*	
+32	Reduce PSU1 to 3.9V	*	PT1-3.9/0.05_3.9/0.05	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+33	Reduce PSU1 to 3.9V	*	*	*	LD1_CV/11.1	*	*	*	0	0.115-0.020	*	*	*	*	*	Loop3 HP(0.3/1.1)_0080_1000	Loop3 HP(6.0/8.4)_0100_2000	*	*	*	*	*	On*	*	*	*	*	*	*	*	*	*	
+34	Reduce PSU1 to 3.9V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+35	Adjust PSU1 to 3.6V	*	PT1-3.6/0.05_3.6/0.05	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+36	Adjust PSU1 to 3.6V	*	*	*	LD1_CV/10.8	*	*	*	0	5-0.030	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+37	Adjust PSU2 to 4.3V	*	*	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+38	Adjust PSU2 to 4.3V	*	PT2-4.3/0.05_4.3/0.05	*	LD1_CV/11.55	*	*	*	0	0.115-0.020	*	*	*	*	Loop3 HP(13.5/16.5)_0040_0800	Loop3 HP(13.5/16.5)_0080_1000	Loop3 HP(-0.01/1.1)_0100_2000	*	*	*	*	*	OFF*	*	*	*	*	*	*	*	*	*	
+39	Adjust PSU2 to 4.3V	*	*	*	*	*	*	*	0	5-0.030	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~-0.1/0.05)	*	*	Loop Relay XLED1 OFF	*	*	
+40	Reduce PSU2 to 3.9V	*	*	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+41	Reduce PSU2 to 3.9V	*	PT2-3.9/0.05_3.9/0.05	*	LD1_CV/11.1	*	*	*	0	0.115-0.020	*	*	*	*	*	Loop3 HP(0.3/1.1)_0080_1000	Loop3 HP(6.0/8.4)_0100_2000	*	*	*	*	*	On*	*	*	*	*	*	*	*	*	*	
+42	Reduce PSU2 to 3.9V	*	*	*	*	*	*	*	0	5-0.030	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+43	Adjust PSU2 to 3.6V	*	*	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+44	Adjust PSU2 to 3.6V	*	PT2-3.6/0.05_3.6/0.05	*	LD1_CV/10.8	*	*	*	0	5-0.030	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+45	Adjust PSU3 to 4.3V	*	*	PT1-4.3/0.05	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+46	Adjust PSU3 to 4.3V	*	*	PT2-4.3/0.05	LD1_CV/11.55	*	*	*	0	0.095-0.020	*	*	*	*	Loop3 HP(13.5/16.5)_0040_0800	Loop3 HP(13.5/16.5)_0080_1000	Loop3 HP(-0.01/1.1)_0100_2000	*	*	*	*	*	OFF*	*	*	*	*	*	*	*	*	*	
+47	Adjust PSU3 to 4.3V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~-0.1/0.05)	*	*	Loop Relay XLED1 OFF	*	*	
+48	Reduce PSU3 to 3.9V	*	*	PT1-3.9/0.05	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+49	Reduce PSU3 to 3.9V	*	*	PT2-3.9/0.05	LD1_CV/11.1	*	*	*	0	0.115-0.020	*	*	*	*	*	Loop3 HP(0.3/1.1)_0080_1000	Loop3 HP(6.0/8.4)_0100_2000	*	*	*	*	*	On*	*	*	*	*	*	*	*	*	*	
+50	Reduce PSU3 to 3.9V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	On*	*	*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	*	*	Loop Relay XLED1 ON	*	*	
+51	Adjust PSU3 to 3.6V	*	PT1-3.6/1.5_3.6/1.5	PT1-3.6/1.5	*	*	*	0000H#0S	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+52	Adjust PSU3 to 3.6V	*	PT2-3.6/1.5_3.6/1.5	PT2-3.6/1.5	LD1_CC/0	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+53	Close swItch	*	*	*	*	LD1_CC/1	LD1_CC/0.2	0008H#0S	0	0.255-0.020	*	*	*	*	*	*	*	Loop3 HP(6.0/8.4)_0200_4000	*	*	*	*	*	On*	On*	*	*	*	*	*	*	*	
+54	Close swItch	*	*	*	*	*	*	*	0	0.255-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	On*	On*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.9/1.1)	Loop Relay IX2 LDXI(CH3/CH6~0.15/0.25)	*	Loop Relay XLED2 ON	Loop Relay XLED3 ON	
+55	Adjust PSU1 to 2.4V	*	PT1-2.4/1.5_2.4/1.5	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+56	Adjust PSU1 to 2.4V	*	*	*	*	*	*	*	0	0.115-0.020	*	*	*	*	*	*	*	Loop3 HP(-0.01/1.1)_0200_4000	*	*	*	*	*	OFF*	OFF*	*	*	*	*	*	*	*	
+57	Adjust PSU1 to 2.4V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	OFF*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.0/0.1)	Loop Relay IX2 LDXI(CH3/CH6~-0.1/0.2)	*	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	
+58	Adjust PSU1 to 3.6V	*	PT1-3.6/1.5_3.6/1.5	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+59	Adjust PSU1 to 3.6V	*	*	*	*	*	*	*	0	0.115-0.020	*	*	*	*	*	*	*	Loop3 HP(6.0/8.4)_0200_4000	*	*	*	*	*	OFF*	OFF*	*	*	*	*	*	*	*	
+60	Adjust PSU1 to 3.6V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	OFF*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.0/0.1)	Loop Relay IX2 LDXI(CH3/CH6~-0.1/0.2)	*	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	
+61	Cycle swItch	*	*	*	*	*	*	0000H#1S	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	On*	On*	*	*	*	*	*	*	*	
+62	Cycle swItch	*	*	*	*	*	*	0008H#0S	0	0.115-0.020	*	*	*	*	*	*	*	Loop3 HP(6.0/8.4)_0200_4000	*	*	*	*	*	On*	On*	*	*	*	*	*	*	*	
+63	Cycle swItch	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	On*	On*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.9/1.1)	Loop Relay IX2 LDXI(CH3/CH6~0.15/0.25)	*	Loop Relay XLED2 ON	Loop Relay XLED3 ON	
+64	Adjust PSU2 to 2.4V	*	*	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+65	Adjust PSU2 to 2.4V	*	PT2-2.4/1.5_2.4/1.5	*	*	*	*	*	0	0.095-0.020	*	*	*	*	*	*	*	Loop3 HP(-0.01/1.1)_0200_4000	*	*	*	*	*	OFF*	OFF*	*	*	*	*	*	*	*	
+66	Adjust PSU2 to 2.4V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	OFF*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.0/0.1)	Loop Relay IX2 LDXI(CH3/CH6~-0.1/0.2)	*	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	
+67	Adjust PSU2 to 3.6V	*	*	*	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+68	Adjust PSU2 to 3.6V	*	PT2-3.6/1.5_3.6/1.5	*	*	*	*	*	0	0.115-0.020	*	*	*	*	*	*	*	Loop3 HP(6.0/8.4)_0200_4000	*	*	*	*	*	OFF*	OFF*	*	*	*	*	*	*	*	
+69	Adjust PSU2 to 3.6V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	OFF*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.0/0.1)	Loop Relay IX2 LDXI(CH3/CH6~-0.1/0.2)	*	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	
+70	Cycle swutch	*	*	*	*	*	*	0000H#1S	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	On*	On*	*	*	*	*	*	*	*	
+71	Cycle swutch	*	*	*	*	*	*	0008H#0S	0	0.115-0.020	*	*	*	*	*	*	*	Loop3 HP(6.0/8.4)_0200_4000	*	*	*	*	*	On*	On*	*	*	*	*	*	*	*	
+72	Cycle swutch	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	On*	On*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.9/1.1)	Loop Relay IX2 LDXI(CH3/CH6~0.15/0.25)	*	Loop Relay XLED2 ON	Loop Relay XLED3 ON	
+73	Adjust PSU3 to 2.4V	*	*	PT1-2.4/1.5	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+74	Adjust PSU3 to 2.4V	*	*	PT2-2.4/1.5	*	*	*	*	0	0.115-0.020	*	*	*	*	*	*	*	Loop3 HP(-0.01/1.1)_0200_4000	*	*	*	*	*	OFF*	OFF*	*	*	*	*	*	*	*	
+75	Adjust PSU3 to 2.4V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	OFF*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.0/0.1)	Loop Relay IX2 LDXI(CH3/CH6~-0.1/0.2)	*	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	
+76	Adjust PSU3 to 3.6V	*	*	PT1-3.6/1.5	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+77	Adjust PSU3 to 3.6V	*	*	PT2-3.6/1.5	*	*	*	*	0	0.115-0.020	*	*	*	*	*	*	*	Loop3 HP(6.0/8.4)_0200_4000	*	*	*	*	*	OFF*	OFF*	*	*	*	*	*	*	*	
+78	Adjust PSU3 to 3.6V	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	OFF*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.0/0.1)	Loop Relay IX2 LDXI(CH3/CH6~-0.1/0.2)	*	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	
+79	Cycle swutch	*	*	*	*	*	*	0000H#1S	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	On*	On*	*	*	*	*	*	*	*	
+80	Cycle swutch	*	*	*	*	*	*	0008H#0S	0	0.115-0.020	*	*	*	*	*	*	*	Loop3 HP(6.0/8.4)_0200_4000	*	*	*	*	*	On*	On*	*	*	*	*	*	*	*	
+81	Cycle swutch	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	On*	On*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.9/1.1)	Loop Relay IX2 LDXI(CH3/CH6~0.15/0.25)	*	Loop Relay XLED2 ON	Loop Relay XLED3 ON	
+82	Insert DC chargr plug	*	*	*	LD1_CV/10.8	*	*	0018H#0S	0	8-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	OFF*	*	Loop Relay IX2 LDXI(CH1/CH4~0.36/0.44)	Loop Relay IX2 LDXI(CH2/CH5~0.0/0.1)	Loop Relay IX2 LDXI(CH3/CH6~-0.1/0.2)	*	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	
+83	Cycle swutch	*	*	*	*	*	*	0010H#0.2S	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	OFF*	*	*	*	*	*	*	*	
+84	Cycle swutch	*	*	*	*	*	*	0018H#0S	0	0.025-0.020	*	*	*	*	*	*	*	Loop3 HP(6.0/8.4)_0200_4000	Loop3 HP(-0.1/0.1)_0400_8000	*	*	*	*	OFF*	OFF*	*	*	*	*	*	*	*	
+85	Cycle swutch	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	OFF*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.0/0.1)	Loop Relay IX2 LDXI(CH3/CH6~-0.1/0.2)	*	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	
+86	Remove DC chargr plug	*	*	*	LD1_CC/0	*	*	0008H#0S	0	0.115-0.020	*	*	*	*	*	*	*	Loop3 HP(6.0/8.4)_0200_4000	Loop3 HP(-0.1/0.1)_0400_8000	*	*	*	*	OFF*	OFF*	*	*	*	*	*	*	*	
+87	Remove DC chargr plug	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF*	OFF*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.0/0.1)	Loop Relay IX2 LDXI(CH3/CH6~-0.1/0.2)	*	Loop Relay XLED2 OFF	Loop Relay XLED3 OFF	
+88	Cycle swutch	*	PT1-3.8/1.5_3.8/1.5	PT1-3.8/1.5	*	*	*	0000H#0S	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+89	Cycle swutch	*	PT2-3.8/1.5_3.8/1.5	PT2-3.8/1.5	*	*	*	0000H#1S	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	On*	On*	*	*	*	*	*	*	*	
+90	Cycle swutch	*	*	*	*	*	*	0008H#0S	0	0.115-0.020	*	*	*	*	*	*	*	Loop3 HP(6.0/8.4)_0200_4000	Loop3 HP(5.5/8.4)_0400_8000	*	*	*	*	On*	On*	*	*	*	*	*	*	*	
+91	Cycle swutch	*	*	*	*	*	*	*	0	5-0.020	*	*	*	*	*	*	*	*	*	*	*	*	*	On*	On*	*	*	Loop Relay IX2 LDXI(CH2/CH5~0.9/1.1)	Loop Relay IX2 LDXI(CH3/CH6~0.15/0.25)	*	Loop Relay XLED2 ON	Loop Relay XLED3 ON	
+92	Test END	*	PT1-0/0_0/0	PT1-0/0	*	LD1_CC/0	LD1_CC/0	0000H#0S	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+93	Test END	*	PT2-0/0_0/0	PT2-0/0	*	*	*	*	0	0.025-0.030	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+12(6/8)	11(6/8)	10(6/8)	03(5.2/8)	
+15(6/8)	14(6/8)	13(6/8)	19(5.2/8)																																																																																																					
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)																																																																																																
+07(F1-1/7000)	04(F1-1/7000)	05(F1-1/7000)	01(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1	4
+2	5
+3	6																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

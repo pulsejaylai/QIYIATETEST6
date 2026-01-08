@@ -1,0 +1,59 @@
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1	Other Item2	Other Item3	Other Item4	Other Item5	Other Item6	
+1	1	Initiation Spec Test，Switch position Delay 1 second	FAIL																			0	0	0	0	0	0	
+2	1	Initiation Spec Test，Switch position Delay 1 second	FAIL																			0	0	0	0	0	0	
+1	2	Initiation Spec Test，Switch position Delay 1 second																										
+2	2	Initiation Spec Test，Switch position Delay 1 second																										
+1	3	Test output voltage 																										
+2	3	Test output voltage 																										
+1	4	Initiation Spec Test output voltage Delay 2 seconds																										
+2	4	Initiation Spec Test output voltage Delay 2 seconds																										
+1	5	M18 Current Calibration CC5.98A Delay 0.5 second																										
+2	5	M18 Current Calibration CC5.98A Delay 0.5 second																										
+1	6	M18 Current Calibration Delay 1 second																										
+2	6	M18 Current Calibration Delay 1 second																										
+1	7	M18 Current Calibration Delay 1 second																										
+2	7	M18 Current Calibration Delay 1 second																										
+1	8	M18 Current calibration Switch position  CC1A Delay 0.5 second																										
+2	8	M18 Current calibration Switch position  CC1A Delay 0.5 second																										
+1	9	M18 Current calibration   Delay 1 second																										
+2	9	M18 Current calibration   Delay 1 second																										
+1	10	M18 Current calibration   Delay 1 second																										
+2	10	M18 Current calibration   Delay 1 second																										
+1	11	V4(M18+)/M18 Current calibration V4(M18+) Delay 3.75 Sec  A1(charge current 6A) A-D 																										
+2	11	V4(M18+)/M18 Current calibration V4(M18+) Delay 3.75 Sec  A1(charge current 6A) A-D 																										
+1	12	M18 Self Test A1(charge current 0.5A) A-D Delay 3 Sec																										
+2	12	M18 Self Test A1(charge current 0.5A) A-D Delay 3 Sec																										
+1	13	M18 Self test Switch position  Delay 2 Sec																										
+2	13	M18 Self test Switch position  Delay 2 Sec																										
+1	14	M18 Self test A1(charge current 6A) B-E Delay 3 Sec																										
+2	14	M18 Self test A1(charge current 6A) B-E Delay 3 Sec																										
+1	15	M18 Self Test A1(charge current 0.5A)B-E Delay 3Sec																										
+2	15	M18 Self Test A1(charge current 0.5A)B-E Delay 3Sec																										
+1	16	M18 Self test Switch position  Delay 2Sec																										
+2	16	M18 Self test Switch position  Delay 2Sec																										
+1	17	M18 Self test A1(charge current 6A) C-F Delay 3Sec																										
+2	17	M18 Self test A1(charge current 6A) C-F Delay 3Sec																										
+1	18	M18 Self Test A1(charge current 0.5A)C-F Delay 3 Sec																										
+2	18	M18 Self Test A1(charge current 0.5A)C-F Delay 3 Sec																										
+1	19	M18 Self test Switch position  Delay 2 Sec																										
+2	19	M18 Self test Switch position  Delay 2 Sec																										
+1	20	CP/CC chck																										
+2	20	CP/CC chck																										
+1	21	M18 voltage Calibration Test A-D																										
+2	21	M18 voltage Calibration Test A-D																										
+1	22	M18 voltage Calibration Test A-D																										
+2	22	M18 voltage Calibration Test A-D																										
+1	23	M18 voltage Calibration Test B-E																										
+2	23	M18 voltage Calibration Test B-E																										
+1	24	M18 voltage Calibration Test B-E																										
+2	24	M18 voltage Calibration Test B-E																										
+1	25	M18 voltage Calibration Test C-F																										
+2	25	M18 voltage Calibration Test C-F																										
+1	26	M18 voltage Calibration Test C-F																										
+2	26	M18 voltage Calibration Test C-F																										
+1	27	Vcc voltage Calibration(校准)test																										
+2	27	Vcc voltage Calibration(校准)test																										
+1	28	Vcc voltage Calibration(校准)test																										
+2	28	Vcc voltage Calibration(校准)test																										
+1	29	Reset switch(AC OFF)																										
+2	29	Reset switch(AC OFF)																										

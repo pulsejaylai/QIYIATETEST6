@@ -1,0 +1,35 @@
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+SN001	1	TEST	FAIL																	0		
+SN002	1	TEST	FAIL																	0		
+SN001	2	TEST(34970A )																				
+SN002	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+SN002	1	TEST	FAIL																	0		
+SN003	1	TEST	FAIL																	0		
+SN002	2	TEST(34970A )																				
+SN003	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+SN005	1	TEST	FAIL																	0		
+SN006	1	TEST	FAIL																	0		
+SN005	2	TEST(34970A )																				
+SN006	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+SN008	1	TEST	FAIL																	0		
+SN009	1	TEST	FAIL																	0		
+SN008	2	TEST(34970A )																				
+SN009	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+SN001	1	TEST	FAIL																	0		
+SN002	1	TEST	FAIL																	0		
+SN001	2	TEST(34970A )																				
+SN002	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+SN003	1	TEST	FAIL																	0		
+SN004	1	TEST	FAIL																	0		
+SN003	2	TEST(34970A )																				
+SN004	2	TEST(34970A )																				
+DUT	Step	Test Item	Result	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	Other Item1	Other Item2	
+SN221	1	TEST	FAIL																	0		
+SN222	1	TEST	FAIL																	0		
+SN221	2	TEST(34970A )																				
+SN222	2	TEST(34970A )																				

@@ -1,0 +1,193 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILLED1124I242__3__B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+Uart_Addr:com6;com7
+Uart_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Pass Relay:8000
+Fail Relay:0000
+Relay Count:29
+Relay Count2:265
+HP Relay:220
+Start Signal:12
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):4
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:2
+G2_DC1_gAddr:8;9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:10
+Red Hue Min:30
+Green Hue Max:35
+Green Hue Min:10
+Yellow Hue Max:1
+Yellow Hue Min:1
+Blue Hue Max:58
+Blue Hue Min:5
+Red Saturation Max:100
+Red Saturation Min:20
+Green Saturation Max:100
+Green Saturation Min:20
+Yellow Saturation Max:100
+Yellow Saturation Min:20
+Blue Saturation Max:100
+Blue Saturation Min:20
+Red Bright Min:5
+Yellow Bright Min:5
+Green Bright Min:5
+Blue Bright Min:5
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	I1(Load)	V1(Load)	V1(Test)	V2(Test)	V3(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3																																																																																	
+DUT No.	Step	I1(Load)	V1(Load)	V1(Test)	V2(Test)	V3(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H
+SetHead End
+Test Start
+1	3.待机电流	*	M88-4.2/20_4.2/20	*	LD1_CC/0	LD1_CC/0	0820H#0.2S	0	0.03-0.06	*	*	*	*	*	Loop3 34465(0.000005/0.000030)_1001_4002	*	*	*	*	*	*	*	
+2	3.待机电流	*	*	*	*	*	*	0.1	0	*	*	*	*	*	34465(0.000005/0.000030)_1001_4002	*	*	*	*	*	*	*	
+3	3.1V电压供电5.LDO电压测试	*	M88-3.15/20_3.15/20	*	*	*	*	0	0.03-0.06	*	*	*	Loop3 34465(3.168/3.432)_00040000_00100000	*	*	*	*	*	*	*	*	*	
+4	3.1V电压供电5.LDO电压测试	*	*	*	*	*	*	0.1	0.08-0.06	*	*	*	34465(3.168/3.432)_00040000_00100000	*	*	*	*	*	*	*	*	*	
+5	4.启动电压测试	*	*	*	*	*	0830H#0.13S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+6	4.启动电压测试	*	*	*	*	*	0820H#0S	0	0.08-0.06	*	*	Loop3 34465(0.065/0.095)_0004_0008	*	*	*	*	*	*	*	*	*	*	
+7	4.启动电压测试	*	*	*	*	*	*	0.2	0.08-0.06	*	*	34465(0.065/0.095)_0004_0008	*	*	*	*	*	*	*	*	*	*	
+8	11.LVP保护	*	M88-2.94/20_2.94/20	*	*	*	*	0	0.08-0.06	*	*	Loop3 34465(-0.010/0.010)_0004_0008	*	*	Loop3 34465(0.000005/0.000030)_1001_4002	*	*	*	*	*	*	*	
+9	电池断电	*	*	*	*	*	0800H#0.1S	3.6	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	6.LED电流、输入电流和电源按钮功能	*	M88-4.2/20_4.2/20	*	*	*	0820H#0.2S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+11	BOOST	*	*	*	*	*	0830H#0.12S	0	0-20	*	*	*	*	*	*	*	*	*	*	*	*	*	
+12	BOOST	*	*	*	*	*	0820H#0.1S	0	0-20	*	*	*	*	*	*	*	*	*	*	*	*	*	
+13	BOOST	*	*	*	*	*	0830H#0.12S	0	0-20	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	BOOST	*	*	*	*	*	0820H#0S	0	0.06-0.06	*	*	Loop3 34465(0.428/0.438)_0004_0008	*	*	*	*	*	*	*	M88 Input I(8/10.3)	*	*	
+15	BOOST	*	*	*	*	*	*	0.3	0.06-0.06	*	*	34465(0.428/0.438)_0004_0008	*	*	*	*	*	*	*	M88 Input I(8/10.3)	*	*	
+16	按按键	*	*	*	*	*	0830H#0.5S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	High	*	*	*	*	*	0820H#0S	0	0.03-0.06	*	*	Loop3 34465(0.18/0.19)_0004_0008	*	*	*	*	*	*	*	M88 Input I(2.6/3.2)	*	*	
+18	High	*	*	*	*	*	*	0.3	0.03-0.06	*	*	34465(0.18/0.19)_0004_0008	*	*	*	*	*	*	*	M88 Input I(2.6/3.2)	*	*	
+19	按按键	*	*	*	*	*	0830H#0.5S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	Mid	*	*	*	*	*	0820H#0S	0	0.03-0.06	*	*	Loop3 34465(0.11/0.12)_0004_0008	*	*	*	*	*	*	*	M88 Input I(1.5/1.85)	*	*	
+21	Mid	*	*	*	*	*	*	0.3	0.03-0.06	*	*	34465(0.11/0.12)_0004_0008	*	*	*	*	*	*	*	M88 Input I(1.5/1.85)	*	*	
+22	按按键	*	*	*	*	*	0830H#0.5S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+23	Low	*	*	*	*	*	0820H#0S	0	0.03-0.06	*	*	Loop3 34465(0.041/0.047)_0004_0008	*	*	*	*	*	*	*	M88 Input I(0.58/0.8)	*	*	
+24	Low	*	*	*	*	*	*	0.3	0.03-0.06	*	*	34465(0.041/0.047)_0004_0008	*	*	*	*	*	*	*	M88 Input I(0.58/0.8)	*	*	
+25	按按键关机	*	*	*	*	*	0830H0820H#0.1S	0	0.03-0.06	*	*	Loop3 34465(-0.01/0.01)_0004_0008	*	*	*	*	*	*	*	M88 Input I(0.01/0.1)	*	*	
+26	7.电池PACK ID 识别温度范围与烧录软件版本检点	*	M88-0/20_0/20	*	*	*	*	0.1	0	*	*	*	*	*	*	*	*	*	*	*			
+27	确认插上USBC通讯线	*	*	*	*	*	Mes:cắm vào Common	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	Power On	*	M88-3.6/20_3.6/20	*	*	*	00400820H#0S	0.1	0	*	*	*	*	*	*	*	*	*	*	UartOpen	*	*	
+29	Check 21700_PackID(21700)	*	*	*	*	*	*	0	3-3	*	*	*	*	*	*	*	*	*	*	Uart_Read3(2_8/9_15/02)	*	*	
+30	Check LED_AD	*	*	*	*	*	*	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	UartOpen	*	*	
+31	Check LED_AD	*	*	*	*	*	00400830H#0.2S	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+32	Check LED_AD	*	*	*	*	*	00400820H#0S	0	3	*	*	*	*	*	*	*	*	*	*	Uart_Read4(1_10_06~09)	*	*	
+33	按按键关机	*	*	*	*	*	00402000H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+34	按按键关机	*	*	*	*	*	00402020H#0.1S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+35	Boost模式  NTC=350K	*	*	*	*	*	00402030H00402020H#0.15S	0	0.05-0.06	*	*	Loop3 34465(0.05/0.1)_0004_0008	*	*	*	*	*	*	*	*	*	*	
+36	Boost模式  NTC=350K(COMM:ck color)A0	*	*	*	*	*	*	0.1	0.05-30	*	*	34465(0.05/0.1)_0004_0008	*	*	*	LOOP BLUE	*	*	*	*	*	*	
+37	Boost模式  NTC=350K(COMM:ck color)A0	*	*	*	*	*	*	0.1	0.05-30	*	*	*	*	*	*	*	*	BLUE	*	*	*	*	
+38	Power On	*	*	*	*	*	00000820H#0.1S	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	UartOpen	*	*	
+39	Check 18650_PackID(18650)	*	*	*	*	*	*	0	3-3	*	*	*	*	*	*	*	*	*	*	Uart_Read3(2_8/9_15/01)	*	*	
+40	拔出USBC通讯线	*	*	*	*	*	Mes:kéo ra Common	0	0-26	*	*	*	*	*	*	*	*	*	*	*	*	*	
+41	插USBC线	*	M88-3.0/0.1_3.0/0.1	*	LD1_CV/3.1	*	Mes:cắm vào USB	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+42	电池3.1V,充电电流	*	*	*	*	*	8820H#0S	0	0	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXI(CH3/CH1~2.5/3.0)	*	*	
+43	电池3.1V,充电电流	*	*	*	*	*	*	0.2	0	LD1-(2.5/3.0)	*	*	*	*	*	*	*	*	*	*	*	*	
+44	USBC线充电器断电	*	*	*	*	*	0820H#0S 	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+45	8.USB-C充电和SoC指示-pack ID2	*	M88-1.35/0.02_1.35/0.02	*	LD1_CV/1.35	*	00408820H#0S	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+46	电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)A0	*	*	*	*	*	*	0	0-60	*	*	*	*	*	*	LOOP RFLASH GFLASH	*	*	*	*	*	*	
+47	关机切0.67K	*	M88-0/20	*	*	*	0060H#0S	0.1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+48	0.67K保护	*	M88-4.2/20	*	*	*	0060H#0.46S	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+49	0.67K保护	*	*	*	*	*	0070H#0S	0.3	0	*	*	*	*	*	*	*	RED	*	RED	M88 Input I(0/0.06)	*	*	
+50	0.97K RESET	*	*	*	*	*	08A0H#0S	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+51	0.97K	*	*	*	*	*	08B0H#0.46S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+52	0.97K	*	*	*	*	*	08A0H#0S	0	0	*	*	*	*	*	*	*	*	*	*	Loop Relay I M88(0.325/3.2)_08A0H08A0H08A0H#0S_08A0H08A0H08A0H#0S	*	*	
+53	0.97K	*	*	*	*	*	*	0.1	0	*	*	*	*	*	*	*	*	*	*	M88 Input I(0.32/3.2)	*	*	
+54	关机切0.5K	*	M88-0/20	*	*	*	00010820H#0S	0.1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+55	0.5K保护	*	M88-4.2/20	*	*	*	00010830H#0.46S	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+56	0.5K保护	*	*	*	*	*	00010820H#0S	0.3	0	*	*	*	*	*	*	*	RED	*	RED	M88 Input I(0/0.06)	*	*	
+57	0.85K RESET	*	*	*	*	*	00020820H#0S	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+58	0.85K	*	*	*	*	*	00020830H#0.46S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+59	0.85K	*	*	*	*	*	00020820H#0S	0	0	*	*	*	*	*	*	*	*	*	*	Loop Relay I M88(0.325/3.2)_00020820H00020820H00020820H#0S_00020820H00020820H00020820H#0S	*	*	
+60	0.85K	*	*	*	*	*	*	0.1	0	*	*	*	*	*	*	*	*	*	*	M88 Input I(0.32/3.2)	*	*	
+61	关机	*	M88-0/20	*	*	LD1_CC/0	00000820H#0S	3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+62	4.2V开机	*	M88-4.2/20	*	*	*	0830H#0.46S	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+63	4.2V开机	*	*	*	*	*	0820H#0S	0	0	*	*	*	*	*	*	*	*	*	*	Loop Relay I M88(2.8/3.2)_0820H0820H0820H#0S_0820H0820H0820H#0S	*	*	
+64	4.2VHIGH CC6.5	*	*	*	*	LD1_CC/6.5	0820H#0S	0	0	*	*	*	*	*	*	*	*	*	*	Loop Relay I M88(0/0.08)_0820H0820H0820H#0S_0820H0820H0820H#0S	*	*	
+65	4.2VHIGH CC6.5	*	*	*	*	*	0830H#0.46S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+66	4.2VHIGH CC6.5	*	*	*	*	*	0820H#0S	0.5	0	*	*	*	*	*	*	*	*	*	*	TEST1 Loop Relay I HPV(-0.1/0.005)_0824H0824H0824H#0S_0824H0824H0824H#0S	*	*	
+67	关机切B-GND	*	M88-0/20	*	*	LD1_CC/0	0820H#0S	0.1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+68	4.3VB-GND	*	M88-4.3/20	*	*	*	*	0	1-3.5	*	*	*	*	*	*	*	*	*		O2HP1(10000/500000)_00080000_00040000			
+69	OVP释放	*	M88-4.03/20	*	*	*	*	2.6	0.1-0.5	*	*	*	*	*	*	*	*	*		O2HP1(0/10)_00080000_00040000			
+70	2.75VLDO电压	*	M88-2.75/20	*	*	*	*	0	1-0.01	*	*	Loop3 HP(0/0.8)_00800000_00200000	*	*	*	*	*	*	*	*	*	*	
+71	3.1VLDO电压	*	M88-3.1/20	*	*	*	đằng trước	0	1-0.01	*	*	Loop3 HP(2.6/3.432)_00800000_00200000	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*																																																																																																				
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)																																																																																																
+04(F1-1/7000)	05(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+3	4
+1	2																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

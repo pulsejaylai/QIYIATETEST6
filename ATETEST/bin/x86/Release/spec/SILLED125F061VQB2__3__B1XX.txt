@@ -1,0 +1,189 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver: SILLED125F061VQB2__3__B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+Uart_Addr:com15;com17
+Uart_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Pass Relay:8000
+Fail Relay:0000
+Relay Count:29
+Relay Count2:265
+HP Relay:220
+Start Signal:12
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):4
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:2
+G2_DC1_gAddr:11
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:8
+Red Hue Min:30
+Green Hue Max:35
+Green Hue Min:20
+Yellow Hue Max:20
+Yellow Hue Min:46
+Blue Hue Max:58
+Blue Hue Min:5
+Red Saturation Max:100
+Red Saturation Min:70
+Green Saturation Max:100
+Green Saturation Min:70
+Yellow Saturation Max:100
+Yellow Saturation Min:50
+Blue Saturation Max:100
+Blue Saturation Min:20
+Red Bright Min:100
+Yellow Bright Min:8
+Green Bright Min:100
+Blue Bright Min:5
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	I1(Load)	V1(Load)	V1(Test)	V2(Test)	V3(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3																																																																																	
+DUT No.	Step	I1(Load)	V1(Load)	V1(Test)	V2(Test)	V3(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H
+SetHead End
+Test Start
+1	按按键关机	*	M88-4.2/20_4.2/20	*	*	*	9000H8000H#0.1S	1	0	*	*	*	*	*	*	*	*	*	*	*			
+2	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)	*	M88-1.35/0.01_1.35/0.01	*	LD1_CV/1.35	*	8000H#0S	0.1	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)A0	*	*	*	*	*	8008H#0S	0	0.030-25	*	*	*	*	*	*	LOOP RED	*	*	*	*	*	*	
+4	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)A0	*	*	*	*	*	*	0	0.030-25	*	*	*	*	*	*	LOOP GREEN	*	*	*	*	*	*	
+5	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)A0	*	*	*	*	*	*	0	0.030-25	*	*	*	*	*	*	*	LOOP RED	*	*	*	*	*	
+6	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)A0	*	*	*	*	*	*	0	0.030-25	*	*	*	*	*	*	*	LOOP GREEN	*	*	*	*	*	
+7	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)A0	*	*	*	*	*	*	0	6-15	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH2/CH1~-0.01/0.01)	*	*	
+8	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)A0	*	*	*	*	*	*	0	6-15	LD1-(-0.01/0.01)	*	*	*	*	*	*	*	*	*	*	*	*	
+9	拔出USBC线	*	*	*	*	*	8000H#0S	1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	插USBC线,电池1.45V,涓充电电流(COMM:ck color)A0	*	M88-1.45/0.01_1.45/0.01	*	LD1_CV/1.45	*	8008H#0S	0	5-3	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH2/CH1~0.045/0.105)	*	*	
+11	插USBC线,电池1.45V,涓充电电流(COMM:ck color)A0	*	*	*	*	*	*	0	5-35	*	*	*	*	*	*	RFLASH2	*		*	*	*	*	
+12	插USBC线,电池1.45V,涓充电电流(COMM:ck color)A0	*	*	*	*	*	*	0	5-35	LD1-(0.045/0.105)	*	*	*	*	*	*	RFLASH2		*	*	*	*	
+13	电池2.6V,充电电流(COMM:ck color)A0	*	M88-2.6/0.01_2.6/0.01	*	LD1_CV/2.6	*	8000H#0S	0.3	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	电池2.6V,充电电流(COMM:ck color)A0	*	*	*	*	*	8008H#0S	0	20-0.01	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH2/CH1~0.07/0.13)	*	*	
+15	电池2.6V,充电电流(COMM:ck color)A0	*	*	*	*	*	*	0	5-45	*	*	*	*	*	*	RFLASH2	*	*	*	*	*	*	
+16	电池2.6V,充电电流(COMM:ck color)A0	*	*	*	*	*	*	0	5-45	LD1-(0.07/0.13)	*	*	*	*	*	*	RFLASH2	*	*	*	*	*	
+17	 电池3.7V,充电电流(COMM:ck color)A0	*	M88-3.7/0.01_3.7/0.01	*	LD1_CV/3.7	*	8000H#0.2S	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+18	 电池3.7V,充电电流(COMM:ck color)A0	*	*	*	*	*	8008H#0S	0	20-0.01	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH2/CH1~0.891/1.111)	*	*	
+19	 电池3.7V,充电电流(COMM:ck color)A0	*	*	*	*	*	*	0	5-25	*	*	*	*	*	*	RFLASH2	*	*	*	*	*	*	
+20	 电池3.7V,充电电流(COMM:ck color)A0	*	*	*	*	*	*	0	5-25	LD1-(0.891/1.111)	*	*	*	*	*	*	RFLASH2	*	*	*	*	*	
+21	 电池4V,充电电流(COMM:ck color)A0	*	M88-4/0.1_4/0.1	*	LD1_CV/4	*	8000H#0.2S	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+22	 电池4V,充电电流(COMM:ck color)A0	*	*	*	*	*	8008H#0S	0	5-40	*	*	*	*	*	*	RY&FLASH	*	*	*	*	*	*	
+23	 电池4V,充电电流(COMM:ck color)A0	*	*	*	*	*	*	0	5-40	*	*	*	*	*	*	*	*	*	*	*	*	*	
+24	 电池4.25V,充电电流(COMM:ck color)A0	*	M88-4.25/0.01_4.25/0.01	*	LD1_CV/4.25	*	*	0	5-15	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH2/CH1~-0.01/0.01)	*	*	
+25	 电池4.25V,充电电流(COMM:ck color)A0	*	*	*	*	*	*	0	20-15	*	*	*	*	*	*	LOOP GREEN	*	*	*	*	*	*	
+26	 电池4.25V,充电电流(COMM:ck color)A0	*	*	*	*	*	*	0.5	0-0	LD1-(-0.01/0.01)	*	*	*	*	*	*	*	GREEN	*	*	*	*	
+27	电池3.7V,充电电流6.8k(COMM:ck color)A0	*	M88-3.7/0.01_3.7/0.01	*	LD1_CV/3.7	*	8000H#0.2S	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	电池3.7V,充电电流6.8k(COMM:ck color)A0	*	*	*	*	*	800CH#0S	0	10-15	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH2/CH1~0.77/0.97)	*	*	
+29	电池3.7V,充电电流6.8k(COMM:ck color)A0	*	*	*	*	*	*	0.2	5-15	LD1-(0.77/0.97)	*	*	*	*	*	*	*	*	*	*	*	*	
+30	电池断电	*	M88-0/0.01_0/0.01	*	LD1_CC/0	*	8000H#0S	1.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+31	电池电压 4.2V	*	M88-4.2/20_4.2/20	*	*	*	*	0.5	0.05-0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	
+32	9:电池NTC OTP保护 10K	*	*	*	*	*	9000H#0S	0.2	0.05-30	*	*	*	*	*	*	*	*	*	*	*	*	*	
+33	9:电池NTC OTP保护 10K	*	*	*	*	*	8000H#0S	0	0.25-0.02	*	*	Loop3 HP(0.0749/0.0789)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+34	电池NTC 3.54K(55℃))不保护	*	*	*	*	*	8020H#0S	0.5	0.25-0.02	*	*	Loop3 HP(0.0749/0.0789)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+35	电池NTC 3K(60℃))保护	*	*	*	*	*	8010H#0S	0	0.55-0.02	*	*	Loop3 HP(-0.001/0.001)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+36	电池NTC 3K(60℃))保护	*	*	*	*	*	*	0.2	0.02-0.02	*	*	HP(-0.001/0.001)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+37	电池断电	*	M88-0/0_0/0	*	*	*	8000H#0S	1.3	3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	
+38	电池电压 4.2V	*	M88-4.2/20_4.2/20	*	*	*	*	0.8	0-26	*	*	*	*	*	*	*	*	*	*	*	*	*	
+39	10: PCBA NTC OTP保护 	*	*	*	*	*	9000H#0S	0.2	0.030-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	
+40	10: PCBA NTC OTP保护 	*	*	*	*	*	8000H#0S	0	0.230-0.02	*	*	Loop3 HP(0.0749/0.0789)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+41	PCBA NTC 0.87K(105℃-5℃) 不保护	*	*	*	*	*	8080H#0S	0.5	0.23-0.02	*	*	Loop3 HP(0.0749/0.0789)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+42	PCBA NTC 0.77K(110℃+5℃) 保护	*	*	*	*	*	8040H#0S	0	0.530-0.02	*	*	Loop3 HP(-0.001/0.001)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+43	PCBA NTC 0.77K(110℃+5℃) 保护	*	*	*	*	*	*	0.2	0.02-0.02	*	*	HP(-0.001/0.001)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+44	电池断电	*	*	GPP3060C1-0/0.01	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+45	电池断电	*	*	GPP3060C2-0/0.01	*	*	8000H#0S	1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+46	11:激光模组工作电流和过流测试	*	*	*	*	*	A000H#0S	0.2	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+47	11:激光模组工作电流和过流测试	*	*	*	*	*	8000H#0S	0	0.230-0.02	*	*	*	*	Loop3 HP(0.0005/0.0015)_01000000_02000000	*	*	*	*	*	Loop Relay I M88(0.045/0.075)_8000H8000H8000H#0S_8000H8000H8000H#0S	*	*	
+48	11:激光模组工作电流和过流测试	*	*	*	*	*	*	0.1	0.02-0.02	*	*	*	*	HP(0.0005/0.0015)_01000000_02000000	*	*	*	*	*	M88 Input I(0.045/0.075)	*	*	
+49	LA+/LA-  电压1V/10Ma 保护	*	*	GPP3060C1-0.1/0.01	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+50	LA+/LA-  电压1V/10Ma 保护	*	*	GPP3060C2-0.1/0.01	*	*	C000H#0S	0	0.230-0.02	*	*	*	*	Loop3 HP(-0.00001/0.00001)_01000000_02000000	*	*	*	*	*	*	*	*	
+51	按按键关机	*	M88-0/0_0/0	*	*	*	8100H#0S	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+52	13:LED NTC OTP保护  LED NTC 1.68K(70-80℃)主灯亮 	*	M88-4.2/20_4.2/20	*	*	*	8100H#0S	1.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+53	13:LED NTC OTP保护  LED NTC 1.68K(70-80℃)主灯亮 	*	*	*	*	*	9100H#0S	0.2	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+54	13:LED NTC OTP保护  LED NTC 1.68K(70-80℃)主灯亮 	*	*	*	*	*	8100H#0S	0	0.530-0.02	*	*	Loop3 HP(0.0749/0.0789)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+55	13:LED NTC OTP保护  LED NTC 1.68K(70-80℃)主灯亮 	*	*	*	*	*	*	0.1	0.53-0.02	*	*	Loop3 HP(0.0749/0.0789)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+56	LED NTC 1.28K(90℃+5℃) 主灯不亮	*	*	*	*	*	9200H#0S	0.2	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+57	LED NTC 1.28K(90℃+5℃) 主灯不亮	*	*	*	*	*	8200H#0S	0	0.530-0.02	*	*	Loop3 HP(-0.001/0.001)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+58	LED NTC 1.28K(90℃+5℃) 主灯不亮	*	*	*	*	*	*	0.1	0.02-0.02	*	*	HP(-0.001/0.001)_00400000_00800000	*	*	*	*	*	*	*	*	*	*	
+59	电池断电	*	M88-0/0_0/0	*	*	*	0000H#0S	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+60	15：二次IC保护	*	*	*	*	*	8000H#0S	0.3	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+61	OVP 测试 DC4.31V	*	M88-4.31/10_4.31/10	*	*	*	*	1	1-0.05	*	*	*	*	*	*	*	*	*	*	O2HP1(100000/5000000)_00040000_00080000	*	*	
+62	OVP 测试 DC4.03V	*	M88-4.03/10_4.03/10	*	*	*	*	0.3	1-0.05	*	*	*	*	*	*	*	*	*	*	O2HP1(0/5)_00040000_00080000	*	*	
+63	ODP 测试 DC2.7V	*	M88-2.7/20_2.7/20	*	*	*	*	0	1.3-0.02	*	*	*	*	Loop3 HP(-0.01/1)_00100000_00200000	*	*	*	*	*	*	*	*	
+64	ODP 测试 DC2.7V	*	*	*	*	*	*	0.1	0.730-0.02	*	*	*	*	Loop3 HP(-0.01/1)_00100000_00200000	*	*	*	*	*	*	*	*	
+65	ODP 测试 DC3.1V	*	M88-3.1/20_3.1/20	*	*	*	*	0	1.5-0.02	*	*	*	*	Loop3 HP(2.6/3.1)_00100000_00200000	*	*	*	*	*	*	*	*	
+66	ODP 测试 DC3.1V	*	*	*	*	*	*	0.1	0.730-0.02	*	*	*	*	Loop3 HP(2.6/3.1)_00100000_00200000	*	*	*	*	*	*	*	*	
+67	OFF COM_OPEN	*	M88-0/0_0/0	*	*	*	*	0.5	1-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*																																																																																																				
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	00(F1-1/7000)	01(F1-1/7000)																																																																																																
+02(F1-1/7000)	03(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+2	1
+3	4																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

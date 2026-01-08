@@ -1,0 +1,213 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILLED1121F041MP_23_B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:0
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+
+Power Meter1_gAddr:0
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Pass Relay:0000
+Fail Relay:0000
+Relay Count:38
+Relay Count2:100
+HP Relay:25
+PSM Relay:25
+Start Signal:12
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+HPI Flash Min:0.1
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):6
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:10
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Lux Flash Min:5
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:30
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:20
+Red Bright Min:30
+Yellow Bright Min:80
+Green Bright Min:180
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	Other Item2	Other Item3	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	Other Item2	Other Item3	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	Other Item2 L/H	Other Item3 L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	LED5	LED6	Other Item1 L/H	
+SetHead End
+Test Start
+1	烧录	*	PSM1-0/0_0/0	PT1-0/0	LD1_CC/0	*	4100H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	烧录	*	*	PT2-0/0	*	*	5100H4100H#0.2S	5.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	自检1	*	PSM1-18/0.5_18/0.5	PT1-4.5/0.5	*	*	*	0	0.5	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+4	自检1	*	*	PT2-4.5/0.5	*	*	4201H4A01H4E01H4A01H#0.5S	0	5	*	*	Loop Relay XLED2 ON	Loop Relay XLED3 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	自检1	*	*	*	*	*	*	0.2	0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	ON	*	*	*	*	
+6	自检2	*	*	*	*	*	4201H#0	0	5	*	*	*	Loop Relay XLED3 OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	自检2	*	*	*	*	*	*	0.2	0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	OFF	*	*	*	*	
+8	OFF	*	*	PT1-0/0	*	*	0000H#0S	0	0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+9	OFF	*	*	PT2-0/0	*	*	*	0.6	0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	低压不开机_Bat=16.25V 	*	PSM1-16.25/4_16.25/4	*	*	*	0801H0001H#0.2S	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop3 HP(0/0.00003)_0004_0008	*	*	*	*	*	*	*	
+11	低压不开机_Bat=16.25V 	*	*	*	*	*	*	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	*	*	
+12	正常启动开机_Bat=16.95V	*	PSM1-16.95/4_16.95/4	*	*	*	0801H#0.2S	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+13	正常启动开机_Bat=16.95V	*	*	*	*	*	0001H#0S	0	3	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+14	Bat调至21V	*	PSM1-21/4_21/4	*	*	*	*	0	0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	
+15	Bat=16.2V灯不闪	*	PSM1-16.2/4_16.2/4	*	*	*	*	0	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	
+16	Bat=15.7V灯慢闪	*	PSM1-15.7/4_15.7/4	*	*	*	*	0	0-6	*	*	Loop Relay XLED1 FLASH4	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+17	恢复正常_Bat电压	*	PSM1-16.95/4_16.95/4	*	*	*	*	2	0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	
+18	Bat=15.2V不保护	*	PSM1-15.2/4_15.2/4	*	*	*	*	0.3	0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	
+19	低压保护_Bat=15.0V+/-0.15	*	PSM1-15/4_15/4	*	*	*	*	0	0	*	*	Loop Relay I PSMI1(-0.05/0.05)_0001H0001H0001H#0S_0001H0001H0001H#0S	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	低压保护后不开机Bat=17V	*	PSM1-17/4_17/4	*	*	*	0801H0001H#0.2S	0.1	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	PSM1(-0.5/0.5)_0000_0000	*	*	*	*	*	*	*	
+21	断开Bat等待2S	*	PSM1-0/4_0/4	*	*	*	*	2.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+22	正常启动开机 Bat=18V	*	PSM1-18/4_18/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+23	正常启动开机 Bat=18V	*	*	*	*	*	0001H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+24	 Bat=18V供电时接入adaptor供电	*	*	*	*	*	0003H#0S	0	0.03-0.02	*	*	Loop Relay I PSMI1(-0.05/0.05)_0003H0003H0003H#0S_0003H0003H0003H#0S	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+25	 Bat=18V供电时接入adaptor供电	*	*	*	*	*	*	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	
+26	断开adaptor仅Bat供电	*	*	*	*	*	0001H#0S	0	0.05-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	
+27	LED高档工作电流_Bat=18V	*	*	*	*	*	*	0	0.03-0.02	*	*	*	*	*	*	*	*	Loop3 HP1(0.057/0.067)_0040_0080	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	LED中档工作电流_Bat=18V	*	*	*	*	*	0801H#0.4S	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+29	LED中档工作电流_Bat=18V	*	*	*	*	*	0001H#0S	0	0.03-0.02	*	*	*	*	*	*	*	*	Loop3 HP1(0.0235/0.0285)_0040_0080	*	*	*	*	*	*	*	*	*	*	*	*	*	
+30	LED低档工作电流_Bat=18V	*	*	*	*	*	0801H#0.2S	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+31	LED低档工作电流_Bat=18V	*	*	*	*	*	0001H#0S	0	0.03-0.02	*	*	*	*	*	*	*	*	Loop3 HP1(0.0155/0.0190)_0040_0080	*	*	*	*	*	*	*	*	*	*	*	*	*	
+32	关机	*	*	*	*	*	0801H#0.3S	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+33	关机	*	*	*	*	*	0001H#0S	0	0.03-0.02	*	*	*	*	*	*	*	*	Loop3 HP1(-0.1/0.0005)_0040_0080	*	*	*	*	*	*	*	*	*	*	*	*	*	
+34	Bat输入电流	*	*	*	LD1_CV/37.8	*	0101H#0.1S	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+35	Bat输入电流	*	*	*		*	0901H#0.5S	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+36	Bat输入电流	*	*	*		*	0101H#0S	0	0	*	*	Loop Relay I PSMI1(1.3/1.7)_0101H0101H0101H#0S_0101H0101H0101H#0S	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX LDXV(CH1/CH2~0.57/0.67)	
+37	adaptor输入电流	*	*	*	*	*	0103H0102H#0.3S	0	0.03-0.02	*	*	*	*	LD1-(0.57/0.67)	*	*	*	Loop3 HP(0.013/0.017)_0010_0020	*	*	*	*	*	*	*	*	*	*	*	*	*	
+38	LED NTC=100K下调至4.2K	*	*	*	*	*	0000H#0.2S	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+39	LED NTC=100K下调至4.2K	*	*	*	*	*	0201H0A01#0.3S	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+40	LED NTC=100K下调至4.2K	*	*	*	*	*	0201H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+41	LED NTC=4.2K下调至2.8K	*	*	*	*	*	0401H#0S	0	5	*	*	Loop Relay XLED1 OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+42	断开Bat等待2S	*	PSM1-0/4_0/4	*	*	*	0001H#0S	2	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+43	正常启动开机 Bat=18V	*	PSM1-18/4_18/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+44	正常启动开机 Bat=18V	*	*	*	*	*	0001H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+45	LED工作电流>0.8A过流保护	*	*	PT1-3/0.25	*	*	*	0	0.3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+46	LED工作电流>0.8A过流保护	*	*	PT2-3/0.25	*	*	1001H#0S	0	5	*	*	Loop Relay XLED1 OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+47	断开Bat等待2S	*	PSM1-0/4_0/4	*	*	*	*	2.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+48	正常启动开机 Bat=21V	*	PSM1-21/4_21/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+49	正常启动开机 Bat=21V	*	*	*	*	*	0001H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+50	低压保护	*	PSM1-14.8/4_14.8/4	*	*	*	*	0	5	*	*	Loop Relay XLED1 OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+51	Bat21V低压保护后不开机	*	PSM1-21/4_21/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+52	Bat21V低压保护后不开机	*	*	*	*	*	0001H#0S	0	0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	*	*	
+53	adaptor供电开机	*	PSM1-16.95/4_16.95/4	*	*	*	0003H#0.2S	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+54	adaptor供电开机	*	*	*		*	0803H#0.5S	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+55	adaptor供电开机	*	*	*		*	0003H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+56	Bat16.95V断开adaptor灯亮	*	*	*	*	*	0001H#0S	0.2	0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	ON	*	*	*	*	*	*	
+57	断开Bat等待2S	*	PSM1-0/4_0/4	*	*	*	*	2.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+58	正常启动开机 Bat=21V	*	PSM1-18/4_18/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+59	正常启动开机 Bat=21V	*	*	*	*	*	0001H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+60	低压保护	*	PSM1-14.8/4_14.8/4	*	*	*	*	0	5	*	*	Loop Relay XLED1 OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+61	Bat21V低压保护后不开机	*	PSM1-21/4_21/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+62	Bat21V低压保护后不开机	*	*	*	*	*	0001H#0S	0	0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	*	*	
+63	adaptor供电开机	*	*	*	*	*	0003H#0.2S	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+64	adaptor供电开机	*	*	*		*	0803H#0.5S	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+65	adaptor供电开机	*	*	*		*	0003H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+66	关机	*	*	*	*	*	0803H#0.5S	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+67	关机	*	*	*	*	*	0003H#0S	0	0.03-0.02	*	*	*	*	*	*	*	*	Loop3 HP1(-0.1/0.0005)_0040_0080	*	*	*	*	*	*	*	*	*	*	*	*	*	
+68	断开adaptor供电Bat16.95V不开机	*	PSM1-16.95/4_16.95/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+69	断开adaptor供电Bat16.95V不开机	*	*	*	*	*	0001H#0S	0	0.05	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	*	*	
+70	断开Bat等待2S	*	PSM1-0/4_0/4	*	*	*	*	2.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+71	正常启动开机 Bat=21V	*	PSM1-21/4_21/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+72	正常启动开机 Bat=21V	*	*	*	*	*	0001H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+73	低压保护	*	PSM1-14.8/4_14.8/4	*	*	*	*	0	5	*	*	Loop Relay XLED1 OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+74	Bat21V低压保护后不开机	*	PSM1-21/4_21/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+75	Bat21V低压保护后不开机	*	*	*	*	*	0001H#0S	0	0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	*	*	
+76	adaptor供电开机	*	PSM1-16.25/4_16.25/4	*	*	*	0003H#0.2S	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+77	adaptor供电开机	*	*	*		*	0803H#0.5S	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+78	adaptor供电开机	*	*	*		*	0003H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+79	Bat16.25V断开adaptor灯灭	*	*	*	*	*	0001H#0S	0	0.03-0.02	*	*	Loop Relay XLED1 OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+80	断开Bat等待2S	*	PSM1-0/4_0/4	*	*	*	*	2.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+81	正常启动开机 Bat=21V	*	PSM1-18/4_18/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+82	正常启动开机 Bat=21V	*	*	*	*	*	0001H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+83	低压保护	*	PSM1-14.8/4_14.8/4	*	*	*	*	0	5	*	*	Loop Relay XLED1 OFF	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+84	Bat21V低压保护后不开机	*	PSM1-21/4_21/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+85	Bat21V低压保护后不开机	*	*	*	*	*	0001H#0S	0	0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	*	*	
+86	adaptor供电开机	*	*	*	*	*	0003H#0.2S	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+87	adaptor供电开机	*	*	*		*	0803H#0.5S	0	0.3-3	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+88	adaptor供电开机	*	*	*		*	0003H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+89	关机	*	*	*	*	*	0803H#0.5S	0	0.03-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+90	关机	*	*	*	*	*	0003H#0S	0	0.03-0.02	*	*	*	*	*	*	*	*	Loop3 HP1(-0.1/0.0005)_0040_0080	*	*	*	*	*	*	*	*	*	*	*	*	*	
+91	断开adaptor供电Bat16.25V不开机	*	PSM1-16.25/4_16.25/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+92	断开adaptor供电Bat16.25V不开机	*	*	*	*	*	0001H#0S	0	0.05	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	OFF	*	*	*	*	*	*	
+93	断开Bat等待2S	*	PSM1-0/4_0/4	*	*	*	*	2.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+94	正常启动开机 Bat=21V	*	PSM1-18/4_18/4	*	*	*	0801H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+95	正常启动开机 Bat=21V	*	*	*	*	*	0001H#0S	0	5	*	*	Loop Relay XLED1 ON	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+96	OFF	*	PSM1-0/4_0/4	PT1-0/0	LD1_CC/0	*	0000H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+97	OFF	*	*	PT2-0/0	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+04(5.5/8)	00(0.3/8)	01(0.3/8)	06(0.1/8)	06(0.1/8)	06(0.1/8)
+05(5.5/8)	02(0.3/8)	03(0.3/8)	07(0.1/8)	06(0.1/8)	06(0.1/8)																																																																																																			
+LED SET End
+
+
+cLED Set
+02(F1-1/7000)	04(F1-1/7000)	00(F1-1/7000)	01(F1-1/7000)	01(F1/7000)	01(F1/7000)																																																																																																
+00(F1-1/7000)	01(F1-1/7000)	05(F1-1/7000)	01(F1-1/7000)	01(F1/7000)	01(F1/7000)
+cLED SET End
+
+
+Loader Set
+1	2																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

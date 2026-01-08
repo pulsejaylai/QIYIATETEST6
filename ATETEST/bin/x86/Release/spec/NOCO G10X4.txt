@@ -1,0 +1,145 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:NOCO G10X4
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:8;9
+G1_DC2_gAddr:0
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+ICATSCAN:N
+BarCode Length:15
+NOCOTEMP:Y
+Pass Relay:0000
+PassactionRelay1:00080000;00040000;00020000;00010000
+PassactionRelay1 Time:0
+FailactionRelay1:0080000;00400000;00200000;00100000
+FailactionRelay1 Time:0
+Fail Relay:0000
+Relay Count:1500
+Relay Count2:9400
+HP Relay:28
+POW Relay:68
+Start Signal:0
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+HP34401(3)_gAddr:5
+HP34401(4)_gAddr:5
+HP34970_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:1
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):4
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:4
+G2_DC1_gAddr:0
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Lux Flash Min:500
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:30
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:40
+Green Saturation Max:100
+Green Saturation Min:40
+Yellow Saturation Max:100
+Yellow Saturation Min:20
+Red Bright Min:30
+Yellow Bright Min:80
+Green Bright Min:180
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	I3(Load)	V3(Load)	I4(Load)	V4(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3	Other Item4																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	V1(Load)	I2(Load)	V2(Load)	I3(Load)	V3(Load)	I4(Load)	V4(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3	Other Item4																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Set Load(G3)_Mode/Value	Set Load(G4)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Load(I)2_L/H	R-Load(V)2_L/H	R-Load(I)3_L/H	R-Load(V)3_L/H	R-Load(I)4_L/H	R-Load(V)4_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H	Other Item4 L/H	
+SetHead End
+Test Start
+1	AC ON	230/50	*	*	*	*	*	*	0001H#0S	0	0.5-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	Press mode Button to 12V Mode	*	*	*	LD1_CV/12	LD1_CV/12	LD1_CV/12	LD1_CV/12	Mes:Kiểm tra sản phẩm	0	0.5-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+3	12V Mode Normal charging test(CV12 1A)	*	*	*	*	*	*	*	*	0	5-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1~1.21/1.8)	Loop Relay IX2 LDXI(CH2~1.21/1.8)	Loop Relay IX2 LDXI(CH3~1.21/1.8)	Loop Relay IX2 LDXI(CH4~1.21/1.8)	
+4	12V Mode Normal charging test(CV12 1A)	*	*	*	*	*	*	*	*	0.2	0.5-0.010	*	*	LD1-(1.21/1.8)	*	LD1-(1.21/1.8)	*	LD1-(1.21/1.8)	*	LD1-(1.21/1.8)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+5	12V Mode Sulfation Voltage 1 test(CV 15.3)	*	*	*	LD1_CV/15.3	LD1_CV/15.3	LD1_CV/15.3	LD1_CV/15.3	*	2	0.5-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+6	12V Mode Sulfation Voltage 2 test(CV12.55)	*	*	*	LD1_CV/12.5	LD1_CV/12.5	LD1_CV/12.5	LD1_CV/12.5	*	2	0.5-0.010	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	12V Mode Sulfation Voltage 3 test (CV13.8 pulsing current)	*	*	*	LD1_CV/13.85	LD1_CV/13.85	LD1_CV/13.85	LD1_CV/13.85	*	0	10-6	*	*	LD1_AVG2-(CH1/CH2/CH3/CH4-0.23/0.47)4	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+8	12V Mode Normal charging test(CV12 10A)	*	*	*	LD1_CV/12.8	LD1_CV/12.8	LD1_CV/12.8	LD1_CV/12.8	*	0	70-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1~9/11)	Loop Relay IX2 LDXI(CH2~9/11)	Loop Relay IX2 LDXI(CH3~9/11)	Loop Relay IX2 LDXI(CH4~9/11)	
+9	12V Mode Normal charging test(CV12 10A)	*	*	*	*	*	*	*	*	0.2	70-8	*	*	LD1-(9/11)	*	LD1-(9/11)	*	LD1-(9/11)	*	LD1-(9/11)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+10	EFF	*	*	*	*	*	*	*	*	0.8	0-8	*	6620-1(1-81/99)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+11	12V Mode Specific Gravity Optimization test(7.5A Adjust CV14.0)	*	*	*	LD1_CV/13.45	LD1_CV/13.45	LD1_CV/13.45	LD1_CV/13.45	*	0	0.8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LDTemCVNOCO(4_CH1/CH2/CH3/CH4_14.02_0.05_6.75/8.25_13.6/14.2_8)	*	*	*	
+12	12V Mode Specific Gravity Optimization test(5A Adjust CV14.05)	*	*	*	*	*	*	*	*	0	0.8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LDTemCVNOCO(4_CH1/CH2/CH3/CH4_14.06_0.02_4.5/5.5_13.9/14.3_8)	*	*	*	
+13	12V Mode Specific Gravity Optimization test(3.5A Adjust CV14.1)	*	*	*	*	*	*	*	*	0	0.8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LDTemCVNOCO(4_CH1/CH2/CH3/CH4_14.13_0.02_3.15/3.85_13.95/14.35_8)	*	*	*	
+14	12V Mode Specific Gravity Optimization test(1.5A Adjust CV14.15)	*	*	*	*	*	*	*	*	0	0.8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LDTemCVNOCO(4_CH1/CH2/CH3/CH4_14.19_0.02_1.2/1.8_14/14.4_8)	*	*	*	
+15	12V Mode Cut Off Voltage test(0.4A Adjust CV14.2)	*	*	*	*	*	*	*	*	0	0.8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LDTemCVNOCO(4_CH1/CH2/CH3/CH4_14.32_0.05_0.3/0.52_14.3/14.7_8)	*	*	*	
+16	12V Mode Cut Off Voltage test(0A Adjust CV14.5)	*	*	*	*	*	*	*	*	0	0.8-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	LDTemCVNOCO(4_CH1/CH2/CH3/CH4_14.72_0.06_-0.01/0.03_14.3/14.7_8)	*	*	*	
+17	Press mode Botton to橙灯Mode	*	*	*	*	*	*	*	Mes:Nhấn nút để chuyển đèn sang màu cam.	0	0-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+18	Standby Power Test	*	*	*	LD1_CC/0	LD1_CC/0	LD1_CC/0	LD1_CC/0	*	0	0-8	6620-1(1-0.01/2.3)Loop	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+19	Standby Power Test	*	*	*	*	*	*	*	*	0.5	0-8	6620-1(1-0.01/2.3)	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	AC OFF	0/50	*	*	LD1_CR/20	LD1_CR/20	*	*	*	0	0-8	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(5.3/8)	01(5.3/8)	02(5.3/8)	03(5.3/8)																																																																																																				
+LED SET End
+
+
+cLED Set
+02(F1-1/7000)	04(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)	
+cLED SET End
+
+
+Loader Set
+1
+2
+3
+4
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

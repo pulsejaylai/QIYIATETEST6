@@ -1,0 +1,116 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA121J281__6__B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Relay Count:64
+Relay Count2:190
+HP Relay:35
+Pass Relay:8000
+Fail Relay:0000
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:7
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:1
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):4
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:2
+G2_DC1_gAddr:8;9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:5
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:13
+Yellow Hue Max:20
+Yellow Hue Min:49
+Red Saturation Max:100
+Red Saturation Min:58
+Green Saturation Max:100
+Green Saturation Min:88
+Yellow Saturation Max:100
+Yellow Saturation Min:40
+Red Bright Min:50
+Yellow Bright Min:50
+Green Bright Min:50
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Other Item3	I1(Test)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2																																																																											
+DUT No.	Step	Other Item3	I1(Test)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	V7(Test)	V8(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2																																																																										
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Other Item3 L/H	R-Other(I)1_L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(V)7_L/H	R-Other(V)8_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H
+SetHead End
+Test Start
+1	压下	*	*	*	*	*	4000H#0S	1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*		
+2	漏电流	*	*	*	*	*	4001H#0S	0	0.005	Loop Relay I 34465(0.00000005/0.0000005)_4001H4001H4001H#0S_4001H4001H4001H#0S	34465(0.00000005/0.0000005)_4001_4001	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*		
+3	电阻	*	*	*	*	*	4002H#0S	0	0.005	OHP(100/1000)_4002H4002H4002H#0S_4002H4002H4002H#0S	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*		
+4	放电	*	*	*	*	*	4004H#0S	0.2	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*		
+Test End
+
+LED Set
+00(6/8)	01(5.2/8)	02(5.2/8)	03(5.2/8)																																																																																																					
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)																																																																																												
+cLED SET End
+
+
+Loader Set
+1	3
+2	4																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

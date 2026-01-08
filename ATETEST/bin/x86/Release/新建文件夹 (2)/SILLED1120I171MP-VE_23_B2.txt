@@ -1,0 +1,164 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILLED1120I171MP-VE
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Start Signal:12
+Pass Relay:8000
+Fail Relay:0000
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:7
+FireName:20220412
+FireRev:D1
+Relay Count:35
+Relay Count2:1058
+HP Relay:35
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):2
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:9;8
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:18
+Red Hue Min:10
+Green Hue Max:25
+Green Hue Min:10
+Yellow Hue Max:20
+Yellow Hue Min:45
+Red Saturation Max:100
+Red Saturation Min:30
+Green Saturation Max:100
+Green Saturation Min:20
+Yellow Saturation Max:200
+Yellow Saturation Min:20
+Red Bright Min:0
+Yellow Bright Min:0
+Green Bright Min:0
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	I1(Load)	V1(Load)	I1(Test)	LED1	LED2	Other Item1	Other Item2																																																																																	
+DUT No.	Step	I1(Load)	V1(Load)	I1(Test)	LED1	LED2	Other Item1	Other Item2																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Other(I)1_L/H	LED1	LED2	Other Item1 L/H	Other Item2 L/H	
+SetHead End
+Test Start
+1	烧录 	*	M88-0/10_0/10	*	LD1_CC/0	*	0400H0C00H0400H#0.3S	5.2	0.1	*	*	*	*	*	*	*	
+2	供电	*	M88-3.6/10_3.6/10	*	*	*	0001H#0.1S	0	0.1	*	*	*	*	*	*	*	
+3	方波波形  stop on fail	*	*	*	*	*	0007H0001H#0.5S	0	0.1	*	*	*	*	*	Loop Relay I HP2(0.03/2.8)_0001H0001H0001H#0S _0001H0001H0001H#0S	*	
+4	USB5.2V充电	*	*	PSM2-5.2/7_5.2/7	LD1_CV/3.6	*	0007H0101H#0.2S	0	0	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-1.89/2.32)_0101H0101H0101H#0S_0101H0101H0101H#0S	Loop Relay I HP2(-1/0.01)_0101H0101H0101H#0S_0101H0101H0101H#0S	
+5	D+短路电流	*	*	PSM2-5.2/7_5.2/7	*	*	0001H0301H#0.2S	0	0	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0.8/1)_0301H0301H0301H#0S_0301H0301H0301H#0S	*	
+6	OFF	*	M88-0/10_0/10	*	LD1_CC/0	*	0001H#0.1S	0.8	0.1	*	*	*	*	*	*	*	
+7	LED3.1(COMM:ck color )A0	*	M88-3.2/10_3.2/10	*	*	*	*	0	0.1-20	*	*	*	LOOP RED	*	*	*	
+8	LED3.1(COMM:ck color )A0	*	*	*	*	*	*	0	0.1	*	*	*	*	RED	*	*	
+9	OFF	*	M88-0/10_0/10	*	*	*	0001H#0.1S	0.8	0.1	*	*	*	*	*	*	*	
+10	LED3.6(COMM:ck color )A0	*	M88-3.6/10_3.6/10	*	*	*	*	0	0.1-20	*	*	*	LOOP YELLOW	*	*	*	
+11	LED3.6(COMM:ck color )A0	*	*	*	*	*	*	0	0.1	*	*	*	*	YELLOW	*	*	
+12	OFF	*	M88-0/10_0/10	*	*	*	0009H#0.1S	2	0.1	*	*	*	*	*	*	*	
+13	进入高档校准模式 stop on fail	*	M88-3.9/20_3.9/10	*	*	*	*	0	0.1	*	*	*	*	*	Loop Relay I HP2(1.83/2)_0009H0009H0009H#0S _0009H0009H0009H#0S	*	
+14	高档校准 stop on fail	*	M88-3.8/20_3.8/10	*	*	*	0001H#0.1S	0	0.1	*	*	*	*	*	Loop Relay I HP2(1.79/1.80)_0001H0003H0001H#0.1S _0001H0005H0001H#0.1S	*	
+15	高档锁定	*	M88-3.6/10_3.6/10	*	*	*	0007H#0.1S	3	0.1	*	*	*	*	*	 	*	
+16	低档校准 stop on fail	*	*	*	*	*	0001H#0.1S	0	0.1	*	*	*	*	*	Loop Relay I HP2(0.068/0.075)_0001H0003H0001H#0.1S_0001H0005H0001H#0.1S	*	
+17	低档锁定	*	*	*	*	*	0007H#0.1S	3	0.1	*	*	*	*	*	*	*	
+18	保存(COMM:ck color )A0	*	*	*	*	*	0001H#0.1S	3	0.1	*	*	*	GREEN	GREEN	* 	*	
+19	OFF	*	M88-0/10_0/10	*	*	*	0001H#0.1S	0.1	0.1	*	*	*	*	*	*	*	
+20	供电	*	M88-4.5/15_4.5/10	*	*	*	0001H#0.1S	0.1	0.1	*	*	*	*	*	*	*	
+21	开启BOOST模式	*	*	*	*	*	0007H0001H0007H0001#0.09S	0	0.1	*	*	*	*	*	Loop Relay I HP2(1.75/1.85)_0001H0001H0001H#0S _0001H0001H0001H#0S 	*	
+22	BOOST模式	*	*	*	*	*	*	0	0.1	*	*	*	*	*	M88 Input I(5.5/6.6)	*	
+23	HIGH模式	*	M88-4.2/15_4.2/15	*	*	*	0007H#0S	0	0	*	*	*	*	*	Loop Relay I HP2(1/1.1)_0007H0007H0007H#0S _0007H0007H0007H#0S	Loop Relay I M88(2.95/3.75)_0007H0007H0007H#0S _0007H0007H0007H#0S	
+24	MED模式	*	*	*	*	*	*	0	0	*	*	*	*	*	Loop Relay I HP2(0.55/0.65)_0007H0007H0007H#0S _0007H0007H0007H#0S	Loop Relay I M88(1.85/2.25)_0007H0007H0007H#0S _0007H0007H0007H#0S	
+25	LOW模式	*	*	*	*	*	*	0	0	*	*	*	*	*	Loop Relay I HP2(0.06/0.08)_0007H0007H0007H#0S _0007H0007H0007H#0S	Loop Relay I M88(0.15/0.35)_0007H0007H0007H#0S _0007H0007H0007H#0S	
+26	OFF	*	M88-0/10_0/10	*	*	*	0001H#0S	0.5	0.1	*	*	*	*	*	*	*	
+27	LED 3.325V(COMM:ck color )A0	*	M88-3.3/15_3.3/15	*	*	*	0007H0001H0007H0001H#0.1S	0	1-23	*	*	*	LOOP RFLASH2RYFLASH	*	*	*	
+28	LED 3.325V(COMM:ck color )A0	*	*	*	*	*	*	0	1-25	*	*	*	*	*	Loop Relay I HP2(0.02/1.8)_0001H0001H0001H#0S _0001H0001H0001H#0S 	*	
+29	LED 3V(COMM:ck color )A0	*	M88-3/15_3/15	*	*	*	0007H0001H#0.1S	0	0.5-15	*	*	*	*	*	Loop Relay I HP2(-1/0.01)_0001H0001H0001H#0S _0001H0001H0001H#0S 	*	
+30	OFF	*	M88-0/15_0/15	PSM2-0/7_0/7	LD1_CV/3.6	*	*	0.5	0.5-15	*	*	*	*	*	*	*	
+31	usb 4.4V不充电	*	M88-3.6/0.02_3.6/0.02	PSM2-4.4/7_4.4/7	*	*	0101H#0S	0	0	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0/0.11)_0101H0101H0101H#0S_0101H0101H0101H#0S	*	
+32	usb 5.4V恢复充电	*	*	PSM2-5.4/15_5.4/15	*	*	0001H0101H#1.5S	0	0	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-1.89/2.32)_0101H0101H0101H#0S_0101H0101H0101H#0S	*	
+33	电池 NTC 1.75K停止充电	*	*	*	*	*	0111H#0S	0	0	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0/0.1)_0111H0111H0111H#0S_0111H0111H0111H#0S	*	
+34	电池NTC 3K恢复充电	*	*	*	*	*	0121H#0S	0	0	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-1.89/2.32)_0121H0121H0121H#0S_0121H0121H0121H#0S	*	
+35	OFF	*	M88-0/10_0/10	PSM2-0/7_0/7	LD1_CC/0	*	0001H#0.1S	1	0.5-15	*	*	*	*	*	*	*	
+36	供电	*	M88-4.2/15_4.2/15	*	*	*	0001H#0.3S	0	0.5-15	*	*	*	*	*	*	*	
+37	开机(COMM:ck color )A0	*	*	*	*	*	0007H0001H#0.2S	0	0.1-15	*	*	*	LOOP GREEN	*	*	*	
+38	开机(COMM:ck color )A0	*	*	*	*	*	*	0	0.1-5	*	*	*	*	GREEN	*	*	
+39	LED NTC>120(COMM:ck color )A0	*	*	*	*	*	0041H#0S	0	0.5-15	*	*	*	LOOP RED	*	Loop Relay I HP2(-1/0.01)_0041H0041H0041H#0S _0041H0041H0041H#0S	*	
+40	LED NTC>120(COMM:ck color )A0	*	*	*	*	*	*	0	0.5-15	*	*	*	*	RED	*	*	
+41	LED NTC<100(COMM:ck color )A0	*	*	*	*	*	0001H0081H#0.2S	0	0.5-15	*	*	*	*	*	Loop Relay I HP2(-1/0.01)_0081H0081H0081H#0S _0081H0081H0081H#0S	*	
+42	LED NTC<100(COMM:ck color )A0	*	*	*	*	*	*	0	0.5-15	*	*	*	OFF	OFF	*	*	
+43	USB 5.V充电	*	M88-3.6/0.2_3.6/0.2	PSM2-5.2/7_5.2/7	LD1_CV/3.6	*	0101H#0S	0	0	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-1.89/2.32)_0101H0101H0101H#0S_0101H0101H0101H#0S	*	
+44	电池 1.5V	*	M88-1.5/0.02_1.5/0.02	*	LD1_CV/1.5	*	*	0	0	*	*	*	*	*	Loop Relay I LDXI(CH2/CH4-0.03/0.15)_0101H0101H0101H#0S_0101H0101H0101H#0S	*	
+45	OFF	*	M88-0/10_0/10	PSM2-0/7_0/7	LD1_CC/0	*	*	0.1	0.5-15	*	*	*	*	*	*	*	
+46	电池 2.75	*	M88-2.75/15_2.75/15	PSM2-0/7_0/7	*	*	0007H#0.5S	0.2	0.5-15	*	*	*	*	*	*	*	
+47	BATTERY 2.75(COMM:ck color )A0	*	*	*	*	*	0001H#0S	0	0.5-15	*	*	*	*	*	Loop Relay I HP2(-1/0.01)_0001H0001H0001H#0S _0001H0001H0001H#0S 	*	
+48	BATTERY 2.75(COMM:ck color )A0	*	*	*	*	*	*	3.3	0.5-15	*	*	*	OFF	OFF	*	*	
+Test End
+
+LED Set
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*																																																																																																				
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	01(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)
+06(F1-1/7000)	07(F1-1/7000)	02(F1-1/7000)	01(F1-1/7000)																																																																																																
+cLED SET End
+
+
+Loader Set
+2	4																																																																																																
+Loader SET End
+
+OSC Set
+2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30																																																																																																																																																																																																
+OSC POS SET End

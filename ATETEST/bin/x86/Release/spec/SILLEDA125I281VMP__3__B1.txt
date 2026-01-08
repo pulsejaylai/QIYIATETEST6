@@ -1,0 +1,205 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver: SILLEDA125I281VMP__3__B1
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:15
+G1_DC1_gAddr:7
+G1_DC2_gAddr:0
+
+Uart_Addr:com12;com8
+Uart_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Pass Relay:0000
+Fail Relay:0000
+Relay Count:29
+Relay Count2:265
+HP Relay:220
+Start Signal:12
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):4
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:2
+G2_DC1_gAddr:0
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:8
+Red Hue Min:30
+Green Hue Max:35
+Green Hue Min:30
+Yellow Hue Max:20
+Yellow Hue Min:46
+Blue Hue Max:58
+Blue Hue Min:5
+Red Saturation Max:100
+Red Saturation Min:70
+Green Saturation Max:100
+Green Saturation Min:28
+Yellow Saturation Max:100
+Yellow Saturation Min:25
+Blue Saturation Max:100
+Blue Saturation Min:20
+Red Bright Min:100
+Yellow Bright Min:8
+Green Bright Min:100
+Blue Bright Min:5
+OSC USE:Y
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	I1(Load)	V1(Load)	V1(Test)	V2(Test)	V3(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3																																																																																	
+DUT No.	Step	I1(Load)	V1(Load)	V1(Test)	V2(Test)	V3(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2	Other Item3																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	R-Load(I)1_L/H	R-Load(V)1_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H	Other Item3 L/H
+SetHead End
+Test Start
+1	7. 烧录软件版本检查,电池气缸	*	GPP3060C1-0/6	*	*	*	*	0	0.03-0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	
+2	7. 烧录软件版本检查,电池气缸	*	GPP3060C2-0/6	*	LD1_CC/0	*	04004010H#0S	0.1	0.03-0.06	*	*	*	*	*	*	*	*	*	*	UartOpen	*	*	
+3	Check SW_Ver 	*	GPP3060C1-4.2/6	*	*	*	*	0	5-5	*	*	*	*	*	*	*	*	*	*	*	*	*	
+4	Check SW_Ver 	*	GPP3060C2-4.2/6	*	*	*	*	0	5-5	*	*	*	*	*	*	*	*	*	*	Uart_Read6(01 04)	*	*	
+5	DC OFF	*	GPP3060C1-0/6	*	*	*	*	0	0.03-0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	
+6	DC OFF	*	GPP3060C2-0/6	*	*	*	00004010H#0S	1	0.03-0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	
+7	3: 电池电压4.2V待机电流	*	GPP3060C1-4.2/6	*	*	*	*	0	3.88-0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	
+8	3: 电池电压4.2V待机电流	*	GPP3060C2-4.2/6	*	*	*	*	4	3.88-0.03	*	*	*	*	*	Loop3 HP(0.00000500/0.0000300)_0001_0002	*	*	*	*	*	*	*	
+9	3: 电池电压4.2V待机电流	*	*	*	*	*	*	0.1	0.03-0.03	*	*	*	*	*	HP(0.00000500/0.0000300)_0001_0002	*	*	*	*	*	*	*	
+10	4：LVP功能  电池电压 3.1V	*	GPP3060C1-3.1/6	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+11	4：LVP功能  电池电压 3.1V	*	GPP3060C2-3.1/6	*	*	*	*	0.6	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+12	  LVP功能 	*	*	*	*	*	4014H#0S	0.2	0.08-0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	
+13	  LVP功能 LDO电压	*	*	*	*	*	4010H#0S	0	0.15-0.01	*	*	Loop3 HP(0.010/0.050)_0040_0400	Loop3 HP(3.168/3.432)_0080_0800	*	*	*	*	*	*	*	*	*	
+14	  LVP保护	*	GPP3060C1-2.95/6	*	*	*	*	0	0.98-0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	
+15	  LVP保护	*	GPP3060C2-2.95/6	*	*	*	*	0	3.8-0.03	*	*	Loop3 HP(-0.001/0.0011)_0040_0400	*	*	Loop3 HP(0.00000200/0.000030)_0001_0002	*	*	*	*	*	*	*	
+16	  LVP保护	*	*	*	*	*	*	0.1	0.03-0.03	*	*	HP(-0.001/0.0011)_0040_0400	*	*	HP(0.00000200/0.000030)_0001_0002	*	*	*	*	*	*	*	
+17	 电池断电	*	GPPRST-1	*	*	*	*	0.6	0.03-0.03	*	*	*	*	*	*	*	*	*	*	*	*	*	
+18	6.LED电流、输入电流和电源按钮功能	*	GPP3060C1-4.2/6	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+19	6.LED电流、输入电流和电源按钮功能	*	GPP3060C2-4.2/6	*	*	*	*	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+20	  1.泛光高模式：LED电流：0.55A+/-50mA，	*	*	*	*	*	4014H#0.3S	0	0-20	*	*	*	*	*	*	*	*	*	*	*	*	*	
+21	  1.泛光高模式：LED电流：0.55A+/-50mA，	*	*	*	*	*	4010H#0S	0	0.98-0.03	*	*	Loop3 HP(0.0418/0.0558)_0040_0400	*	*	*	*	*	*	*	*	*	*	
+22	  1.泛光高模式：LED电流：0.55A+/-50mA，	*	*	*	*	*	*	0.3	0.001-0.03	*	*	Loop3 HP(0.0418/0.0558)_0040_0400	*	*	*	*	*	*	*	*	*	*	
+23	  1.泛光高模式：LED电流：0.55A+/-50mA，	*	*	*	*	*	*	0	2-0.03	*	*	*	*	*	GPP1(1/1_1/2_1/1.4)	*	*	*	*	*	*	*	
+24	  2.泛光低模式：LED电流：0.28A+/-50mA，	*	*	*	*	*	4018H#0.3S	0	0.03-0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	
+25	  2.泛光低模式：LED电流：0.28A+/-50mA，	*	*	*	*	*	4010H#0S	0	0.93-0.03	*	*	Loop3 HP(0.0182/0.0282)_0040_0400	*	*	*	*	*	*	*	*	*	*	
+26	  2.泛光低模式：LED电流：0.28A+/-50mA，	*	*	*	*	*	*	0.3	0.001-0.03	*	*	Loop3 HP(0.0182/0.0282)_0040_0400	*	*	GPP1(1/1_1/2_0.45/0.75)	*	*	*	*	*	*	*	
+27	  3.聚光模式：LED电流：0.31A+/-50mA，	*	*	*	*	*	4018H#0.3S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+28	  3.聚光模式：LED电流：0.31A+/-50mA，	*	*	*	*	*	4010H#0S	0	0.93-0.03	*	*	Loop3 HP(0.0362/0.0502)_0040_0400	*	*	*	*	*	*	*	*	*	*	
+29	  3.聚光模式：LED电流：0.31A+/-50mA，	*	*	*	*	*	*	0.3	0.001-0.06	*	*	Loop3 HP(0.0362/0.0502)_0040_0400	*	*	GPP1(1/1_1/2_1/1.4)	*	*	*	*	*	*	*	
+30	按按键关机	*	*	*	*	*	4014H#0.3S	0	0.03-0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	
+31	按按键关机	*	*	*	*	*	4010H#0S	0.2	0.03-0.06	*	*	*	*	*	*	*	*	*	*	*	*	*	
+32	8. USB-C充电和SoC指示	*	GPPRST-1	*	LD1_CV/1.35	*	*	0.8	0	*	*	*	*	*	*	*	*	*	*	*			
+33	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)	*	GPP3060C1-1.35/0.02	*	*	*	*	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+34	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)	*	GPP3060C2-1.35/0.02	*	*	*	4010H#0S	0.1	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+35	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)A0	*	*	*	*	*	4030H#0S	0	0.030-60	*	*	*	*	*	*	RG&FLASH||RGY&FLASH	*	*	*	*	*	*	
+36	8: USB-C充电和SoC指示 电池1.35V,无充电电流, ,红绿灯闪 (COMM:ck color)A0	*	*	*	*	*	*	0	6-15	LD1-(-0.01/0.03)	*	*	*	*	*	*	*	*	*	*	*	*	
+37	拔出USBC线	*	GPP3060C1-1.45/0.02	*	*	*	4010H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+38	拔出USBC线	*	GPP3060C2-1.45/0.02	*	LD1_CV/1.45	*	4010H#0S	1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+39	插USBC线,电池1.45V,涓充电电流(COMM:ck color)A0	*	*	*	*	*	4030H#0S	0	8-3	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~0.1/0.16)	*	*	
+40	插USBC线,电池1.45V,涓充电电流(COMM:ck color)A0	*	*	*	*	*	*	0	5-35	*	*	*	*	*	*	RFLASH2	*		*	*	*	*	
+41	插USBC线,电池1.45V,涓充电电流(COMM:ck color)A0	*	*	*	*	*	*	0	0	LD1-(0.1/0.16)	*	*	*	*	*	*	*		*	*	*	*	
+42	USB-C充电 CV2.75V_CVBW2 ON	*	GPP3060C1-2.75/0.02	*	*	*	*	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+43	USB-C充电 CV2.75V_CVBW2 ON	*	GPP3060C2-2.75/0.02	*	LD1_CV/2.31	*	*	0	10-0.01	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~0.454/0.596)	*	*	
+44	USB-C充电 CV2.75V_CVBW2 ON	*	*	*	*	*	*	0.2	5-45	LD1-(0.454/0.596)	*	*	*	*	*	*	*	*	*	*	*	*	
+45	USB-C充电 CV3.1V	*	GPP3060C1-3.1/0.02	*	*	*	*	0	0.030-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+46	USB-C充电 CV3.1V	*	GPP3060C2-3.1/0.02	*	LD1_CV/3.1	*	*	0	8-0.01	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~2.7/3)	*	*	
+47	USB-C充电 CV3.1V	*	*	*	*	*	*	0.2	5-25	LD1-(2.7/3)	*	*	*	*	*	*	*	*	*	*	*	*	
+48	拔下USB-C反转插入	*	GPPRST-1	*	*	*	0000H#0S	0	5-25	*	*	*	*	*	*	*	*	*	*	*	*	*	
+49	拔下USB-C反转插入	*	*	*	LD1_CV/4.25	*	Mes: Insert Negative	0	5-25	*	*	*	*	*	*	*	*	*	*	*	*	*	
+50	 电池4.25V,充电电流(COMM:ck color)A0	*	GPP3060C1-4.25/0.02	*	*	*	*	0	5-15	*	*	*	*	*	*	*	*	*	*	*	*	*	
+51	 电池4.25V,充电电流(COMM:ck color)A0	*	GPP3060C2-4.25/0.02	*	LD1_CV/4.25	*	4030H#0S	0.3	5-15	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~-0.01/0.03)	*	*	
+52	 电池4.25V,充电电流(COMM:ck color)A0	*	*	*	*	*	*	1	1-1	LD1-(-0.01/0.03)	*	*	*	*	*	*	GREEN	*	*	*	*	*	
+53	10. 充电模式下的电池NTC OTP保护	*	GPPRST-1	*	LD1_CV/3.51	*	4010H#0S	0.6	20-15	*	*	*	*	*	*	*	*	*	*	*	*	*	
+54	USB-C充电 CV3.5V  10K	*	GPP3060C1-3.5/0.02	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+55	USB-C充电 CV3.5V  10K	*	GPP3060C2-3.5/0.02	*	*	*	4030H#0S	0	10-10	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~2.7/3)	*	*	
+56	USB-C充电 CV3.5V  10K	*	*	*	*	*	*	0.2	10-10	LD1-(2.7/3)	*	*	*	*	*	*	*	*	*	*	*	*	
+57	NTC3电阻器设置为2.4KΩ	*	*	*	*	*	00020030H#0S	0	10-15	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~-0.01/0.03)	*	*	
+58	NTC3电阻器设置为2.4KΩ	*	*	*	*	*	*	0.2	10-15	LD1-(-0.01/0.03)	*	*	*	*	*	*	*	*	*	*	*	*	
+59	充电模式下的电池NTC OTP保护	*	GPPRST-1	*	*	*	00004010H#0S	0.8	10-15	*	*	*	*	*	*	*	*	*	*	*	*	*	
+60	USB-C充电 CV3.5V  10K	*	GPP3060C1-3.5/0.02	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+61	USB-C充电 CV3.5V  10K	*	GPP3060C2-3.5/0.02	*	*	*	4030H#0S	0	10-10	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~2.7/3)	*	*	
+62	USB-C充电 CV3.5V  10K	*	*	*	*	*	*	0.2	10-10	LD1-(2.7/3)	*	*	*	*	*	*	*	*	*	*	*	*	
+63	NTC3电阻器设置为33KΩ	*	*	*	*	*	00080030H#0S	0	8-15	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~-0.01/0.03)	*	*	
+64	NTC3电阻器设置为33KΩ	*	*	*	*	*	*	0.1	8-15	LD1-(-0.01/0.03)	*	*	*	*	*	*	*	*	*	*	*	*	
+65	12. PCBA NTC OTP保护(充电模式）	*	*	*	*	*	00004010H#0S	0.1	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+66	USB-C充电 CV3.5V  10K	*	*	*	*	*	4030H#0S	0	10-0.06	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~2.7/3)	*	*	
+67	USB-C充电 CV3.5V  10K	*	*	*	*	*	*	0.1	10-0.06	LD1-(2.7/3)	*	*	*	*	*	*	*	*	*	*	*	*	
+68	USB-C充电 CV3.5V  0.67K	*	*	*	*	*	00404030H#0S	0	10-0.06	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~-0.01/0.03)	*	*	
+69	USB-C充电 CV3.5V  0.67K	*	*	*	*	*	*	0.1	10-0.06	LD1-(-0.01/0.03)	*	*	*	*	*	*	*	*	*	*	*	*	
+70	USB-C充电 CV3.5V  1.1K	*	*	*	*	*	00804030H#0S	0	10-0.06	*	*	*	*	*	*	*	*	*	*	Loop Relay IX2 LDXI(CH1/CH2~2.7/3)	*	*	
+71	USB-C充电 CV3.5V  1.1K	*	*	*	*	*	*	0.1	10-0.06	LD1-(2.7/3)	*	*	*	*	*	*	*	*	*	*	*	*	
+72	电池断电	*	GPPRST-1	*	LD1_CC/0	*	00004010H#0S	0.5	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+73	15：二次IC保护	*	*	*	*	*	*	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	
+74	OVP 测试 DC4.31V	*	GPP3060C1-4.31/6	*	*	*	*	0	0.8-0.05	*	*	*	*	*	*	*	*	*	*	*	*	*	
+75	OVP 测试 DC4.31V	*	GPP3060C2-4.31/6	*	*	*	*	0	0.8-0.05	*	*	*	*	*	*	*	*	*	*	O2HP1(100000/999999999999999999999999999)_0100_1000	*	*	
+76	 2.OVP释放测试	*	GPP3060C1-4.03/6	*	*	*	*	0	1-0.05	*	*	*	*	*	*	*	*	*	*	*	*	*	
+77	 2.OVP释放测试	*	GPP3060C2-4.03/6	*	*	*	*	0	0.8-0.05	*	*	*	*	*	*	*	*	*	*	O2HP1(0/5)_0100_1000	*	*	
+78	ODP 测试 DC2.7V	*	GPP3060C1-2.7/6	*	*	*	*	0	2.08-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	
+79	ODP 测试 DC2.7V	*	GPP3060C2-2.7/6	*	*	*	*	0	3-0.02	*	*	*	*	Loop3 HP(-0.01/1)_0200_2000	*	*	*	*	*	*	*	*	
+80	ODP 测试 DC2.7V	*	*	*	*	*	*	0.1	0.730-0.02	*	*	*	*	Loop3 HP(-0.01/1)_0200_2000	*	*	*	*	*	*	*	*	
+81	ODP 测试 DC3.1V	*	GPP3060C1-3.1/6	*	*	*	*	0	1.5-0.02	*	*	*	*	*	*	*	*	*	*	*	*	*	
+82	ODP 测试 DC3.1V	*	GPP3060C2-3.1/6	*	*	*	*	0	1.5-0.02	*	*	*	*	Loop3 HP(2.5/3.1)_0200_2000	*	*	*	*	*	*	*	*	
+83	ODP 测试 DC3.1V	*	*	*	*	*	*	0.1	0.730-0.02	*	*	*	*	Loop3 HP(2.5/3.1)_0200_2000	*	*	*	*	*	*	*	*	
+84	OFF COM_OPEN	*	*	*	*	*	*	0.5	1-0.01	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+00(2.5/8)	00(3.7/8)	02(3/8)	01(3/8)	*																																																																																																				
+00(2.5/8)	01(3.7/8)	02(3/8)	01(3/8)	*
+LED SET End
+
+
+cLED Set
+00(F1-1/7000)	00(F1-1/7000)	07(F1-1/7000)	08(F1-1/7000)																																																																																																
+01(F1-1/7000)	01(F1-1/7000)	06(F1-1/7000)	07(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1	2
+3	4																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End

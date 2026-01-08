@@ -1,0 +1,134 @@
+************QiYi Test SPEC File************
+*****************************************
+Mode Name & Ver:SILPCBA121K031
+LoaderA_gAddr:1
+LoaderB_gAddr:0
+AC Power_gAddr:0
+G1_DC1_gAddr:0
+G1_DC2_gAddr:0
+M88_Addr:com1;com2
+M88_BaudRate:9600
+Power Meter1_gAddr:10
+Power Meter2_gAddr:0
+Power Meter3_gAddr:0
+Pass Relay:0000
+PassactionRelay1:0800;1000
+PassactionRelay1 Time:1
+FailactionRelay1:2000;4000
+FailactionRelay1 Time:1
+Fail Relay:0000
+Relay Count:110
+Start Signal:1
+HP34401(1)_gAddr:5
+HP34401(2)_gAddr:5
+HP34970_gAddr:9
+DSN&Login:ATESERVER;sa;123456
+Switch Fixture:16
+Test Number:2
+Loader1 Type:1
+Loader2 Type:0
+Other(I)_Number:0
+Other(V)_Number:6
+Test LED(Status):4
+Other Item Test_Number:1
+Loader(Mode)_Output_Number:1
+G2_DC1_gAddr:8;9
+LifeTime:
+LED TEST_LP:6
+Ref_ON(0)/OFF(1):1
+D0 Signal Num:1
+DC_Output(G)Num:2
+Baud Rate:0
+G3_DC1_gAddr:0
+G3_DC2_gAddr:0
+DI Signal Num:4
+Red Hue Max:3
+Red Hue Min:10
+Green Hue Max:13
+Green Hue Min:10
+Yellow Hue Max:30
+Yellow Hue Min:53
+Blue Hue Max:30
+Blue Hue Min:10
+Red Saturation Max:100
+Red Saturation Min:25
+Green Saturation Max:100
+Green Saturation Min:60
+Yellow Saturation Max:100
+Yellow Saturation Min:20
+Blue Saturation Max:100
+Blue Saturation Min:20
+Red Bright Min:0
+Yellow Bright Min:0
+Green Bright Min:0
+Blue Bright Min:0
+White Saturation Max:1
+White Bright Min:1000
+OSC USE:N
+OSC Channl:1
+Other6:0
+Other7:0
+Other8:0
+Other9:0
+Other10:0
+Other11:
+Other12:82026
+Save test data:Yes
+Manuall Test:No
+Auto Test:No
+Air Control:Yes
+Option3:Yes
+Option4:Yes
+Option5:No
+Option6:No
+Option7:No
+Option8:No
+Option9:No
+Option10:No
+DUT1 COM:
+DUT2 COM:
+DUT3 COM:
+DUT4 COM:
+Head Name
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2																																																																																	
+DUT No.	Step	Power(W)	Eff(%)	I1(Load)	I2(Load)	V1(Load)	V2(Load)	V1(Test)	V2(Test)	V3(Test)	V4(Test)	V5(Test)	V6(Test)	I1(Test)	LED1	LED2	LED3	LED4	Other Item1	Other Item2																																																																																	
+Head End
+SetHead
+Step	Test Item	Set AC(V/Hz)	Set G1_DC1/2(V/A)	Set G2_DC1/2(V/A)	Set Load(G1)_Mode/Value	Set Load(G2)_Mode/Value	Command String	Delay	TimeOut	Power(W)L/H	Eff(%)L/H	R-Load(I)1_L/H	R-Load(I)2_L/H	R-Load(V)1_L/H	R-Load(V)2_L/H	R-Other(V)1_L/H	R-Other(V)2_L/H	R-Other(V)3_L/H	R-Other(V)4_L/H	R-Other(V)5_L/H	R-Other(V)6_L/H	R-Other(I)1_L/H	LED1	LED2	LED3	LED4	Other Item1 L/H	Other Item2 L/H	
+SetHead End
+Test Start
+1	Charger SW1,2 Currrent test	*	M88-4.2/0.01_4.2/0.01	PSM2-5.33/3_5.33/3	LD1_CV/3.6	*	0063H#0S	0	0	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	Loop Relay I2 LDXI(CH1/CH2-0.82/0.90)_0063H0063H0063H#0.1S_0063H0063H0063H#0.1S	*	
+2	Charger SW1,2 Currrent test	*	*	*	*	*	*	0	0	*	*	*	*	*	*	HP2-1(-0.01/0.01)_0000_0400	AD2(CH00/CH08-4.4/5.3)x2	*	*	*	AD2(CH03/CH11-3.4/3.8)x2	PSM2(0.86/0.95)_0000_0000	ON	*	OFF	OFF	*	*	
+3	Charger SW1 Currrent test	*	*	*	*	*	0023H#0S	0.5	0.1	*	*	LD1-(0.72/0.80)	*	*	*	HP2-1(-0.01/0.01)_0000_0400	AD2(CH00/CH08-4.4/5.3)x2	*	*	*	AD2(CH03/CH11-7.685/8.914)x2	PSM2(0.86/0.95)_0000_0000	ON	ON	ON	ON	*	*	
+4	Charger CV3.6V Currrent test	*	*	*	*	*	0001H0000H0001H0003H#0.2S	0.3	0.1	*	*	LD1-(0.82/0.90)	*	*	*	HP2-1(-0.01/0.01)_0000_0400	AD2(CH00/CH08-4.4/5.3)x2	*	*	*	AD2(CH03/CH11-0/0.05)x2	PSM2(0.86/0.95)_0000_0000	ON	*	OFF	OFF	*	*	
+5	Charger TSW2 Currrent	*	*	PSM2-5/3_5/3	*	*	000BH#0S	0.5	0.1	*	*	LD1-(-0.1/0.1)	*	*	*	HP2-1(-0.01/0.01)_0000_0400	AD2(CH00/CH08-4.4/5.3)x2	*	*	*	AD2(CH03/CH11-0/0.05)x2	PSM2(0/0.1)_0000_0000	ON	*	OFF	OFF	*	*	
+6	Charger CV4.2V Currrent test	*	*	*	LD1_CV/4.2	*	0001H0003H#0.2S	0.3	0.1	*	*	LD1-(-0.1/0.1)	*	*	*	HP2-1(-0.01/0.01)_0000_0400	AD2(CH00/CH08-4.4/5.3)x2	*	*	*	AD2(CH03/CH11-0/0.05)x2	PSM2(0/0.1)_0000_0000	OFF	OFF	OFF	OFF	*	*	
+7	Charger CV2V Currrent test	*	*	PSM2-5.1/3_5.1/3	LD1_CV/2.1	*	*	0.5	0.1	*	*	LD1-(0.23/0.27)	*	*	*	HP2-1(-0.01/0.01)_0000_0400	AD2(CH00/CH08-4.4/5.3)x2	*	*	*	AD2(CH03/CH11-0/0.05)x2	PSM2(0.245/0.31)_0000_0000	ON	*	OFF	OFF	*	*	
+8	Charger CV1.1V Currrent test	*	*	PSM2-5/3_5/3	LD1_CV/1.1	*	*	0.5	0.1	*	*	LD1-(-0.1/0.1)	*	*	*	HP2-1(-0.01/0.01)_0000_0400	AD2(CH00/CH08-4.4/5.3)x2	*	*	*	AD2(CH03/CH11-0/0.05)x2	PSM2(0/0.1)_0000_0000	OFF	OFF	OFF	OFF	*	*	
+9	Charger CV4V Currrent test	*	*	*	LD1_CV/4	*	0001H#0S	0.5	0.1	*	*	LD1-(-0.1/0.1)	*	*	*	HP2-1(-0.01/0.01)_0000_0400	AD2(CH00/CH08-0/0.05)x2	*	*	*	*	PSM2(0/0.1)_0000_0000	OFF	OFF	OFF	OFF	*	*	
+10	Test Settings OFF	*	M88-0/0.01_0/0.01	PSM2-0/3_0/3	LD1_CC/0	*	0000H#0S	0.1	0.1	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	
+Test End
+
+LED Set
+06(5/12)	07(5/12)	04(1.28/2)	05(1.1/2)
+14(4/22)	15(4/22)	12(1.35/2)	13(1.3/2)																																																																																																				
+LED SET End
+
+
+cLED Set
+11(F1-1/7000)	13(F1-1/7000)	02(F1-1/7000)	03(F1-1/7000)	04(F1-1/7000)																																																																																																
+05(F1-1/7000)	06(F1-1/7000)	15(F1-1/7000)	08(F1-1/7000)	09(F1-1/7000)
+cLED SET End
+
+
+Loader Set
+1	2																																																																																																
+Loader SET End
+
+OSC Set
+3	2																																																																																																																																																																																																
+OSC SET End
+
+OSC POS Set
+30	30																																																																																																																																																																																																
+OSC POS SET End
